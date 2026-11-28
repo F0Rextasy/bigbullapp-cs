@@ -5,6 +5,15 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.14] - 2026-11-28
+
+### Düzeltildi
+
+- **Nuvio TMDB Çözümleyici (`sync-helpers`):** Tüm 140 eklentide Wikidata 429 hız sınırını aşan paralel TMDB → IMDb/TR-EN başlık çözümlemesi anahtarsız `tmdb.elfhosted.com` öncelikli tek geçişli zincire taşındı (Wikidata yalnız son yedek olarak kaldı); ayrıca `mediaType` uyumsuz eklentiler ağ isteği yapmadan anında `[]` döner.
+- **Nuvio Türkçe Katlama ve Çift Dilli Eşleştirme:** 18 Nuvio eklentisindeki (ve bot şablonundaki) Türkçe karakter katlama / noktalı `İ` (`\u0307`) hataları giderildi; `filmmodu`, `hdfilmcehennemi`, `dizipal`, `selcukflix`, `dizilla`, `jetfilmizle`, `fullhdfilmizlesene`, `dizibox`, `ddizi`, `diziyou`, `dizimom`, `dizipod`, `setfilmizle`, `sezonlukdizi`, `asyafanatikleri` ve `dizikorea3` için sıkı çift dilli başlık (`TR - EN` / `TR (EN)`) eşlemesi eklendi.
+- **KanalD (Nuvio & Cloudstream v11):** `bolumler?page=1..8` sayfalama desteği ve `-ilk-bolum` (1. bölüm) eşlemesi eklendi; Cloudstream arama ucu `/arama?q=` ile güçlendirildi.
+- **Cloudstream Arama Onarımları:** `HDFilmizleBest` (v11) site arama sonuçlarını düşüren aşırı katı yerel ad filtresi kaldırıldı; `TV8` (v15), `CizgiSite` (v14) ve `UltraFilmizle` (v14) Türkçe karakter katlaması eklendi; `BelgeselX` (v12) boş arama sonucunda hata fırlatmak yerine boş liste döner.
+
 ## [1.10.13] - 2026-11-28
 
 ### Eklendi
