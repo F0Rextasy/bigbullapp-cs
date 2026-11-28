@@ -5,6 +5,25 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.17] - 2026-11-28
+
+### Düzeltildi
+- **BelgeselX (v13):** Başlık etiketindeki iç `<a>` bağlantısı yüzünden oluşan `başlık bulunamadı` hatası `.text()` seçimiyle giderildi.
+- **OnlineDizi (v10 / Nuvio 1.0.10):** Alan adı `onlinedizi.eu` olarak güncellendi.
+- **DiziDad (Nuvio 1.0.9):** Arama kartlarında dil rozeti yerine dizi başlığını seçen CSS/HTML ayrıştırması düzeltildi.
+- **MiniDiziIzle (Nuvio 1.0.10):** Canlı doğrulama test örneği sitede yer alan gerçek mini diziyle (`My Boss Turned Into a Cat`) güncellendi.
+- **Bildirim (CI):** Çoklu sürüm değişiklik notu birleştirme ve Telegram yanıt/konu doğrulaması eklendi.
+
+## [1.10.16] - 2026-11-28
+
+### Değişti
+- **DiziBoxTv (Nuvio) 1.0.9**: sunucu uzun süre erişilemediği için Nuvio eklentisi pasife alındı.
+
+## [1.10.15] - 2026-11-28
+
+### Düzeltildi
+- **DramaDizilerim (Nuvio) 1.0.9**: oynatıcı ve ikincil bağlantılar güncellendi.
+
 ## [1.10.14] - 2026-11-28
 
 ### Düzeltildi

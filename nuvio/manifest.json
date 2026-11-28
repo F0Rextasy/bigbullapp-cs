@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.14",
+  "version": "1.10.17",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -644,14 +644,14 @@
       "id": "diziboxtv",
       "name": "DiziBoxTv",
       "description": "DiziBoxTv dizi ve film arsivi (AES player + HLS).",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "author": "bigbull",
       "supportedTypes": [
         "tv",
         "movie"
       ],
       "filename": "providers/diziboxtv.js",
-      "enabled": true,
+      "enabled": false,
       "formats": [
         "m3u8"
       ],
@@ -704,7 +704,7 @@
       "id": "dizidad",
       "name": "DiziDad",
       "description": "DiziDad yabanci, Kore, Hint ve Netflix dizileri arsivi (FirePlayer HLS).",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -1134,7 +1134,7 @@
       "id": "dramadizilerim",
       "name": "DramaDizilerim",
       "description": "DramaDizilerim dikey mini diziler ve kisa dramalar (HLS/MP4).",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -1845,7 +1845,7 @@
       "id": "minidiziizle",
       "name": "MiniDiziIzle",
       "description": "MiniDiziIzle Turkce altyazili ve dublajli dikey mini dizi arsivi (HLS).",
-      "version": "1.0.9",
+      "version": "1.0.10",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -1964,7 +1964,7 @@
       "id": "onlinedizi",
       "name": "OnlineDizi",
       "description": "OnlineDizi yabanci dizi ve anime arsivi (OkRu + Vidmoly).",
-      "version": "1.0.9",
+      "version": "1.0.10",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
