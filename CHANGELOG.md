@@ -5,6 +5,14 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.22] - 2026-11-29
+
+### Düzeltildi
+- **DiziPal (v22), FullHDFilmizlesene (v14) ve TrDiziIzle (v8):** Gerçek Android Cloudstream cihazlarında Cloudflare `403` doğrulamasını aşabilmeleri için `CloudflareKiller`, otomatik `cfGet` yeniden denemesi ve afiş görselleri için çerez başlıkları eklendi.
+- **DiziCehennemi (v5 & Nuvio 1.0.10):** Alan adı `dizicehennemi.sbs` -> `dizicehennemi.live` olarak güncellendi (katalog kaynak dosyaları dahil).
+- **CanliTV (v16):** `InatLiveSource` uç noktalarına istek başı 8 sn zaman aşımı ve ardışık upstream 520 hatalarında 60 sn devre kesici eklenerek ana sayfa donmaları giderildi.
+- **Filmmirasim (Nuvio 1.0.11):** Sıkı başlık eşleşmesi sonrası sıfır sonuç döndüren canlı test örneği sitedeki gerçek film başlığıyla güncellendi.
+
 ## [1.10.21] - 2026-11-29
 
 ### Düzeltildi
