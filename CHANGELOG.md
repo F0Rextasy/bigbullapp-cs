@@ -5,6 +5,12 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.18] - 2026-11-29
+
+### Düzeltildi
+- **Nuvio akış eşleştirmesi:** Türkçe/İngilizce çift dilli başlıklar, noktalama ve rakam farkları ile ayracı olmayan başlık kartları artık tüm sağlayıcılarda eşleşiyor; bölüm yönlendirme açıkları ve aynı adlı farklı yıl filmlerini (IMDb/yıl uyumsuzluğu) karıştıran sahte eşleşmeler kapatıldı.
+- **Nuvio akış arama hızı:** Tekrarlı aramalar, gereksiz ön istekler, fazladan oynatma listesi indirmeleri ve ilgisiz niş/kısa-dizi site taramaları azaltılarak kaynak yükleme süresi ve zaman aşımı düşürüldü; hızlı genel sağlayıcılar önceliklendirildi.
+
 ## [1.10.17] - 2026-11-28
 
 ### Düzeltildi
