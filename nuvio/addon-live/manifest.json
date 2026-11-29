@@ -1,6 +1,6 @@
 {
   "id": "org.bigbull.canlitv",
-  "version": "1.10.24",
+  "version": "1.10.25",
   "name": "BigBull Canlı TV",
   "description": "Türkçe canlı TV kanalları (Cloudstream CanliTV kaynaklarından; doğrudan HLS ve dinamik akış çözümleyici).",
   "logo": "https://bigbullapp.github.io/assets/logo.png",
@@ -18,18 +18,8 @@
   "catalogs": [
     {
       "type": "tv",
-      "id": "canlitv",
-      "name": "Canlı TV"
-    },
-    {
-      "type": "tv",
       "id": "canlitv-general",
       "name": "Canlı TV · Ulusal"
-    },
-    {
-      "type": "tv",
-      "id": "canlitv-news",
-      "name": "Canlı TV · Haber"
     },
     {
       "type": "tv",
@@ -38,8 +28,13 @@
     },
     {
       "type": "tv",
+      "id": "canlitv-news",
+      "name": "Canlı TV · Haber"
+    },
+    {
+      "type": "tv",
       "id": "canlitv-documentary",
-      "name": "Canlı TV · Belgesel"
+      "name": "Canlı TV · Belgesel & Yaşam"
     },
     {
       "type": "tv",
@@ -53,13 +48,8 @@
     },
     {
       "type": "tv",
-      "id": "canlitv-religious",
-      "name": "Canlı TV · Dini"
-    },
-    {
-      "type": "tv",
-      "id": "canlitv-education",
-      "name": "Canlı TV · Eğitim"
+      "id": "canlitv",
+      "name": "Canlı TV · Tüm Kanallar"
     }
   ]
 }
