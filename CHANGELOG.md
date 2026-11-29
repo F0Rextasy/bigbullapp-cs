@@ -5,6 +5,13 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.23] - 2026-11-29
+
+### Düzeltildi
+- **DiziPal (v23):** Site sayfaları için Chrome kullanıcı aracısı, Android `webViewHtml` ve `CloudflareKiller` zinciri ayrıştırıldı; Firefox kullanıcı aracısı yalnız `dplayer82.site` oynatıcı isteklerinde korundu.
+- **DiziCehennemi (v6 & Nuvio 1.0.11):** `play2.pilavyerplay.top` için eski `.sbs` referer yedeği ve oynatıcı origin referer'ı eklendi (Android UI + oynatma doğrulandı).
+- **DramaDunyam (Nuvio 1.0.11):** Sabit `Origin` alan adı dinamik `BASE` değişkenine taşındı.
+
 ## [1.10.22] - 2026-11-29
 
 ### Düzeltildi

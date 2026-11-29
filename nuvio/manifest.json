@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.22",
+  "version": "1.10.23",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -579,7 +579,7 @@
       "id": "dizicehennemi",
       "name": "DiziCehennemi",
       "description": "DiziCehennemi Turkce altyazili yabanci dizi, film ve anime arsivi (Pilavyer HLS).",
-      "version": "1.0.10",
+      "version": "1.0.11",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
