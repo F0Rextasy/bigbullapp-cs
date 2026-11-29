@@ -5,6 +5,11 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.26] - 2026-11-30
+
+### Düzeltildi
+- **Nuvio Oynatma:** Aynı adlı farklı yapım yılındaki film ve dizilerin karışması ile yanlış sezon veya bölüm açılmasına karşı eşleşme doğruluğu güçlendirildi.
+
 ## [1.10.25] - 2026-11-29
 
 ### Değiştirildi
