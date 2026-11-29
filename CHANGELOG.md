@@ -5,6 +5,16 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.25] - 2026-11-29
+
+### Değiştirildi
+- **Nuvio Katalog:** Tekil site listeleri kaldırılarak popüler filmler, popüler diziler, son eklenenler, IMDb puanı yüksek yapımlar, yerli diziler, Yeşilçam, anime, Asya dizileri, çizgi film ve belgesel ana satırları eklendi.
+- **Nuvio Canlı TV:** Kanal satırları ulusal, spor, haber, belgesel, çocuk, müzik ve tüm kanallar olarak yeniden sıralandı; kanal adları sadeleştirildi.
+- **Nuvio Oynatma:** En yüksek çözünürlüklü (4K/2K/1080p/720p) kaynaklar öncelikli sıraya alındı; 480p ve altı düşük kaliteli bağlantılar gizlendi.
+
+### Düzeltildi
+- **Nuvio Oynatma:** Bazı kaynaklarda aynı adlı farklı yapım filmlerinin karışması ve hatalı hız etiketi görünmesi giderildi.
+
 ## [1.10.24] - 2026-11-29
 
 ### Düzeltildi
