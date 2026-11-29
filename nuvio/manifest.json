@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.23",
+  "version": "1.10.24",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -2296,7 +2296,7 @@
       "id": "dramadunyam",
       "name": "DramaDunyam",
       "description": "DramaDunyam Turkce altyazili ve dublajli dikey mini dizi arsivi (HLS/MP4).",
-      "version": "1.0.11",
+      "version": "1.0.12",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
