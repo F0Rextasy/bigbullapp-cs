@@ -2296,7 +2296,7 @@
       "id": "dramadunyam",
       "name": "DramaDunyam",
       "description": "DramaDunyam Turkce altyazili ve dublajli dikey mini dizi arsivi (HLS/MP4).",
-      "version": "1.0.10",
+      "version": "1.0.11",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
