@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.20",
+  "version": "1.10.21",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -952,7 +952,7 @@
       "id": "yerlidiziler",
       "name": "YerliDiziler",
       "description": "YerliDiziler yerli dizi arşivi (tüm ulusal kanallar); Vidmoly HLS akışları.",
-      "version": "1.0.11",
+      "version": "1.0.12",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
