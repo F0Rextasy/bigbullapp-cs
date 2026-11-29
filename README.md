@@ -10,7 +10,7 @@
 
 [![Modül](https://img.shields.io/badge/mod%C3%BCl-140-F59E0B?style=for-the-badge&labelColor=1E293B)](https://bigbullapp.github.io/#saglayicilar)
 [![Nuvio](https://img.shields.io/badge/Nuvio-138%20plugin-6366F1?style=for-the-badge&labelColor=1E293B)](https://bigbullapp.github.io/#kurulum)
-[![Canlı TV](https://img.shields.io/badge/Canl%C4%B1%20TV-183%20kanal-10B981?style=for-the-badge&labelColor=1E293B)](https://bigbullapp.github.io/#saglayicilar)
+[![Canlı TV](https://img.shields.io/badge/Canl%C4%B1%20TV-182%20kanal-10B981?style=for-the-badge&labelColor=1E293B)](https://bigbullapp.github.io/#saglayicilar)
 
 [![Cloudstream'e Tek Tıkla Ekle](https://img.shields.io/badge/Cloudstream'e_Tek_T%C4%B1kla_Ekle-F59E0B?style=for-the-badge&labelColor=1E293B)](https://bigbullapp.github.io/?install=cloudstream)
 [![Web Sitesi & Sağlayıcılar](https://img.shields.io/badge/Web_Sitesi_%26_Sa%C4%9Flay%C4%B1c%C4%B1lar-4F46E5?style=for-the-badge&logoColor=white)](https://bigbullapp.github.io/)
@@ -45,16 +45,10 @@ https://repo.bigbullapp.com/repo.json
 https://repo.bigbullapp.com/nuvio/manifest.json
 ```
 
-**Nuvio BigBullApp Katalog:**
+**Nuvio BigBullApp Katalog (Film, Dizi & Canlı TV):**
 
 ```text
 https://katalog.bigbullapp.com/manifest.json
-```
-
-**Nuvio BigBull Canlı TV:**
-
-```text
-https://katalog.bigbullapp.com/live/manifest.json
 ```
 
 **Nuvio Özel Rozet Paketi (Badge URL · İsteğe Bağlı):**

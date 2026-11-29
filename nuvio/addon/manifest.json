@@ -141,7 +141,8 @@
             "Gizem",
             "Animasyon",
             "Aile",
-            "Tarih"
+            "Tarih",
+            "Belgesel"
           ]
         },
         {
@@ -201,6 +202,7 @@
             "Dram",
             "Komedi",
             "Gerilim",
+            "Bilim Kurgu",
             "Suç",
             "Korku",
             "Macera",
@@ -224,7 +226,23 @@
     {
       "type": "movie",
       "id": "grp-yerli-movie",
-      "name": "Yerli"
+      "name": "Yerli",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": [
+            "Dram",
+            "Komedi",
+            "Suç",
+            "Romantik",
+            "Aile"
+          ]
+        }
+      ],
+      "extraSupported": [
+        "genre"
+      ]
     },
     {
       "type": "series",
@@ -238,6 +256,7 @@
             "Aksiyon",
             "Dram",
             "Komedi",
+            "Gerilim",
             "Suç",
             "Romantik",
             "Gizem",
@@ -311,6 +330,7 @@
           "name": "genre",
           "isRequired": false,
           "options": [
+            "Aksiyon",
             "Dram",
             "Komedi",
             "Suç",
@@ -359,6 +379,7 @@
           "name": "genre",
           "isRequired": false,
           "options": [
+            "Dram",
             "Suç",
             "Aile",
             "Tarih",

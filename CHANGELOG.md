@@ -5,6 +5,12 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.27] - 2026-11-30
+
+### Değiştirildi
+- **Nuvio Katalog:** Film, dizi ve canlı TV tek katalog adresinde birleştirildi; canlı TV satırları en alta sabitlendi.
+- **Nuvio Katalog:** Keşif satırlarına Türkçe tür filtresi, genişletilmiş sayfalama, modern Yerli Filmler satırı ve ana ekran kartlarına Türkçe kısa özetler eklendi; satır başlıklarındaki tekrar eden "Filmler/Diziler/TV" ifadeleri temizlendi.
+
 ## [1.10.26] - 2026-11-30
 
 ### Düzeltildi
