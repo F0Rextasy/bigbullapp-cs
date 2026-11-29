@@ -5,6 +5,11 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.19] - 2026-11-29
+
+### Düzeltildi
+- **InatTV (v13) ve CanliTV (v15):** Geçici sunucu 520 hatalarında IP engeli tetiklenmeden tek seferlik yeniden deneme ve güvenli bağlantı yedeği eklendi.
+
 ## [1.10.18] - 2026-11-29
 
 ### Düzeltildi
