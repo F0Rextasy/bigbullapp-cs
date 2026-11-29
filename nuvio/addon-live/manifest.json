@@ -1,6 +1,6 @@
 {
   "id": "org.bigbull.canlitv",
-  "version": "1.10.25",
+  "version": "1.10.27",
   "name": "BigBull Canlı TV",
   "description": "Türkçe canlı TV kanalları (Cloudstream CanliTV kaynaklarından; doğrudan HLS ve dinamik akış çözümleyici).",
   "logo": "https://bigbullapp.github.io/assets/logo.png",
@@ -19,37 +19,68 @@
     {
       "type": "tv",
       "id": "canlitv-general",
-      "name": "Canlı TV · Ulusal"
+      "name": "Canlı · Ulusal",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "extraSupported": [
+        "skip"
+      ]
     },
     {
       "type": "tv",
       "id": "canlitv-sports",
-      "name": "Canlı TV · Spor"
+      "name": "Canlı · Spor"
     },
     {
       "type": "tv",
       "id": "canlitv-news",
-      "name": "Canlı TV · Haber"
+      "name": "Canlı · Haber"
     },
     {
       "type": "tv",
       "id": "canlitv-documentary",
-      "name": "Canlı TV · Belgesel & Yaşam"
+      "name": "Canlı · Belgesel & Yaşam"
     },
     {
       "type": "tv",
       "id": "canlitv-kids",
-      "name": "Canlı TV · Çocuk"
+      "name": "Canlı · Çocuk"
     },
     {
       "type": "tv",
       "id": "canlitv-music",
-      "name": "Canlı TV · Müzik"
+      "name": "Canlı · Müzik"
     },
     {
       "type": "tv",
       "id": "canlitv",
-      "name": "Canlı TV · Tüm Kanallar"
+      "name": "Canlı · Tüm Kanallar",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": [
+            "Ulusal",
+            "Spor",
+            "Haber",
+            "Belgesel & Yaşam",
+            "Çocuk",
+            "Müzik"
+          ]
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "extraSupported": [
+        "genre",
+        "skip"
+      ]
     }
   ]
 }

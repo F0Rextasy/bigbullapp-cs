@@ -1,8 +1,8 @@
 {
   "id": "org.bigbull.trcatalog",
-  "version": "1.10.25",
+  "version": "1.10.27",
   "name": "BigBullApp Katalog",
-  "description": "Popüler filmler ve diziler, son eklenenler, IMDb puanı yüksek yapımlar, yerli diziler, Yeşilçam, anime, Asya dizileri, çizgi film ve belgesel katalogları. Akışlar BigBull Nuvio eklentilerinden gelir; canlı TV ayrı addon'dadır.",
+  "description": "Popüler filmler ve diziler, son eklenenler, IMDb puanı yüksek yapımlar, yerli, Yeşilçam, anime, Asya, çizgi film, belgesel ve canlı TV birleşik kataloğu. Tür filtresi ve sayfalama destekler.",
   "logo": "https://bigbullapp.github.io/assets/logo.png",
   "resources": [
     "catalog"
@@ -15,62 +15,360 @@
     {
       "type": "movie",
       "id": "grp-popular-movie",
-      "name": "Popüler Filmler"
+      "name": "Popüler",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": [
+            "Aksiyon",
+            "Dram",
+            "Komedi",
+            "Gerilim",
+            "Bilim Kurgu",
+            "Suç",
+            "Korku",
+            "Macera",
+            "Fantastik",
+            "Romantik",
+            "Gizem",
+            "Animasyon",
+            "Aile",
+            "Tarih",
+            "Savaş"
+          ]
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "extraSupported": [
+        "genre",
+        "skip"
+      ]
     },
     {
       "type": "series",
       "id": "grp-popular-series",
-      "name": "Popüler Diziler"
+      "name": "Popüler",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": [
+            "Aksiyon",
+            "Dram",
+            "Komedi",
+            "Gerilim",
+            "Bilim Kurgu",
+            "Suç",
+            "Korku",
+            "Macera",
+            "Fantastik",
+            "Romantik",
+            "Gizem",
+            "Animasyon",
+            "Aile",
+            "Tarih",
+            "Belgesel"
+          ]
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "extraSupported": [
+        "genre",
+        "skip"
+      ]
     },
     {
       "type": "movie",
       "id": "grp-latest-movie",
-      "name": "Son Eklenen Filmler"
+      "name": "Son Eklenenler",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": [
+            "Aksiyon",
+            "Dram",
+            "Komedi",
+            "Gerilim",
+            "Bilim Kurgu",
+            "Suç",
+            "Korku",
+            "Macera",
+            "Fantastik",
+            "Romantik",
+            "Gizem",
+            "Animasyon",
+            "Aile",
+            "Tarih",
+            "Belgesel"
+          ]
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "extraSupported": [
+        "genre",
+        "skip"
+      ]
     },
     {
       "type": "series",
       "id": "grp-latest-series",
-      "name": "Son Eklenen Diziler"
+      "name": "Son Eklenenler",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": [
+            "Aksiyon",
+            "Dram",
+            "Komedi",
+            "Gerilim",
+            "Suç",
+            "Korku",
+            "Macera",
+            "Fantastik",
+            "Romantik",
+            "Gizem",
+            "Animasyon",
+            "Aile",
+            "Tarih"
+          ]
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "extraSupported": [
+        "genre",
+        "skip"
+      ]
     },
     {
       "type": "movie",
       "id": "grp-top-movie",
-      "name": "IMDb Puanı Yüksek Filmler"
+      "name": "IMDb Puanı Yüksek",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": [
+            "Aksiyon",
+            "Dram",
+            "Komedi",
+            "Gerilim",
+            "Bilim Kurgu",
+            "Suç",
+            "Korku",
+            "Macera",
+            "Fantastik",
+            "Romantik",
+            "Gizem",
+            "Animasyon",
+            "Aile"
+          ]
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "extraSupported": [
+        "genre",
+        "skip"
+      ]
     },
     {
       "type": "series",
       "id": "grp-top-series",
-      "name": "IMDb Puanı Yüksek Diziler"
+      "name": "IMDb Puanı Yüksek",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": [
+            "Aksiyon",
+            "Dram",
+            "Komedi",
+            "Gerilim",
+            "Suç",
+            "Korku",
+            "Macera",
+            "Fantastik",
+            "Romantik",
+            "Gizem",
+            "Animasyon",
+            "Tarih"
+          ]
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "extraSupported": [
+        "genre",
+        "skip"
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "grp-yerli-movie",
+      "name": "Yerli"
     },
     {
       "type": "series",
       "id": "grp-yerli-series",
-      "name": "Yerli Diziler"
+      "name": "Yerli",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": [
+            "Aksiyon",
+            "Dram",
+            "Komedi",
+            "Suç",
+            "Romantik",
+            "Gizem",
+            "Animasyon",
+            "Aile"
+          ]
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "extraSupported": [
+        "genre",
+        "skip"
+      ]
     },
     {
       "type": "movie",
       "id": "grp-yesilcam",
-      "name": "Yeşilçam"
+      "name": "Yeşilçam",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": [
+            "Dram",
+            "Komedi",
+            "Romantik"
+          ]
+        }
+      ],
+      "extraSupported": [
+        "genre"
+      ]
     },
     {
       "type": "series",
       "id": "grp-anime",
-      "name": "Anime"
+      "name": "Anime",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": [
+            "Aksiyon",
+            "Dram",
+            "Komedi",
+            "Macera",
+            "Fantastik",
+            "Romantik",
+            "Animasyon"
+          ]
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "extraSupported": [
+        "genre",
+        "skip"
+      ]
     },
     {
       "type": "series",
       "id": "grp-asya",
-      "name": "Asya & Kore Dizileri"
+      "name": "Asya & Kore",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": [
+            "Dram",
+            "Komedi",
+            "Suç",
+            "Fantastik",
+            "Romantik",
+            "Gizem"
+          ]
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "extraSupported": [
+        "genre",
+        "skip"
+      ]
     },
     {
       "type": "series",
       "id": "grp-kids",
-      "name": "Çizgi Film & Çocuk"
+      "name": "Çizgi Film & Çocuk",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": [
+            "Aksiyon",
+            "Komedi",
+            "Macera",
+            "Animasyon",
+            "Aile"
+          ]
+        }
+      ],
+      "extraSupported": [
+        "genre"
+      ]
     },
     {
       "type": "series",
       "id": "grp-documentary",
-      "name": "Belgeseller"
+      "name": "Belgeseller",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": [
+            "Suç",
+            "Aile",
+            "Tarih",
+            "Belgesel"
+          ]
+        }
+      ],
+      "extraSupported": [
+        "genre"
+      ]
     }
   ]
 }
