@@ -51,6 +51,14 @@ https://repo.bigbullapp.com/nuvio/manifest.json
 https://katalog.bigbullapp.com/manifest.json
 ```
 
+**Nuvio BigBullApp Koleksiyonlar (Türler & Raflar · İsteğe Bağlı):**
+
+```text
+https://katalog.bigbullapp.com/collections.json
+```
+
+*Ne işe yarar?* Ana ekranı şişirmeden **Öne Çıkanlar**, **15+ Türkçe Tür** (Aksiyon, Dram, Komedi, Bilim Kurgu, Korku…) ve **Canlı TV** klasör raflarını ekler; TMDB anahtarı gerekmez (`Nuvio → Ayarlar → Koleksiyonlar → İçe Aktar`).
+
 **Nuvio Özel Rozet Paketi (Badge URL · İsteğe Bağlı):**
 
 ```text

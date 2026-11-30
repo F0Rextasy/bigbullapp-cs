@@ -5,6 +5,15 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.29] - 2026-11-30
+
+### Eklendi
+- **Nuvio Koleksiyonlar:** Ana ekranı şişirmeden Öne Çıkanlar, 16 Türkçe Tür ve Canlı TV klasör raflarını tek adresten içe aktarma desteği eklendi.
+
+### İyileştirildi
+- **Nuvio Oynatma:** Film ve dizi kaynak arama hızı ile ilk açılış tepki süresi iyileştirildi.
+- **HDFilmCehennemi:** Açılma, afiş görünümü, dizi bölüm listesi ve video oynatma kararlılığı iyileştirildi.
+
 ## [1.10.28] - 2026-11-29
 
 ### Değişti
