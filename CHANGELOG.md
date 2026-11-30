@@ -5,6 +5,24 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.36] - 2026-12-01
+
+### Düzeltildi
+- **Diziizle, DiziMom, Dizibaba**: yeni adreslerine taşındı, içerik açılma sorunları giderildi.
+- **Dizimanya**: ana sayfa ve yeni eklenen dizilerin açılma sorunu düzeltildi.
+- **İnatTV**: arama hızlandırıldı ve zaman aşımı sorunu giderildi.
+- **CanliTV**: Yabancı Kanallar kategorisinin boş görünmesi sorunu düzeltildi.
+- **DiziDad**: bazı bölümlerde kısa reklam videosu çıkması sorunu giderildi.
+- **Nuvio Kaynak Doğruluğu**: aynı ada sahip farklı yapımların karışması, birkaç saniyelik bozuk veya çalışmayan kaynakların listelenmesi sorunu tüm dizi ve film kaynaklarında giderildi; AsyaDizi açılma süresi hızlandırıldı.
+
+### Değişti
+- **Deokwave**: site üyelik zorunluluğu getirdiği için geçici olarak devre dışı bırakıldı.
+
+## [1.10.35] - 2026-11-30
+
+### Değişti
+- **Dizigom v11**: taban adres https://dizigom.news -> https://dizigom2.biz.
+
 ## [1.10.34] - 2026-11-30
 
 ### Düzeltildi
