@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.36",
+  "version": "1.10.41",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -482,7 +482,7 @@
       "id": "dizidad",
       "name": "DiziDad",
       "description": "DiziDad yabanci, Kore, Hint ve Netflix dizileri arsivi (FirePlayer HLS).",
-      "version": "1.0.15",
+      "version": "1.0.16",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -1032,7 +1032,7 @@
       "id": "hdfilmizle",
       "name": "HDFilmizle",
       "description": "HDFilmizle - Full HD film ve yabanci dizi arsivi (SetPlay / fastplay HLS + altyazi).",
-      "version": "1.0.14",
+      "version": "1.0.15",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -1443,7 +1443,7 @@
       "id": "cizgimax",
       "name": "Cizgimax",
       "description": "Cizgimax cizgi film, anime ve dizi arsivi (tau-video, ok.ru, vidmoly, mail.ru).",
-      "version": "1.0.14",
+      "version": "1.0.15",
       "author": "bigbull",
       "supportedTypes": [
         "tv"

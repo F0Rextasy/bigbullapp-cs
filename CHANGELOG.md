@@ -5,6 +5,31 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.41] - 2026-11-30
+
+### Düzeltildi
+- **HDFilmizle (Nuvio) 1.0.15**: oynatıcı ve ikincil bağlantılar güncellendi.
+
+## [1.10.40] - 2026-11-30
+
+### Düzeltildi
+- **DiziDad (Nuvio) 1.0.16**: oynatıcı ve ikincil bağlantılar güncellendi.
+
+## [1.10.39] - 2026-11-30
+
+### Düzeltildi
+- **MinikaGO v13**: oynatıcı ve akış çıkarıcı güncellendi.
+
+## [1.10.38] - 2026-11-30
+
+### Düzeltildi
+- **Cizgimax (Nuvio) 1.0.15**: ikincil oynatıcı ve embed adresleri güncellendi.
+
+## [1.10.37] - 2026-11-30
+
+### Düzeltildi
+- **JetFilmizle v14**: ana sayfa kategori ve görsel seçicileri güncellendi.
+
 ## [1.10.36] - 2026-12-01
 
 ### Düzeltildi
