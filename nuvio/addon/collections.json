@@ -1,0 +1,852 @@
+[
+  {
+    "id": "bb-col-kesif",
+    "title": "BigBull · Öne Çıkanlar",
+    "backdropImageUrl": null,
+    "pinToTop": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "folders": [
+      {
+        "id": "bb-f-populer",
+        "title": "Popüler",
+        "coverEmoji": "🔥",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt33764258/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt33764258/img",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "movie",
+            "catalogId": "grp-popular-movie",
+            "genre": null,
+            "title": "Popüler Filmler"
+          },
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "series",
+            "catalogId": "grp-popular-series",
+            "genre": null,
+            "title": "Popüler Diziler"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-yeni",
+        "title": "Son Eklenenler",
+        "coverEmoji": "🆕",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt0251160/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt0251160/img",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "movie",
+            "catalogId": "grp-latest-movie",
+            "genre": null,
+            "title": "Son Eklenen Filmler"
+          },
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "series",
+            "catalogId": "grp-latest-series",
+            "genre": null,
+            "title": "Son Eklenen Diziler"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-imdb",
+        "title": "IMDb Puanı Yüksek",
+        "coverEmoji": "⭐",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt0080684/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt0080684/img",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "movie",
+            "catalogId": "grp-top-movie",
+            "genre": null,
+            "title": "Yüksek Puanlı Filmler"
+          },
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "series",
+            "catalogId": "grp-top-series",
+            "genre": null,
+            "title": "Yüksek Puanlı Diziler"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-yerli",
+        "title": "Yerli",
+        "coverEmoji": "🇹🇷",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt41228546/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt41228546/img",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "movie",
+            "catalogId": "grp-yerli-movie",
+            "genre": null,
+            "title": "Yerli Filmler"
+          },
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "series",
+            "catalogId": "grp-yerli-series",
+            "genre": null,
+            "title": "Yerli Diziler"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-yesilcam",
+        "title": "Yeşilçam",
+        "coverEmoji": "🎞️",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://live.metahub.space/background/medium/tt5846554/img",
+        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt5846554/img",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "movie",
+            "catalogId": "grp-yesilcam",
+            "genre": null,
+            "title": "Yeşilçam Filmleri"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-anime-asya",
+        "title": "Anime & Asya",
+        "coverEmoji": "🎌",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt21030032/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt21030032/img",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "series",
+            "catalogId": "grp-anime",
+            "genre": null,
+            "title": "Anime"
+          },
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "series",
+            "catalogId": "grp-asya",
+            "genre": null,
+            "title": "Asya & Kore"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-cocuk-belgesel",
+        "title": "Çocuk & Belgesel",
+        "coverEmoji": "🧸",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt6046238/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt6046238/img",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "series",
+            "catalogId": "grp-kids",
+            "genre": null,
+            "title": "Çizgi Film & Çocuk"
+          },
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "series",
+            "catalogId": "grp-documentary",
+            "genre": null,
+            "title": "Belgeseller"
+          }
+        ],
+        "catalogSources": []
+      }
+    ]
+  },
+  {
+    "id": "bb-col-turler",
+    "title": "BigBull · Türler",
+    "backdropImageUrl": null,
+    "pinToTop": false,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "folders": [
+      {
+        "id": "bb-f-tur-aksiyon",
+        "title": "Aksiyon",
+        "coverEmoji": "💥",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt27419420/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt27419420/img",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "movie",
+            "catalogId": "grp-popular-movie",
+            "genre": "Aksiyon",
+            "title": "Aksiyon Filmleri"
+          },
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "series",
+            "catalogId": "grp-popular-series",
+            "genre": "Aksiyon",
+            "title": "Aksiyon Dizileri"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-tur-dram",
+        "title": "Dram",
+        "coverEmoji": "🎭",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt36413910/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt36413910/img",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "movie",
+            "catalogId": "grp-popular-movie",
+            "genre": "Dram",
+            "title": "Dram Filmleri"
+          },
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "series",
+            "catalogId": "grp-popular-series",
+            "genre": "Dram",
+            "title": "Dram Dizileri"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-tur-komedi",
+        "title": "Komedi",
+        "coverEmoji": "😂",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt32588798/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt32588798/img",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "movie",
+            "catalogId": "grp-popular-movie",
+            "genre": "Komedi",
+            "title": "Komedi Filmleri"
+          },
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "series",
+            "catalogId": "grp-popular-series",
+            "genre": "Komedi",
+            "title": "Komedi Dizileri"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-tur-gerilim",
+        "title": "Gerilim",
+        "coverEmoji": "😱",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt26657236/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt26657236/img",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "movie",
+            "catalogId": "grp-popular-movie",
+            "genre": "Gerilim",
+            "title": "Gerilim Filmleri"
+          },
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "series",
+            "catalogId": "grp-popular-series",
+            "genre": "Gerilim",
+            "title": "Gerilim Dizileri"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-tur-bilim-kurgu",
+        "title": "Bilim Kurgu",
+        "coverEmoji": "🚀",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt8879928/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt8879928/img",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "movie",
+            "catalogId": "grp-popular-movie",
+            "genre": "Bilim Kurgu",
+            "title": "Bilim Kurgu Filmleri"
+          },
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "series",
+            "catalogId": "grp-popular-series",
+            "genre": "Bilim Kurgu",
+            "title": "Bilim Kurgu Dizileri"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-tur-suc",
+        "title": "Suç",
+        "coverEmoji": "🕵️",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt33852162/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt33852162/img",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "movie",
+            "catalogId": "grp-popular-movie",
+            "genre": "Suç",
+            "title": "Suç Filmleri"
+          },
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "series",
+            "catalogId": "grp-popular-series",
+            "genre": "Suç",
+            "title": "Suç Dizileri"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-tur-korku",
+        "title": "Korku",
+        "coverEmoji": "👻",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt31170389/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt31170389/img",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "movie",
+            "catalogId": "grp-popular-movie",
+            "genre": "Korku",
+            "title": "Korku Filmleri"
+          },
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "series",
+            "catalogId": "grp-popular-series",
+            "genre": "Korku",
+            "title": "Korku Dizileri"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-tur-macera",
+        "title": "Macera",
+        "coverEmoji": "🗺️",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt32890033/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt32890033/img",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "movie",
+            "catalogId": "grp-popular-movie",
+            "genre": "Macera",
+            "title": "Macera Filmleri"
+          },
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "series",
+            "catalogId": "grp-popular-series",
+            "genre": "Macera",
+            "title": "Macera Dizileri"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-tur-fantastik",
+        "title": "Fantastik",
+        "coverEmoji": "✨",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://live.metahub.space/background/medium/tt33382323/img",
+        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt33382323/img",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "movie",
+            "catalogId": "grp-popular-movie",
+            "genre": "Fantastik",
+            "title": "Fantastik Filmleri"
+          },
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "series",
+            "catalogId": "grp-popular-series",
+            "genre": "Fantastik",
+            "title": "Fantastik Dizileri"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-tur-romantik",
+        "title": "Romantik",
+        "coverEmoji": "❤️",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt39316936/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt39316936/img",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "movie",
+            "catalogId": "grp-popular-movie",
+            "genre": "Romantik",
+            "title": "Romantik Filmleri"
+          },
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "series",
+            "catalogId": "grp-popular-series",
+            "genre": "Romantik",
+            "title": "Romantik Dizileri"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-tur-gizem",
+        "title": "Gizem",
+        "coverEmoji": "🔍",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt27165187/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt27165187/img",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "movie",
+            "catalogId": "grp-popular-movie",
+            "genre": "Gizem",
+            "title": "Gizem Filmleri"
+          },
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "series",
+            "catalogId": "grp-popular-series",
+            "genre": "Gizem",
+            "title": "Gizem Dizileri"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-tur-animasyon",
+        "title": "Animasyon",
+        "coverEmoji": "🎨",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://live.metahub.space/background/medium/tt37232950/img",
+        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt37232950/img",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "movie",
+            "catalogId": "grp-popular-movie",
+            "genre": "Animasyon",
+            "title": "Animasyon Filmleri"
+          },
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "series",
+            "catalogId": "grp-popular-series",
+            "genre": "Animasyon",
+            "title": "Animasyon Dizileri"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-tur-aile",
+        "title": "Aile",
+        "coverEmoji": "👨‍👩‍👧‍👦",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt30825738/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt30825738/img",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "movie",
+            "catalogId": "grp-popular-movie",
+            "genre": "Aile",
+            "title": "Aile Filmleri"
+          },
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "series",
+            "catalogId": "grp-popular-series",
+            "genre": "Aile",
+            "title": "Aile Dizileri"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-tur-tarih",
+        "title": "Tarih",
+        "coverEmoji": "🏛️",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt15095848/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt15095848/img",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "movie",
+            "catalogId": "grp-popular-movie",
+            "genre": "Tarih",
+            "title": "Tarih Filmleri"
+          },
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "series",
+            "catalogId": "grp-popular-series",
+            "genre": "Tarih",
+            "title": "Tarih Dizileri"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-tur-savas",
+        "title": "Savaş",
+        "coverEmoji": "⚔️",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt36943034/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt36943034/img",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "movie",
+            "catalogId": "grp-popular-movie",
+            "genre": "Savaş",
+            "title": "Savaş Filmleri"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-tur-belgesel",
+        "title": "Belgesel",
+        "coverEmoji": "🌍",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt9244578/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt9244578/img",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "series",
+            "catalogId": "grp-popular-series",
+            "genre": "Belgesel",
+            "title": "Belgesel Dizileri"
+          }
+        ],
+        "catalogSources": []
+      }
+    ]
+  },
+  {
+    "id": "bb-col-canli",
+    "title": "BigBull · Canlı TV",
+    "backdropImageUrl": null,
+    "pinToTop": false,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "folders": [
+      {
+        "id": "bb-f-live-canlitv-general",
+        "title": "Ulusal",
+        "coverEmoji": "📺",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://bigbullapp.github.io/assets/logo.png",
+        "heroBackdropUrl": "https://bigbullapp.github.io/assets/logo.png",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "tv",
+            "catalogId": "canlitv-general",
+            "genre": null,
+            "title": "Ulusal"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-live-canlitv-sports",
+        "title": "Spor",
+        "coverEmoji": "⚽",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://bigbullapp.github.io/assets/logo.png",
+        "heroBackdropUrl": "https://bigbullapp.github.io/assets/logo.png",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "tv",
+            "catalogId": "canlitv-sports",
+            "genre": null,
+            "title": "Spor"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-live-canlitv-news",
+        "title": "Haber",
+        "coverEmoji": "📰",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://bigbullapp.github.io/assets/logo.png",
+        "heroBackdropUrl": "https://bigbullapp.github.io/assets/logo.png",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "tv",
+            "catalogId": "canlitv-news",
+            "genre": null,
+            "title": "Haber"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-live-canlitv-documentary",
+        "title": "Belgesel & Yaşam",
+        "coverEmoji": "🦁",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://bigbullapp.github.io/assets/logo.png",
+        "heroBackdropUrl": "https://bigbullapp.github.io/assets/logo.png",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "tv",
+            "catalogId": "canlitv-documentary",
+            "genre": null,
+            "title": "Belgesel & Yaşam"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-live-canlitv-kids",
+        "title": "Çocuk",
+        "coverEmoji": "🧸",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://bigbullapp.github.io/assets/logo.png",
+        "heroBackdropUrl": "https://bigbullapp.github.io/assets/logo.png",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "tv",
+            "catalogId": "canlitv-kids",
+            "genre": null,
+            "title": "Çocuk"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-live-canlitv-music",
+        "title": "Müzik",
+        "coverEmoji": "🎵",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://bigbullapp.github.io/assets/logo.png",
+        "heroBackdropUrl": "https://bigbullapp.github.io/assets/logo.png",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "tv",
+            "catalogId": "canlitv-music",
+            "genre": null,
+            "title": "Müzik"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-live-canlitv",
+        "title": "Tüm Kanallar",
+        "coverEmoji": "📡",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://bigbullapp.github.io/assets/logo.png",
+        "heroBackdropUrl": "https://bigbullapp.github.io/assets/logo.png",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "tv",
+            "catalogId": "canlitv",
+            "genre": null,
+            "title": "Tüm Kanallar"
+          }
+        ],
+        "catalogSources": []
+      }
+    ]
+  }
+]
