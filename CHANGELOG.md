@@ -5,6 +5,25 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.32] - 2026-11-30
+
+### Düzeltildi
+- **JetFilmizle**: yeni adresine taşındı, film arama ve oynatma sorunları giderildi.
+- **Sinemakolik**: arama ve film oynatma sorunları giderildi.
+- **Zdizi**: dizi ve film oynatma sorunu giderildi.
+- **CanliTV**: Sinema ve Yabancı Kanallar kategorileri geri getirildi.
+- **Nuvio Film Kaynakları**: BiCaps, FilmMakinesi, FullHDFilm, HDFilmİzleBest, LiderFilm ve 720pİzle kaynaklarında filmlerin bulunamaması sorunu düzeltildi.
+
+## [1.10.31] - 2026-11-30
+
+### Düzeltildi
+- **HDFilmCehennemi2 (Nuvio) 1.0.17**: oynatıcı ve ikincil bağlantılar güncellendi.
+
+## [1.10.30] - 2026-11-30
+
+### Düzeltildi
+- **CanliTV v17**: ana sayfa kategori ve görsel seçicileri güncellendi.
+
 ## [1.10.29] - 2026-11-30
 
 ### Eklendi
