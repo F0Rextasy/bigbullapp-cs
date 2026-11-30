@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.41",
+  "version": "1.10.44",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -49,7 +49,7 @@
       "id": "zdizi",
       "name": "Zdizi",
       "description": "Zdizi yerli/yabanci dizi ve film arsivi (Dosyaload BePlayer HLS).",
-      "version": "1.0.14",
+      "version": "1.0.15",
       "author": "bigbull",
       "supportedTypes": [
         "tv",
@@ -1188,7 +1188,7 @@
       "id": "selcukflix",
       "name": "SelcukFlix",
       "description": "SelcukFlix - Turkce dublaj/altyazili film ve diziler; PBKDF2+SHA512 player token -> HLS master.",
-      "version": "1.1.22",
+      "version": "1.1.23",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
