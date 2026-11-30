@@ -57,7 +57,9 @@ https://katalog.bigbullapp.com/manifest.json
 https://katalog.bigbullapp.com/collections.json
 ```
 
-*Ne işe yarar?* Ana ekranı şişirmeden **Öne Çıkanlar**, **15+ Türkçe Tür** (Aksiyon, Dram, Komedi, Bilim Kurgu, Korku…) ve **Canlı TV** klasör raflarını ekler; TMDB anahtarı gerekmez (`Nuvio → Ayarlar → Koleksiyonlar → İçe Aktar`).
+*Ne işe yarar?* Ana ekranı şişirmeden **Öne Çıkanlar**, **16 Türkçe Tür** (Aksiyon, Dram, Komedi, Bilim Kurgu, Korku…) ve **Canlı TV** klasör raflarını ekler; TMDB anahtarı gerekmez.
+- **NuvioTV:** `Ayarlar → Koleksiyonlar → İçe Aktar → URL` alanına yukarıdaki adresi yapıştırın.
+- **NuvioMobile:** NuvioMobile yalnızca ham JSON metnini içe aktarır (URL çekmez). Web sitesindeki **"JSON Kopyala (Mobil)"** butonunu kullanın veya yukarıdaki adresi tarayıcıda açıp tüm JSON içeriğini kopyalayarak `Ayarlar → Koleksiyonlar → İçe Aktar` kutusuna yapıştırın.
 
 **Nuvio Özel Rozet Paketi (Badge URL · İsteğe Bağlı):**
 
