@@ -5,6 +5,13 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.51] - 2026-12-02
+
+### Düzeltildi
+- **Nuvio kaynak doğruluğu**: film ve dizilerde yanlış içerik, kısa reklam/tanıtım videosu veya canlı yayın açılması sorunları giderildi.
+- **Tüm Nuvio sağlayıcıları**: doğru film, dizi, yıl ve bölüm eşleşmesi ile oynatılabilir akış doğrulaması güçlendirildi.
+- **DiziFilmIzle, FilmDozu, HDFilmDelisi, HDFilmDiziIzle, InatTV, KanalD, KralFilmIzle, MinikaÇocuk, StarTV ve WebFilmIzle**: yanlış kaynak ve tanıtım videosu açılma sorunları düzeltildi.
+
 ## [1.10.50] - 2026-12-01
 
 ### Düzeltildi
