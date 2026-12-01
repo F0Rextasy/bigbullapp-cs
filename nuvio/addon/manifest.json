@@ -1,6 +1,6 @@
 {
   "id": "org.bigbull.trcatalog",
-  "version": "1.10.49",
+  "version": "1.10.50",
   "name": "BigBullApp Katalog",
   "description": "Popüler filmler ve diziler, son eklenenler, IMDb puanı yüksek yapımlar, yerli, Yeşilçam, anime, Asya, çizgi film, belgesel ve canlı TV birleşik kataloğu. Tür filtresi ve sayfalama destekler.",
   "logo": "https://bigbullapp.github.io/assets/logo.png",
@@ -142,8 +142,7 @@
             "Gizem",
             "Animasyon",
             "Aile",
-            "Tarih",
-            "Belgesel"
+            "Tarih"
           ]
         },
         {
@@ -177,8 +176,7 @@
             "Romantik",
             "Gizem",
             "Animasyon",
-            "Aile",
-            "Tarih"
+            "Aile"
           ]
         },
         {
@@ -204,7 +202,6 @@
             "Dram",
             "Komedi",
             "Gerilim",
-            "Bilim Kurgu",
             "Suç",
             "Korku",
             "Macera",
@@ -234,11 +231,11 @@
           "name": "genre",
           "isRequired": false,
           "options": [
+            "Aksiyon",
             "Dram",
             "Komedi",
-            "Suç",
-            "Romantik",
-            "Aile"
+            "Korku",
+            "Romantik"
           ]
         }
       ],
@@ -258,7 +255,6 @@
             "Aksiyon",
             "Dram",
             "Komedi",
-            "Gerilim",
             "Suç",
             "Romantik",
             "Gizem",
@@ -332,15 +328,12 @@
           "name": "genre",
           "isRequired": false,
           "options": [
-            "Aksiyon",
             "Dram",
             "Komedi",
             "Suç",
             "Fantastik",
             "Romantik",
-            "Gizem",
-            "Aile",
-            "Tarih"
+            "Gizem"
           ]
         },
         {
@@ -383,7 +376,6 @@
           "name": "genre",
           "isRequired": false,
           "options": [
-            "Dram",
             "Suç",
             "Aile",
             "Tarih",
