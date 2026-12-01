@@ -25,8 +25,8 @@
 | İstemci / Hizmet | Kapsam |
 | :--- | :--- |
 | **Cloudstream** | **139 modül** |
-| **Nuvio** | **140 plugin** (+ Katalog addon'u) |
-| **Canlı TV** | **183 kanal** (7 kategori · Cloudstream + Nuvio addon) |
+| **Nuvio** | **136 plugin** (+ Katalog addon'u) |
+| **Canlı TV** | **182 kanal** (7 kategori · Cloudstream + Nuvio addon) |
 
 > [!TIP]
 > **Cloudstream'e tek tıkla veya kısa kodla ekleyin (VPN gerekmez):** Yukarıdaki **Cloudstream'e Tek Tıkla Ekle** butonuna dokunun ya da Cloudstream **release** sürümlerinde `!bigbull` kısa kodunu kullanın (VPN gerekmez). Alternatif olarak `bigbullapp` kısa kodu yalnızca VPN açıkken çalışır; doğrudan kurulum için aşağıdaki depo adresini de kopyalayabilirsiniz.

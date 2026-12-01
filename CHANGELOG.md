@@ -5,6 +5,11 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.48] - 2026-12-01
+
+### Düzeltildi
+- **Dizikorea3 v14**: ana sayfa kategori ve görsel seçicileri güncellendi.
+
 ## [1.10.47] - 2026-12-01
 
 ### Düzeltildi
