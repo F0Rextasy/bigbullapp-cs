@@ -5,6 +5,13 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.52] - 2026-12-02
+
+### Düzeltildi
+- **Izle7**: yeniden etkinleştirildi ve bölüm oynatma sorunu giderildi.
+- **Filmmirasım, MinikaÇocuk, OnlineDizi ve WebdramaTurkey2**: bölüm bulma, oynatma ve açılma sorunları düzeltildi.
+- **CanliTV**: Sinema kategorisinin boş görünmesi sorunu giderildi.
+
 ## [1.10.51] - 2026-12-02
 
 ### Düzeltildi
