@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.44",
+  "version": "1.10.45",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -1657,26 +1657,6 @@
       ]
     },
     {
-      "id": "izle7",
-      "name": "Izle7",
-      "description": "Kanal 7 resmi dizi ve TV filmi arşivi; Dailymotion HLS akışları.",
-      "version": "1.0.14",
-      "author": "bigbull",
-      "supportedTypes": [
-        "tv",
-        "movie"
-      ],
-      "filename": "providers/izle7.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/izle7.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
       "id": "izlefilm",
       "name": "IzleFilm",
       "description": "IzleFilm Turkce dublaj ve altyazili filmler (OkRu).",
@@ -2766,6 +2746,26 @@
         "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/diziboxtv.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "izle7",
+      "name": "Izle7",
+      "description": "Kanal 7 resmi dizi ve TV filmi arşivi; Dailymotion HLS akışları.",
+      "version": "1.0.15",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "providers/izle7.js",
+      "enabled": false,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/icons/izle7.png",
       "contentLanguage": [
         "tr"
       ]
