@@ -5,6 +5,17 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.49] - 2026-12-01
+
+### Düzeltildi
+- **FilmBurada**: yeni adresine taşındı, film ve dizi oynatma sorunu giderildi.
+- **KoreanTurk**: bölüm yüklenme ve oynatma sorunu düzeltildi.
+- **SonAnime**: bölüm açılmama sorunu giderildi.
+- **Dizikorea3, FilmDozu, Filmkovası, HDFilmDiziIzle ve Asya Fanatikleri**: video açılmama ve gecikme sorunları düzeltildi.
+- **OnlineFilmizle, BelgeselX, Ddizi ve OnlineDizi**: içerik bulunamama ve oynatma sorunları giderildi.
+- **TV8 ve WebdramaTurkey2**: bölüm eşleşme ve oynatma kararlılığı iyileştirildi.
+- **Genel iyileştirmeler**: tüm eklentilerde oynatma güvenilirliği, ana sayfa yükleme hızı ve Nuvio kaynak uyumluluğu artırıldı.
+
 ## [1.10.48] - 2026-12-01
 
 ### Düzeltildi
