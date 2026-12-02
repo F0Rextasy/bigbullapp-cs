@@ -5,6 +5,11 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.54] - 2026-12-02
+
+### Düzeltildi
+- **SelcukFlix (Nuvio) 1.1.28**: oynatıcı ve ikincil bağlantılar güncellendi.
+
 ## [1.10.53] - 2026-12-02
 
 ### Düzeltildi
