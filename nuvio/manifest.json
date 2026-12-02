@@ -1,9 +1,31 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.57",
+  "version": "1.10.58",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
+    {
+      "id": "bigbullpremium",
+      "name": "BigBullApp Premium",
+      "description": "BigBullApp Premium — 4K/1080p/720p orijinal dil ve otomatik Turkce altyazili film/dizi kaynagi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/bigbullpremium.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mkv"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
     {
       "id": "dizilife",
       "name": "DiziLife",
@@ -149,7 +171,7 @@
       "id": "kralfilmizle",
       "name": "KralFilmizle",
       "description": "KralFilmizle Turkce dublaj ve altyazili HD film arsivi (Hotstream BePlayer HLS).",
-      "version": "1.0.19",
+      "version": "1.0.20",
       "author": "bigbull",
       "supportedTypes": [
         "movie"
@@ -1188,7 +1210,7 @@
       "id": "selcukflix",
       "name": "SelcukFlix",
       "description": "SelcukFlix - Turkce dublaj/altyazili film ve diziler; PBKDF2+SHA512 player token -> HLS master.",
-      "version": "1.1.28",
+      "version": "1.1.29",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -1346,7 +1368,7 @@
       "id": "ddizi",
       "name": "Ddizi",
       "description": "Ddizi yerli dizi arşivi; bölümler jwplayer HLS (tabii) olarak açılır.",
-      "version": "1.0.29",
+      "version": "1.0.30",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -1440,6 +1462,26 @@
       ]
     },
     {
+      "id": "canlitv-spor",
+      "name": "CanliTV Spor",
+      "description": "CanliTV canli yayin akis cozucu (HLS).",
+      "version": "1.0.1",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/canlitv-spor.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "cizgimax",
       "name": "Cizgimax",
       "description": "Cizgimax cizgi film, anime ve dizi arsivi (tau-video, ok.ru, vidmoly, mail.ru).",
@@ -1463,7 +1505,7 @@
       "id": "dizibak",
       "name": "DiziBak",
       "description": "DiziBak Turkce altyazili yabanci ve Asya dizi arsivi.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -1640,7 +1682,7 @@
       "id": "inattvdizi",
       "name": "InatTV Dizi",
       "description": "InatTV yabanci, yerli ve platform dizileri katalogu (imzali liste + AES cozumleyici, HLS).",
-      "version": "1.0.26",
+      "version": "1.0.28",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -1659,7 +1701,7 @@
       "id": "inattvfilmler",
       "name": "InatTV Filmler",
       "description": "InatTV yerli ve Mubi film katalogu (imzali liste + AES cozumleyici, HLS/MP4; 4K film kataloglari upstream'de kapatildi).",
-      "version": "1.0.28",
+      "version": "1.0.29",
       "author": "bigbull",
       "supportedTypes": [
         "movie"
@@ -2432,7 +2474,7 @@
       "id": "minikago",
       "name": "MinikaGO",
       "description": "MinikaGO çocuk VOD arşivi; doğrudan MP4 akışları.",
-      "version": "1.0.19",
+      "version": "1.0.20",
       "author": "bigbull",
       "supportedTypes": [
         "tv",
@@ -2451,7 +2493,7 @@
     {
       "id": "onepacetr",
       "name": "Onepacetr",
-      "description": "One Pace TR Turkce altyazili One Piece fan-edit arsivi (Google Drive, Vidmoly, OkRu).",
+      "description": "One Pace TR Turkce altyazili One Piece fan-edit arsivi (Direkt 1080p MP4, Google Drive).",
       "version": "1.0.18",
       "author": "bigbull",
       "supportedTypes": [
@@ -2725,66 +2767,6 @@
         "mp4"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/youtubedizifilm.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "cizgivedizi",
-      "name": "CizgiVeDizi",
-      "description": "CizgiVeDizi Turkce cizgi dizi, anime, dizi ve film arsivi (sunucu 2 MB Range + 60 sn cerez siniri nedeniyle Nuvio'da varsayilan kapali).",
-      "version": "1.0.19",
-      "author": "bigbull",
-      "supportedTypes": [
-        "tv",
-        "movie"
-      ],
-      "filename": "providers/cizgivedizi.js",
-      "enabled": false,
-      "formats": [
-        "mp4"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/cizgivedizi.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "deokwave",
-      "name": "Deokwave",
-      "description": "Deokwave Turkce altyazili anime arsivi (token MP4 + embedler).",
-      "version": "1.0.19",
-      "author": "bigbull",
-      "supportedTypes": [
-        "tv"
-      ],
-      "filename": "providers/deokwave.js",
-      "enabled": false,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/deokwave.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "diziboxtv",
-      "name": "DiziBoxTv",
-      "description": "DiziBoxTv dizi ve film arsivi (AES player + HLS).",
-      "version": "1.0.19",
-      "author": "bigbull",
-      "supportedTypes": [
-        "tv",
-        "movie"
-      ],
-      "filename": "providers/diziboxtv.js",
-      "enabled": false,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/diziboxtv.png",
       "contentLanguage": [
         "tr"
       ]

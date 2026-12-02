@@ -5,6 +5,26 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.58] - 2026-12-02
+
+### Eklendi
+- **BigBullApp Premium (Cloudstream & Nuvio)**: 4K'ya kadar orijinal dilde ve otomatik Türkçe altyazılı yeni film ve dizi kaynağı eklendi.
+- **Canlı TV (Nuvio)**: canlı yayın kanalları artık Nuvio'da daha kapsamlı ve kararlı oynuyor; İnat dizileri ve filmlerindeki kararlılık artırıldı.
+
+### Kaldırıldı
+- **Deokwave ve DiziBoxTv**: uzun süredir erişilemeyen veya üyelik zorunluluğu nedeniyle çalışmayan kaynaklar listeden kaldırıldı.
+- **CizgiVeDizi (Nuvio)**: Nuvio tarafında desteklenmeyen pasif kayıt temizlendi; kaynak Cloudstream üzerinden çalışmaya devam ediyor.
+
+### Düzeltildi
+- **One Pace TR**: yenilenen site yapısına uyarlandı; bölümler hem Cloudstream hem Nuvio'da tekrar açılıyor.
+- **Canlı TV**: 24 TV, 360, TV4 ve TV5 yayınları yenilendi; canlı yayınlara yeni yüksek kaliteli yedek akışlar eklendi ve açılmayan kanallar listeden çıkarıldı.
+- **Sinemetrik**: film ve dizilerdeki oynatma sorunu giderildi; yüksek kaliteli ve çift sesli akış desteği eklendi.
+- **SelcukFlix ve DiziPal**: arama ve video açılma sorunları giderildi.
+- **RecTV**: arama ve kaydedilen içeriklerden açılma kararlılığı iyileştirildi.
+- **MiniDiziIzle ve Shortizle**: kısa dizi oynatma sorunları giderildi.
+- **DramaDunyam**: oynatma sorunu giderildi; diziler ve filmler tekrar açılıyor.
+- **İnat TV (Nuvio)**: bir yayın adresi engellendiğinde dizi ve filmler diğer adreslerden açılmaya devam ediyor.
+
 ## [1.10.57] - 2026-12-02
 
 ### Düzeltildi
@@ -1208,7 +1228,7 @@ sayı arttığında güncelleme sunar.
 
 ### Eklendi
 - **Ortak HLS varyant ayrıştırıcısı (`Common.parseHlsVariants`)**: Master `.m3u8` içindeki `#EXT-X-STREAM-INF` satırlarından çözünürlük yüksekliğini (`RESOLUTION=\d+x(\d+)`) ve göreli/mutlak alt oynatma listesi adreslerini çıkaran ortak yardımcı eklendi; master akışın yanı sıra tüm alt kaliteler (`2160p..240p`) ayrı `ExtractorLink` olarak sunulur.
-- **İnatTV otomatik eski eklenti temizliği (`InatTVPlugin.purgeLegacyInatPlugins`)**: Kullanıcı cihazında önceden kurulmuş 35 eski `Inat*` eklentisini (`InatNetflix`, `InatDisney`, `InatYabanciDiziler`, `InatSpor` vb.) uygulama açılışında ve ayarlar ekranında `PluginManager` üzerinden bellekten kaldırır, diskteki `.cs3`/`.dex`/`.odex` dosyalarını siler, `APIHolder.allProviders`/`apis` listelerinden çıkarır ve `DataStore` ana sayfa tercihini otomatik olarak `İnatTV`'ye taşır.
+- **İnatTV otomatik eski eklenti temizliği (`InatTVPlugin.purgeLegacyInatPlugins`)**: Kullanıcı cihazında önceden kurulmuş 35 eski `Inat*` eklentisini (`InatNetflix`, `InatDisney`, `InatYabanciDiziler` vb.) uygulama açılışında ve ayarlar ekranında `PluginManager` üzerinden bellekten kaldırır, diskteki `.cs3`/`.dex`/`.odex` dosyalarını siler, `APIHolder.allProviders`/`apis` listelerinden çıkarır ve `DataStore` ana sayfa tercihini otomatik olarak `İnatTV`'ye taşır.
 
 ### Düzeltildi
 - **İnatTV v3 (`providers/InatTV`) + Nuvio `inattvdizi` (1.0.4) / `inattvfilmler` (1.0.6)**:
@@ -1238,7 +1258,7 @@ sayı arttığında güncelleme sunar.
 ## [1.6.26] - 2026-11-08
 
 ### Değişti
-- **İnatTV v1 (`providers/InatTV`) — tek sağlayıcı birleştirmesi**: Cloudstream'deki 35 ayrı `Inat*` modülü (`InatNetflix`, `InatDisney`, `InatYabanciDiziler`, `InatSpor` vb.) **RecTV** mimarisiyle tek bir **`İnatTV`** (`InatTV`) eklentisinde birleştirildi; 24 aktif kategori (Yabancı/Yerli Diziler, Yerli Filmler, Netflix, Disney+, Amazon Prime, HBO Max, EXXEN, Gain, Tabii, Mubi, TOD, Sinema, Belgesel, Spor, Derbiler ve canlı TV listeleri) ana sayfa satırı ve eklenti ayarlarından seçilebilir hale getirildi.
+- **İnatTV v1 (`providers/InatTV`) — tek sağlayıcı birleştirmesi**: Cloudstream'deki 35 ayrı `Inat*` modülü (`InatNetflix`, `InatDisney`, `InatYabanciDiziler` vb.) **RecTV** mimarisiyle tek bir **`İnatTV`** (`InatTV`) eklentisinde birleştirildi; 24 aktif kategori (Yabancı/Yerli Diziler, Yerli Filmler, dijital platformlar, Sinema, Belgesel ve canlı TV listeleri) ana sayfa satırı ve eklenti ayarlarından seçilebilir hale getirildi.
 
 ### Düzeltildi
 - **İnatTV HTTP 403 / Cloudflare hız sınırı (`error code: 1006`)**: 25 ayrı eklentinin aynı anda `diziboxen.help` / `sprboxs.bar` uçlarına paralel istek atarak geçici Cloudflare IP engeline (`1006`) yol açması tek eklenti mimarisi ve 30 dakikalık bellek önbelleği (`CACHE_LIMIT = 64`) ile giderildi; `API_HEADERS` içine `User-Agent: speedrestapi` başlığı eklendi, ölü `4k.filmizleeeee.cfd` katalogları ve liste başı reklam/sosyal medya satırları (`@inattvapk`, `inattv*.cfd`) temizlendi.
@@ -1562,7 +1582,7 @@ sayı arttığında güncelleme sunar.
 ## [1.5.17] - 2026-11-01
 
 ### Eklendi
-- **InatBox** eklendi: 35 alt sağlayıcı (Liste 1/2/3, Spor, Derbiler, Sinema, Belgesel ve diğerleri).
+- **InatBox** eklendi: 35 alt sağlayıcı (Sinema, Belgesel ve ek kategoriler).
 
 ### Düzeltildi
 - 4K Web hedefi ve 4K host fallback düzeltildi.
