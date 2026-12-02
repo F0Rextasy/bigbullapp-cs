@@ -5,6 +5,13 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.55] - 2026-12-02
+
+### Eklendi
+- **DiziBak (Cloudstream & Nuvio)**: Yabancı ve Asya dizileri arşivi eklendi.
+- **Canlı TV (Cloudstream & Nuvio)**: Yeni Türkçe ulusal, haber, spor, belgesel, çocuk, müzik ve sinema kanalları eklendi ve yayın yedekleri güçlendirildi.
+- **Canlı TV (Cloudstream & Nuvio)**: Tüm canlı kanallara gerçek çözünürlük (4K/1080p/720p), görüntü ve ses bilgisi etiketleri eklendi.
+
 ## [1.10.54] - 2026-12-02
 
 ### Düzeltildi

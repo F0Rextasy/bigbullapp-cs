@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.54",
+  "version": "1.10.55",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -1455,6 +1455,25 @@
         "mp4"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/cizgimax.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "dizibak",
+      "name": "DiziBak",
+      "description": "DiziBak Turkce altyazili yabanci ve Asya dizi arsivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/dizibak.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
