@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.59",
+  "version": "1.10.61",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -63,26 +63,6 @@
         "mp4"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/dizifilmizle.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "zdizi",
-      "name": "Zdizi",
-      "description": "Zdizi yerli/yabanci dizi ve film arsivi (Dosyaload BePlayer HLS).",
-      "version": "1.0.20",
-      "author": "bigbull",
-      "supportedTypes": [
-        "tv",
-        "movie"
-      ],
-      "filename": "providers/zdizi.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/zdizi.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2767,6 +2747,26 @@
         "mp4"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/youtubedizifilm.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "zdizi",
+      "name": "Zdizi",
+      "description": "Zdizi yerli/yabanci dizi ve film arsivi (Dosyaload BePlayer HLS).",
+      "version": "1.0.21",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "providers/zdizi.js",
+      "enabled": false,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/icons/zdizi.png",
       "contentLanguage": [
         "tr"
       ]
