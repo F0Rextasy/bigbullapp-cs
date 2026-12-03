@@ -5,6 +5,13 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.59] - 2026-12-03
+
+### Düzeltildi
+- **Nuvio kaynak sıralaması**: Tüm Nuvio eklentilerinde en yüksek çözünürlüklü kaynaklar (4K, 2K, 1080p, 720p) artık her zaman en üstte listelenir.
+- **BigBullApp Premium (Cloudstream & Nuvio)**: Oynatma ekranı açılış hızı belirgin şekilde hızlandırıldı ve oyuncu görselleri daha net hale getirildi.
+- **Önerilenler listesi (Cloudstream)**: BigBullApp Premium ve öneri sunan tüm sağlayıcılarda önerilen içerikler tekrar ve kapaksız kayıtlar temizlenerek daha düzenli hale getirildi.
+
 ## [1.10.58] - 2026-12-02
 
 ### Eklendi
