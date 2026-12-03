@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.64",
+  "version": "1.10.65",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -484,7 +484,7 @@
       "id": "dizidad",
       "name": "DiziDad",
       "description": "DiziDad yabanci, Kore, Hint ve Netflix dizileri arsivi (FirePlayer HLS).",
-      "version": "1.0.21",
+      "version": "1.0.22",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -1540,26 +1540,6 @@
       ]
     },
     {
-      "id": "dizikutusu",
-      "name": "DiziKutusu",
-      "description": "DiziKutusu yabanci ve Kore dizileri (VK + OkRu + Vidmoly).",
-      "version": "1.0.19",
-      "author": "bigbull",
-      "supportedTypes": [
-        "tv"
-      ],
-      "filename": "providers/dizikutusu.js",
-      "enabled": true,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dizikutusu.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
       "id": "dmax",
       "name": "DMAX",
       "description": "DMAX Türkiye program arşivi; bölümler DYG Video HLS adresiyle açılır.",
@@ -2016,7 +1996,7 @@
       "id": "asyadizileriizle",
       "name": "Asyadizileriizle",
       "description": "Asyadizileriizle Kore ve Asya dizileri/filmleri (Vidmoly + OkRu).",
-      "version": "1.0.19",
+      "version": "1.0.20",
       "author": "bigbull",
       "supportedTypes": [
         "tv",
@@ -2310,25 +2290,6 @@
         "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/dramadunyam.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "dramavakti",
-      "name": "DramaVakti",
-      "description": "DramaVakti Turkce altyazili ve dublajli dikey mini dizi arsivi (HLS).",
-      "version": "1.0.20",
-      "author": "bigbull",
-      "supportedTypes": [
-        "tv"
-      ],
-      "filename": "providers/dramavakti.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dramavakti.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2733,6 +2694,26 @@
       ]
     },
     {
+      "id": "dizikutusu",
+      "name": "DiziKutusu",
+      "description": "DiziKutusu yabanci ve Kore dizileri (VK + OkRu + Vidmoly).",
+      "version": "1.0.20",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/dizikutusu.js",
+      "enabled": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/icons/dizikutusu.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "dizist",
       "name": "Dizist",
       "description": "Dizist - yabanci dizi, anime ve asya dizileri (pichive HLS + altyazi).",
@@ -2747,6 +2728,25 @@
         "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/dizist.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "dramavakti",
+      "name": "DramaVakti",
+      "description": "DramaVakti Turkce altyazili ve dublajli dikey mini dizi arsivi (HLS).",
+      "version": "1.0.21",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/dramavakti.js",
+      "enabled": false,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/icons/dramavakti.png",
       "contentLanguage": [
         "tr"
       ]
