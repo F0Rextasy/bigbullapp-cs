@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.61",
+  "version": "1.10.62",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -268,7 +268,7 @@
       "id": "dizisol",
       "name": "DiziSol",
       "description": "DiziSol - JSON API + viewer-proof imzali HLS film ve dizi arsivi.",
-      "version": "1.0.19",
+      "version": "1.0.20",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
