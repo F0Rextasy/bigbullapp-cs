@@ -5,6 +5,14 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.67] - 2026-12-03
+
+### Düzeltildi
+- **TrDiziIzle (Nuvio) 1.0.20**: oynatıcı ve ikincil bağlantılar güncellendi.
+- **RoketDizi (Nuvio) 1.0.20**: oynatıcı ve ikincil bağlantılar güncellendi.
+- **OnlineDizi (Nuvio) 1.0.22**: oynatıcı ve ikincil bağlantılar güncellendi.
+- **Ddizi (Nuvio) 1.0.32**: oynatıcı ve ikincil bağlantılar güncellendi.
+
 ## [1.10.66] - 2026-12-03
 
 ### Düzeltildi

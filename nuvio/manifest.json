@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.66",
+  "version": "1.10.67",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -603,7 +603,7 @@
       "id": "onlinedizi",
       "name": "OnlineDizi",
       "description": "OnlineDizi yabanci dizi ve anime arsivi (OkRu + Vidmoly).",
-      "version": "1.0.21",
+      "version": "1.0.22",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -1074,7 +1074,7 @@
       "id": "roketdizi",
       "name": "RoketDizi",
       "description": "RoketDizi - Turkce dublaj ve altyazili yabanci dizi ve filmler (pichive HLS).",
-      "version": "1.0.19",
+      "version": "1.0.20",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -1348,7 +1348,7 @@
       "id": "ddizi",
       "name": "Ddizi",
       "description": "Ddizi yerli dizi arşivi; bölümler jwplayer HLS (tabii) olarak açılır.",
-      "version": "1.0.31",
+      "version": "1.0.32",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -2516,7 +2516,7 @@
       "id": "trdiziizle",
       "name": "TrDiziIzle",
       "description": "TrDiziIzle yerli ve tarihi diziler (Yandex MP4 + HLS).",
-      "version": "1.0.19",
+      "version": "1.0.20",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
