@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.67",
+  "version": "1.10.68",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [

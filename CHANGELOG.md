@@ -5,6 +5,13 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.68] - 2026-12-04
+
+### Düzeltildi
+- **Asyadizileriizle**: Bölüm oynatma sorunu giderildi.
+- **DiziBak**: Bazı dizilerde bölümlerin görünmeme sorunu düzeltildi.
+- **Sinemetrik**: Film oynatma sorunu giderildi.
+
 ## [1.10.67] - 2026-12-03
 
 ### Düzeltildi
