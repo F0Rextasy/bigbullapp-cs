@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.65",
+  "version": "1.10.66",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -1171,7 +1171,7 @@
       "id": "p720pizle",
       "name": "P720pizle",
       "description": "P720pizle - HD ve 4K film arsivi (pichive NP_CONFIG / openPlayer HLS + altyazi).",
-      "version": "1.0.19",
+      "version": "1.0.20",
       "author": "bigbull",
       "supportedTypes": [
         "movie"
@@ -1230,7 +1230,7 @@
       "id": "sinemetrik",
       "name": "Sinemetrik",
       "description": "Sinemetrik film/dizi kaynaklari (kendi player'i, TR altyazi).",
-      "version": "1.0.25",
+      "version": "1.0.26",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -2356,7 +2356,7 @@
       "id": "minidiziizle",
       "name": "MiniDiziIzle",
       "description": "MiniDiziIzle Turkce altyazili ve dublajli dikey mini dizi arsivi (HLS).",
-      "version": "1.0.21",
+      "version": "1.0.22",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
