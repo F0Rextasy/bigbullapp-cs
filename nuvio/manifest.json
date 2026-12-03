@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.62",
+  "version": "1.10.63",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -1560,25 +1560,6 @@
       ]
     },
     {
-      "id": "dizist",
-      "name": "Dizist",
-      "description": "Dizist - yabanci dizi, anime ve asya dizileri (pichive HLS + altyazi).",
-      "version": "1.0.19",
-      "author": "bigbull",
-      "supportedTypes": [
-        "tv"
-      ],
-      "filename": "providers/dizist.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dizist.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
       "id": "dmax",
       "name": "DMAX",
       "description": "DMAX Türkiye program arşivi; bölümler DYG Video HLS adresiyle açılır.",
@@ -2747,6 +2728,25 @@
         "mp4"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/youtubedizifilm.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "dizist",
+      "name": "Dizist",
+      "description": "Dizist - yabanci dizi, anime ve asya dizileri (pichive HLS + altyazi).",
+      "version": "1.0.20",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/dizist.js",
+      "enabled": false,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/icons/dizist.png",
       "contentLanguage": [
         "tr"
       ]
