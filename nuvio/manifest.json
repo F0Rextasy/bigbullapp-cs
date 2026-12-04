@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.72",
+  "version": "1.10.73",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -1133,7 +1133,7 @@
       "id": "diziroll",
       "name": "DiziRoll",
       "description": "DiziRoll Turkce altyazili ve dublajli yabanci dizi arsivi (Pichive HLS).",
-      "version": "1.0.20",
+      "version": "1.0.21",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
