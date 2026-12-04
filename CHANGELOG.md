@@ -5,6 +5,12 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.79] - 2026-12-04
+
+### Düzeltildi
+- **FullHDFilmizlesene v15**: ana sayfa afişlerinin görünmeme sorunu düzeltildi.
+- **HDFilmDelisi v13**: ana sayfa ve kategori listelerinin açılmama sorunu düzeltildi.
+
 ## [1.10.78] - 2026-12-04
 
 ### Düzeltildi
