@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.80",
+  "version": "1.10.81",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -2516,7 +2516,7 @@
       "id": "trdiziizle",
       "name": "TrDiziIzle",
       "description": "TrDiziIzle yerli ve tarihi diziler (Yandex MP4 + HLS).",
-      "version": "1.0.22",
+      "version": "1.0.23",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
