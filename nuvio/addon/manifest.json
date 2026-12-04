@@ -1,6 +1,6 @@
 {
   "id": "org.bigbull.trcatalog",
-  "version": "1.10.79",
+  "version": "1.10.80",
   "name": "BigBullApp Katalog",
   "description": "Popüler filmler ve diziler, son eklenenler, IMDb puanı yüksek yapımlar, yerli, Yeşilçam, anime, Asya, çizgi film, belgesel ve canlı TV birleşik kataloğu. Tür filtresi ve sayfalama destekler.",
   "logo": "https://bigbullapp.github.io/assets/logo.png",
@@ -140,10 +140,8 @@
             "Fantastik",
             "Romantik",
             "Gizem",
-            "Animasyon",
             "Aile",
-            "Tarih",
-            "Belgesel"
+            "Tarih"
           ]
         },
         {
@@ -176,7 +174,6 @@
             "Fantastik",
             "Romantik",
             "Gizem",
-            "Animasyon",
             "Aile"
           ]
         },
@@ -203,7 +200,6 @@
             "Dram",
             "Komedi",
             "Gerilim",
-            "Bilim Kurgu",
             "Suç",
             "Korku",
             "Macera",
@@ -233,12 +229,11 @@
           "name": "genre",
           "isRequired": false,
           "options": [
+            "Aksiyon",
             "Dram",
             "Komedi",
             "Suç",
-            "Macera",
             "Romantik",
-            "Animasyon",
             "Aile"
           ]
         }
@@ -259,7 +254,6 @@
             "Aksiyon",
             "Dram",
             "Komedi",
-            "Gerilim",
             "Suç",
             "Romantik",
             "Gizem",
@@ -288,7 +282,6 @@
           "options": [
             "Dram",
             "Komedi",
-            "Macera",
             "Romantik"
           ]
         }
@@ -334,16 +327,12 @@
           "name": "genre",
           "isRequired": false,
           "options": [
-            "Aksiyon",
             "Dram",
             "Komedi",
             "Suç",
-            "Korku",
             "Fantastik",
             "Romantik",
-            "Gizem",
-            "Aile",
-            "Tarih"
+            "Gizem"
           ]
         },
         {
@@ -386,7 +375,6 @@
           "name": "genre",
           "isRequired": false,
           "options": [
-            "Dram",
             "Suç",
             "Aile",
             "Tarih",
