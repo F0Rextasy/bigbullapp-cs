@@ -5,6 +5,14 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.77] - 2026-12-04
+
+### Düzeltildi
+- **Nuvio kaynak doğruluğu**: bazı dizilerde hiç kaynak çıkmaması ve erişilemeyen ya da kısa hatalı bağlantıların listelenmesi giderildi.
+- **Nuvio çift ses ve dil seçenekleri**: hem Türkçe dublaj hem altyazı içeren çift sesli kaynakların doğru etiketlenmesi ve iki seçeneği ayrı sunan sitelerde hem dublaj hem altyazı kaynağının birlikte listelenmesi sağlandı.
+- **DiziYou v16 / (Nuvio)**: Türkçe dublaj ve altyazı seçenekleri eklendi ve altyazı yükleme sorunu giderildi.
+- **DiziFilmIzle, Asyadizileriizle ve Kultfilmler (Nuvio)**: yanlış bölüm, yanlış sezon ve aynı adlı farklı yıl filmlerinin açılması sorunları düzeltildi.
+
 ## [1.10.76] - 2026-12-04
 
 ### Düzeltildi
