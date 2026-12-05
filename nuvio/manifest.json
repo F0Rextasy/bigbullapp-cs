@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.85",
+  "version": "1.10.86",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -603,7 +603,7 @@
       "id": "onlinedizi",
       "name": "OnlineDizi",
       "description": "OnlineDizi yabanci dizi ve anime arsivi (OkRu + Vidmoly).",
-      "version": "1.0.25",
+      "version": "1.0.26",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -1074,7 +1074,7 @@
       "id": "roketdizi",
       "name": "RoketDizi",
       "description": "RoketDizi - Turkce dublaj ve altyazili yabanci dizi ve filmler (pichive HLS).",
-      "version": "1.0.25",
+      "version": "1.0.26",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -1133,7 +1133,7 @@
       "id": "diziroll",
       "name": "DiziRoll",
       "description": "DiziRoll Turkce altyazili ve dublajli yabanci dizi arsivi (Pichive HLS).",
-      "version": "1.0.25",
+      "version": "1.0.26",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -1171,7 +1171,7 @@
       "id": "p720pizle",
       "name": "P720pizle",
       "description": "P720pizle - HD ve 4K film arsivi (pichive NP_CONFIG / openPlayer HLS + altyazi).",
-      "version": "1.0.23",
+      "version": "1.0.24",
       "author": "bigbull",
       "supportedTypes": [
         "movie"
@@ -1348,7 +1348,7 @@
       "id": "ddizi",
       "name": "Ddizi",
       "description": "Ddizi yerli dizi arşivi; bölümler jwplayer HLS (tabii) olarak açılır.",
-      "version": "1.0.35",
+      "version": "1.0.36",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -2278,7 +2278,7 @@
       "id": "dramadizilerim",
       "name": "DramaDizilerim",
       "description": "DramaDizilerim dikey mini diziler ve kisa dramalar (HLS/MP4).",
-      "version": "1.0.23",
+      "version": "1.0.24",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -2376,7 +2376,7 @@
       "id": "minidiziizle",
       "name": "MiniDiziIzle",
       "description": "MiniDiziIzle Turkce altyazili ve dublajli dikey mini dizi arsivi (HLS).",
-      "version": "1.0.25",
+      "version": "1.0.26",
       "author": "bigbull",
       "supportedTypes": [
         "tv"

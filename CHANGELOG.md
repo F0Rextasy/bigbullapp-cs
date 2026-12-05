@@ -5,6 +5,13 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.86] - 2026-12-05
+
+### Düzeltildi
+- **Diziizle v12**: çok sezonlu dizilerin geç açılma ve yüklenmeme sorunu giderildi.
+- **DiziRoll (Nuvio) 1.0.26**: adres değişikliğine uyum iyileştirildi.
+- **DDizi, DramaDizilerim, MiniDiziIzle, OnlineDizi, 720pİzle, RoketDizi (Nuvio)**: adres değişikliklerine uyum iyileştirildi.
+
 ## [1.10.85] - 2026-12-05
 
 ### Düzeltildi
