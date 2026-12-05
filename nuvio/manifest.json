@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.86",
+  "version": "1.10.87",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -1230,7 +1230,7 @@
       "id": "sinemetrik",
       "name": "Sinemetrik",
       "description": "Sinemetrik film/dizi kaynaklari (kendi player'i, TR altyazi).",
-      "version": "1.0.29",
+      "version": "1.0.30",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -1819,7 +1819,7 @@
       "id": "ultrafilmizle",
       "name": "UltraFilmizle",
       "description": "UltraFilmizle - Turkce dublaj/altyazili film arsivi (BEpeak AES HLS).",
-      "version": "1.0.22",
+      "version": "1.0.23",
       "author": "bigbull",
       "supportedTypes": [
         "movie"

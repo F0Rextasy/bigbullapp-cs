@@ -5,6 +5,18 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.87] - 2026-12-05
+### Eklendi
+- **FilmMakinesi v12**: yeni film ve dizi sağlayıcısı eklendi.
+
+### Değişti
+- **FilmMakinesi2 v12**: önceki FilmMakinesi sağlayıcısı yeni adıyla devam ediyor.
+- **UltraFilmizle v16 / (Nuvio) 1.0.23**: yeni adresine taşındı.
+
+### Düzeltildi
+- **Sinemetrik v10 / (Nuvio) 1.0.30**: film oynatma sorunu giderildi.
+- **WebdramaTurkey2 v16**: içerik açılma ve oynatma sorunu giderildi.
+
 ## [1.10.86] - 2026-12-05
 
 ### Düzeltildi
