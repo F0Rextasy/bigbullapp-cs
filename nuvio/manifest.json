@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.87",
+  "version": "1.10.88",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -955,7 +955,7 @@
       "id": "hdfilmdiziizle",
       "name": "HDFilmDiziIzle",
       "description": "HDFilmDiziIzle film ve dizi arsivi (AES AJAX + Vidmoly/OkRu/UFilm/Dzen/Vidrame).",
-      "version": "1.0.23",
+      "version": "1.0.24",
       "author": "bigbull",
       "supportedTypes": [
         "movie",

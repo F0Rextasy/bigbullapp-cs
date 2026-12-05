@@ -5,6 +5,11 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.88] - 2026-12-05
+
+### Düzeltildi
+- **HDFilmDiziIzle (Nuvio) 1.0.24**: oynatıcı ve ikincil bağlantılar güncellendi.
+
 ## [1.10.87] - 2026-12-05
 ### Eklendi
 - **FilmMakinesi v12**: yeni film ve dizi sağlayıcısı eklendi.
