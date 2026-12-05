@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.82",
+  "version": "1.10.83",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -1462,6 +1462,26 @@
       ]
     },
     {
+      "id": "cizgimax",
+      "name": "Cizgimax",
+      "description": "Cizgimax cizgi film, anime ve dizi arsivi (tau-video, ok.ru, vidmoly, mail.ru).",
+      "version": "1.0.25",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/cizgimax.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/icons/cizgimax.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "dizibak",
       "name": "DiziBak",
       "description": "DiziBak Turkce altyazili yabanci ve Asya dizi arsivi.",
@@ -1563,7 +1583,7 @@
       "id": "filmizlech",
       "name": "FilmizleCH",
       "description": "FilmizleCH - Turkce film, dizi ve anime kaynaklari (HLS + altyazi).",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -2689,26 +2709,6 @@
         "mp4"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/youtubedizifilm.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "cizgimax",
-      "name": "Cizgimax",
-      "description": "Cizgimax cizgi film, anime ve dizi arsivi (tau-video, ok.ru, vidmoly, mail.ru).",
-      "version": "1.0.24",
-      "author": "bigbull",
-      "supportedTypes": [
-        "tv"
-      ],
-      "filename": "providers/cizgimax.js",
-      "enabled": false,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/cizgimax.png",
       "contentLanguage": [
         "tr"
       ]
