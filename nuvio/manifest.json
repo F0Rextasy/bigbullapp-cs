@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.88",
+  "version": "1.10.89",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -1948,6 +1948,27 @@
         "mp4"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/animetr.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "animexe",
+      "name": "Animexe",
+      "description": "Animexe - Turkce altyazili ve dublajli anime arsivi.",
+      "version": "1.0.3",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "providers/animexe.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/icons/animexe.png",
       "contentLanguage": [
         "tr"
       ]
