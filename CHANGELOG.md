@@ -5,6 +5,17 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.93] - 2026-12-07
+
+### Düzeltildi
+- **Sinemetrik v11 / (Nuvio) 1.0.31**: dizi ve film oynatma sorunu giderildi, yeni çift sesli ve yedek kaynaklar eklendi.
+- **StreamIMDb v7**: film ve dizi oynatma sorunu düzeltildi.
+- **SelcukFlix (Nuvio) 1.1.34**: oynatma ve altyazı yükleme sorunu giderildi.
+- **DiziDad v9**: oynatılamayan bölümlerde hata bildirimi iyileştirildi.
+- **One Pace TR v13**: arama sonuçlarının eksiksiz listelenmesi sağlandı.
+- **FullHDFilm v14** ve **HDFilmCehennemi2 v10**: çalışmayan altyazı bağlantıları temizlendi.
+- **İnatTV v17**: sunucu yanıt vermediğinde yaşanan uzun bekleme süresi giderildi.
+
 ## [1.10.92] - 2026-12-06
 
 ### Eklendi

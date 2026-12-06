@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.92",
+  "version": "1.10.93",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -1190,7 +1190,7 @@
       "id": "selcukflix",
       "name": "SelcukFlix",
       "description": "SelcukFlix - Turkce dublaj/altyazili film ve diziler; PBKDF2+SHA512 player token -> HLS master.",
-      "version": "1.1.33",
+      "version": "1.1.34",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -1230,7 +1230,7 @@
       "id": "sinemetrik",
       "name": "Sinemetrik",
       "description": "Sinemetrik film/dizi kaynaklari (kendi player'i, TR altyazi).",
-      "version": "1.0.30",
+      "version": "1.0.31",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -1239,7 +1239,8 @@
       "filename": "providers/sinemetrik.js",
       "enabled": true,
       "formats": [
-        "m3u8"
+        "m3u8",
+        "mp4"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/sinemetrik.png",
       "contentLanguage": [
