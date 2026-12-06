@@ -5,6 +5,11 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.91] - 2026-12-06
+
+### Düzeltildi
+- **HDFilmCehennemi v29**: çift sesli (dual) filmlerin açılışta doğrudan çift sesli olarak başlaması sağlandı.
+
 ## [1.10.90] - 2026-12-06
 
 ### Düzeltildi
