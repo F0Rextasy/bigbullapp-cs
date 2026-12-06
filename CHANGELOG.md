@@ -5,6 +5,11 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.92] - 2026-12-06
+
+### Eklendi
+- **BigBullApp Premium v3 (yalnızca Cloudstream)**: yeni yüksek kaliteli yayın kaynağı ile ana sayfaya 4K Filmler, 4K Diziler ve platform kategorileri eklendi.
+
 ## [1.10.91] - 2026-12-06
 
 ### Düzeltildi
