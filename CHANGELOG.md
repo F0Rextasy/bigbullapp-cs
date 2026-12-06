@@ -5,6 +5,14 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.94] - 2026-12-07
+
+### Düzeltildi
+- **DramaDizilerim v18 / (Nuvio) 1.0.25**: Türkçe ve diğer dillerdeki altyazıların görünmeme sorunu giderildi.
+- **AsyaWatch v19**: altyazıların görünmeme sorunu giderildi.
+- **MiniDiziİzle v5 / (Nuvio) 1.0.27**: altyazı desteği eklendi ve oynatma iyileştirildi.
+- **Shortizle (Nuvio) 1.0.23** ve **Hdkore (Nuvio) 1.0.23**: altyazı desteği eklendi.
+
 ## [1.10.93] - 2026-12-07
 
 ### Düzeltildi

@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.93",
+  "version": "1.10.94",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -2300,7 +2300,7 @@
       "id": "dramadizilerim",
       "name": "DramaDizilerim",
       "description": "DramaDizilerim dikey mini diziler ve kisa dramalar (HLS/MP4).",
-      "version": "1.0.24",
+      "version": "1.0.25",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -2359,7 +2359,7 @@
       "id": "hdkore",
       "name": "Hdkore",
       "description": "HDKore Turkce altyazili ve dublajli Kore ve Asya mini dizi arsivi (Playmata MP4).",
-      "version": "1.0.22",
+      "version": "1.0.23",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -2398,7 +2398,7 @@
       "id": "minidiziizle",
       "name": "MiniDiziIzle",
       "description": "MiniDiziIzle Turkce altyazili ve dublajli dikey mini dizi arsivi (HLS).",
-      "version": "1.0.26",
+      "version": "1.0.27",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -2498,7 +2498,7 @@
       "id": "shortizle",
       "name": "Shortizle",
       "description": "Shortizle Turkce altyazili ve dublajli dikey mini dizi arsivi (HLS).",
-      "version": "1.0.22",
+      "version": "1.0.23",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
