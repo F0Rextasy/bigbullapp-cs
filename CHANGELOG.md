@@ -5,6 +5,13 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.97] - 2026-12-07
+
+### Düzeltildi
+- **Dizigom v13 / (Nuvio) 1.0.24**: yoğunluk kaynaklı sayfa açılmama sorunu giderildi.
+- **Animexe v2**: ana sayfadaki tekrarlanan kategori listesi kaldırıldı.
+- **SetFilmIzle v16 / (Nuvio) 1.0.38**: oynatıcı adres uyumluluğu güncellendi.
+
 ## [1.10.96] - 2026-12-07
 
 ### Düzeltildi

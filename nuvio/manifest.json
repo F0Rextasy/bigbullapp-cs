@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.96",
+  "version": "1.10.97",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -228,7 +228,7 @@
       "id": "setfilmizle",
       "name": "SetFilmIzle",
       "description": "SetFilmIzle Türkçe dublaj/altyazılı film ve dizi arşivi (HLS + altyazı).",
-      "version": "1.0.37",
+      "version": "1.0.38",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -703,7 +703,7 @@
       "id": "dizigom",
       "name": "Dizigom",
       "description": "Dizigom dizi ve film arsivi (Pilavyer HLS + altyazi).",
-      "version": "1.0.23",
+      "version": "1.0.24",
       "author": "bigbull",
       "supportedTypes": [
         "tv",
