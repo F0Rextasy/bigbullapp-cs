@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.94",
+  "version": "1.10.95",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -2356,26 +2356,6 @@
       ]
     },
     {
-      "id": "hdkore",
-      "name": "Hdkore",
-      "description": "HDKore Turkce altyazili ve dublajli Kore ve Asya mini dizi arsivi (Playmata MP4).",
-      "version": "1.0.23",
-      "author": "bigbull",
-      "supportedTypes": [
-        "tv"
-      ],
-      "filename": "providers/hdkore.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/hdkore.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
       "id": "koreanturk",
       "name": "KoreanTurk",
       "description": "KoreanTurk Kore dizileri arsivi (HLS + Turkce altyazi).",
@@ -2789,6 +2769,26 @@
         "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/dramavakti.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "hdkore",
+      "name": "Hdkore",
+      "description": "HDKore Turkce altyazili ve dublajli Kore ve Asya mini dizi arsivi (Playmata MP4).",
+      "version": "1.0.24",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/hdkore.js",
+      "enabled": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/icons/hdkore.png",
       "contentLanguage": [
         "tr"
       ]

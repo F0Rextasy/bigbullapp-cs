@@ -5,6 +5,15 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.95] - 2026-12-07
+
+### Düzeltildi
+- **FilmMakinesi v13**: arama ve oynatma sorunları giderildi.
+- **HDFilmCehennemi v30**: film ve dizi açılırken yaşanan uzun bekleme ve zaman aşımı sorunu giderildi.
+
+### Değişti
+- **Hdkore v7 / (Nuvio) 1.0.24**: site uzun süredir erişilemediği için geçici olarak pasife alındı.
+
 ## [1.10.94] - 2026-12-07
 
 ### Düzeltildi
