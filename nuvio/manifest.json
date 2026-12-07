@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.97",
+  "version": "1.10.98",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -643,7 +643,7 @@
       "id": "dizicehennemi",
       "name": "DiziCehennemi",
       "description": "DiziCehennemi Turkce altyazili yabanci dizi, film ve anime arsivi (Pilavyer HLS).",
-      "version": "1.0.24",
+      "version": "1.0.25",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -801,7 +801,7 @@
       "id": "dizimom",
       "name": "DiziMom",
       "description": "DiziMom yabancı diziler Türkçe dublaj/altyazılı arşivi (pilavyer HLS).",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -917,7 +917,7 @@
       "id": "dizibaba",
       "name": "Dizibaba",
       "description": "Dizibaba - Turkce dublaj/altyazili film arsivi (pilavyerplay HLS).",
-      "version": "1.0.22",
+      "version": "1.0.23",
       "author": "bigbull",
       "supportedTypes": [
         "movie"

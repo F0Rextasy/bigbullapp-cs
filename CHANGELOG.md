@@ -5,6 +5,17 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.98] - 2026-12-07
+
+### Düzeltildi
+- **DiziCehennemi v9 / (Nuvio) 1.0.25**: arama, sezon listeleme ve yoğunluk kaynaklı açılmama sorunları giderildi.
+- **Dizibaba v14 / (Nuvio) 1.0.23**: yoğunluk kaynaklı sayfa açılmama sorunu giderildi ve afiş görünümü iyileştirildi.
+- **DiziMom v16 / (Nuvio) 1.1.30**: arama, dizi detayı ve yoğunluk kaynaklı açılmama sorunları giderildi.
+- **Dizigom v14**: yoğunluk anlarındaki gecikme ve açılmama sorunu iyileştirildi.
+- **HDFilmCehennemi v31**: video açılış süresi hızlandırıldı ve bekleme takılmaları azaltıldı.
+- **Filmmirasım v6**: video oynatma uyumluluğu iyileştirildi.
+- **İnatTV v18**: geçici sunucu yoğunluğunda arama ve oynatma kararlılığı artırıldı.
+
 ## [1.10.97] - 2026-12-07
 
 ### Düzeltildi
