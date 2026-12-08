@@ -5,6 +5,11 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.101] - 2026-12-08
+
+### Eklendi
+- **Cizgimax v23 / (Nuvio) 1.0.26**: yeniden etkinleştirildi ve izleme kaynakları güncellendi.
+
 ## [1.10.100] - 2026-12-08
 
 ### Değişti

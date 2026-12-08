@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.100",
+  "version": "1.10.101",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -1465,8 +1465,8 @@
     {
       "id": "cizgimax",
       "name": "Cizgimax",
-      "description": "Cizgimax cizgi film, anime ve dizi arsivi (tau-video, ok.ru, vidmoly, mail.ru).",
-      "version": "1.0.25",
+      "description": "Cizgimax cizgi film, anime ve dizi arsivi (tau-video, dzen, ok.ru, vidmoly, mail.ru).",
+      "version": "1.0.26",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
