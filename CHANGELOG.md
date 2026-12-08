@@ -5,6 +5,14 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.100] - 2026-12-08
+
+### Değişti
+- **SeiCode v7**: sunucu uzun süre erişilemediği için geçici olarak pasife alındı.
+
+### Düzeltildi
+- **HDFilmDiziIzle v18**: ana sayfa kategori ve görsel seçicileri güncellendi.
+
 ## [1.10.99] - 2026-12-08
 
 ### Düzeltildi
