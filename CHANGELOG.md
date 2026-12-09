@@ -5,6 +5,18 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.102] - 2026-12-09
+
+### Eklendi
+- **OpenAnime v1 / (Nuvio) 1.0.0**: 4K dahil Türkçe fansublu yeni anime sağlayıcısı eklendi.
+
+### Düzeltildi
+- **Toruko v8 / (Nuvio) 1.0.23**: bölüm oynatma sorunu giderildi ve tam uzunlukta yüksek kaliteli kaynaklar eklendi.
+- **IzleFilm v12**: ana sayfa tür listelerinin aynı filmleri göstermesi düzeltildi.
+
+### Değişti
+- **HDFilmizle v13 / (Nuvio) 1.0.24**: video sunucusu erişilemediği için geçici olarak pasife alındı.
+
 ## [1.10.101] - 2026-12-08
 
 ### Eklendi

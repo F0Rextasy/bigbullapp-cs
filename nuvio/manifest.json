@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.101",
+  "version": "1.10.102",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -1026,26 +1026,6 @@
         "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/hdfilmcehennemi.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "hdfilmizle",
-      "name": "HDFilmizle",
-      "description": "HDFilmizle - Full HD film ve yabanci dizi arsivi (SetPlay / fastplay HLS + altyazi).",
-      "version": "1.0.23",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/hdfilmizle.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/hdfilmizle.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2455,6 +2435,26 @@
       ]
     },
     {
+      "id": "openanime",
+      "name": "OpenAnime",
+      "description": "OpenAnime - Turkce fansublu 4K dahil anime arsivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "providers/openanime.js",
+      "enabled": true,
+      "formats": [
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/icons/openanime.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "shortizle",
       "name": "Shortizle",
       "description": "Shortizle Turkce altyazili ve dublajli dikey mini dizi arsivi (HLS).",
@@ -2498,7 +2498,7 @@
       "id": "toruko",
       "name": "Toruko",
       "description": "Toruko Turkce altyazili ve dublajli anime arsivi (HLS + tau-video).",
-      "version": "1.0.22",
+      "version": "1.0.23",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -2749,6 +2749,26 @@
         "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/dramavakti.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "hdfilmizle",
+      "name": "HDFilmizle",
+      "description": "HDFilmizle - Full HD film ve yabanci dizi arsivi (SetPlay / fastplay HLS + altyazi).",
+      "version": "1.0.24",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/hdfilmizle.js",
+      "enabled": false,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/icons/hdfilmizle.png",
       "contentLanguage": [
         "tr"
       ]
