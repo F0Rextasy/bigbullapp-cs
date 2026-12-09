@@ -227,8 +227,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt33764258/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt33764258/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt35866986/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt35866986/img",
         "sources": [
           {
             "provider": "addon",
@@ -257,8 +257,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://live.metahub.space/background/medium/tt39370903/img",
-        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt39370903/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt33764258/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt33764258/img",
         "sources": [
           {
             "provider": "addon",
@@ -317,8 +317,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt15532464/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt15532464/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt31195136/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt31195136/img",
         "sources": [
           {
             "provider": "addon",
@@ -357,6 +357,14 @@
             "catalogId": "grp-popular-movie",
             "genre": "Bilim Kurgu",
             "title": "Bilim Kurgu Filmleri"
+          },
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "series",
+            "catalogId": "grp-popular-series",
+            "genre": "Bilim Kurgu",
+            "title": "Bilim Kurgu Dizileri"
           }
         ],
         "catalogSources": []
@@ -369,8 +377,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt31195136/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt31195136/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt8008948/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt8008948/img",
         "sources": [
           {
             "provider": "addon",
@@ -519,8 +527,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt27165187/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt27165187/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt15532464/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt15532464/img",
         "sources": [
           {
             "provider": "addon",
