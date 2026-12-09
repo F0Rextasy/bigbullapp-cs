@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.102",
+  "version": "1.10.103",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -1426,7 +1426,7 @@
       "id": "canlitv-spor",
       "name": "CanliTV Spor",
       "description": "CanliTV canli yayin akis cozucu (HLS).",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
