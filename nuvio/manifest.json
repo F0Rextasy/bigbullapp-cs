@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.105",
+  "version": "1.10.106",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -151,7 +151,7 @@
       "id": "kralfilmizle",
       "name": "KralFilmizle",
       "description": "KralFilmizle Turkce dublaj ve altyazili HD film arsivi (Hotstream BePlayer HLS).",
-      "version": "1.0.24",
+      "version": "1.0.25",
       "author": "bigbull",
       "supportedTypes": [
         "movie"
