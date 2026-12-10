@@ -5,6 +5,17 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.108] - 2026-12-10
+
+### Düzeltildi
+- Kullanıcı geri bildirimlerinizde iletilen altyazı ve arama sorunları giderildi — bildirimlerinizle uygulamayı birlikte geliştiriyoruz!
+- **Kült Filmler v13 / (Nuvio) 1.0.23**: Türkçe ve İngilizce altyazıların görünmemesi sorunu giderildi.
+- **HDFilmCehennemi v32 / (Nuvio) 1.0.48**: yeni eklenen filmlerin aramada görünmemesi, altyazıların otomatik seçilmemesi ve Nuvio'da dizilerin listelenmemesi giderildi.
+- **HDFilmCehennemi2 v11**: asıl film yerine fragman açılması ve altyazı seçim sorunu giderildi.
+- **Animexe v3 / (Nuvio) 1.0.4**: Türkçe altyazıların yüklenmemesi sorunu giderildi.
+- **Sinemetrik v12 / (Nuvio) 1.0.32**: filmlerde sessiz açılan kaynak yerine sesli/altyazılı ana kaynak önceliklendirildi, dizilerde yedek kaynak ve Türkçe altyazı desteği eklendi, aramadaki bozuk kişi kartları temizlendi.
+- **DiziYou v18, FilmMakinesi v14, Diziizle v13**: Türkçe ve İngilizce altyazıların otomatik seçilme uyumu iyileştirildi.
+
 ## [1.10.107] - 2026-12-10
 
 ### Düzeltildi

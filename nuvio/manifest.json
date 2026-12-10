@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.107",
+  "version": "1.10.108",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -131,8 +131,8 @@
     {
       "id": "kultfilmler",
       "name": "Kultfilmler",
-      "description": "Kultfilmler - Turkce dublaj ve altyazili kult film arsivi (vidpapi HLS).",
-      "version": "1.0.22",
+      "description": "Kultfilmler - Turkce dublaj ve altyazili kult film arsivi (vidpapi HLS + altyazi).",
+      "version": "1.0.23",
       "author": "bigbull",
       "supportedTypes": [
         "movie"
@@ -1014,11 +1014,12 @@
     {
       "id": "hdfilmcehennemi",
       "name": "HDFilmCehennemi",
-      "description": "HDFilmCehennemi - Turkce dublaj/altyazili filmler; obfuscated jwplayer token -> HLS + altyazi.",
-      "version": "1.0.47",
+      "description": "HDFilmCehennemi - Turkce dublaj/altyazili filmler ve diziler; obfuscated jwplayer token -> HLS + altyazi.",
+      "version": "1.0.48",
       "author": "bigbull",
       "supportedTypes": [
-        "movie"
+        "movie",
+        "tv"
       ],
       "filename": "providers/hdfilmcehennemi.js",
       "enabled": true,
@@ -1210,7 +1211,7 @@
       "id": "sinemetrik",
       "name": "Sinemetrik",
       "description": "Sinemetrik film/dizi kaynaklari (kendi player'i, TR altyazi).",
-      "version": "1.0.31",
+      "version": "1.0.32",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -1937,7 +1938,7 @@
       "id": "animexe",
       "name": "Animexe",
       "description": "Animexe - Turkce altyazili ve dublajli anime arsivi.",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": "bigbull",
       "supportedTypes": [
         "tv",
