@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.104",
+  "version": "1.10.105",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -407,7 +407,7 @@
       "id": "filmcibaba",
       "name": "FilmciBaba",
       "description": "Filmci Baba - Turkce dublaj ve altyazili film arsivi (BEpeak bePlayer AES HLS).",
-      "version": "1.0.22",
+      "version": "1.0.23",
       "author": "bigbull",
       "supportedTypes": [
         "movie"
