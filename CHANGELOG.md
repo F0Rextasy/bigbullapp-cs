@@ -5,6 +5,11 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.104] - 2026-12-09
+
+### Değişti
+- **DiziPal v29**: yeni adresine taşındı.
+
 ## [1.10.103] - 2026-12-09
 
 ### Düzeltildi

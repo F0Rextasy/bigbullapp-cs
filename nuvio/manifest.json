@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.103",
+  "version": "1.10.104",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -1034,7 +1034,7 @@
       "id": "dizipal",
       "name": "DiziPal",
       "description": "DiziPal - Turkce dizi ve film arsivi; PBKDF2+SHA512 player token -> dplayer82 HLS master.",
-      "version": "1.0.43",
+      "version": "1.0.44",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
