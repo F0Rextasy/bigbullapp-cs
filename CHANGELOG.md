@@ -5,6 +5,12 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.111] - 2026-12-11
+
+### Düzeltildi
+- **Nuvio Ana Sayfa**: ana sayfa listeleri yeni adreslere taşındı.
+- **DiziPal (Nuvio) 1.0.45**: oynatıcı yönlendirici başlıkları güncellendi, ikincil oynatıcı ve embed adresleri güncellendi.
+
 ## [1.10.110] - 2026-12-11
 
 ### Değişti
