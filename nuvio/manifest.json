@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.113",
+  "version": "1.10.114",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -838,7 +838,7 @@
       "id": "dizipod",
       "name": "DiziPod",
       "description": "DiziPod Türkçe altyazılı yabancı dizi arşivi (HLS).",
-      "version": "1.1.27",
+      "version": "1.1.28",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -1094,7 +1094,7 @@
       "id": "diziroll",
       "name": "DiziRoll",
       "description": "DiziRoll Turkce altyazili ve dublajli yabanci dizi arsivi (Pichive HLS).",
-      "version": "1.0.29",
+      "version": "1.0.30",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
