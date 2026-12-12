@@ -17,6 +17,12 @@ sayı arttığında güncelleme sunar.
 - **Nuvio Ana Sayfa**: AsyaWatch ana sayfa listesi yenilendi.
 - **DiziRoll (Nuvio) 1.0.29**: oynatıcı ve ikincil bağlantılar güncellendi.
 
+## [1.10.113] - 2026-12-12
+
+### Düzeltildi
+- **DiziPal v31**: ana sayfa yüklenirken oluşan tekrarlı bağlantı gecikmeleri azaltıldı.
+- **TrDiziIzle v11**: harici kaynaklı bölümler ve akış başlıkları iyileştirildi.
+
 ## [1.10.112] - 2026-12-12
 
 ### Eklendi
