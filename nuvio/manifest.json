@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.116",
+  "version": "1.10.117",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -927,27 +927,6 @@
         "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/sezonlukdizi.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "hdfilmdiziizle",
-      "name": "HDFilmDiziIzle",
-      "description": "HDFilmDiziIzle film ve dizi arsivi (AES AJAX + Vidmoly/OkRu/UFilm/Dzen/Vidrame).",
-      "version": "1.0.24",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/hdfilmdiziizle.js",
-      "enabled": true,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/hdfilmdiziizle.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2751,6 +2730,27 @@
         "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/dizist.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "hdfilmdiziizle",
+      "name": "HDFilmDiziIzle",
+      "description": "HDFilmDiziIzle film ve dizi arsivi (AES AJAX + Vidmoly/OkRu/UFilm/Dzen/Vidrame).",
+      "version": "1.0.25",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/hdfilmdiziizle.js",
+      "enabled": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/icons/hdfilmdiziizle.png",
       "contentLanguage": [
         "tr"
       ]
