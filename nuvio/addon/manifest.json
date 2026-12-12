@@ -34,8 +34,7 @@
             "Gizem",
             "Animasyon",
             "Aile",
-            "Tarih",
-            "Savaş"
+            "Tarih"
           ]
         },
         {
@@ -61,7 +60,6 @@
             "Dram",
             "Komedi",
             "Gerilim",
-            "Bilim Kurgu",
             "Suç",
             "Korku",
             "Macera",
@@ -140,8 +138,7 @@
             "Romantik",
             "Gizem",
             "Aile",
-            "Tarih",
-            "Belgesel"
+            "Tarih"
           ]
         },
         {
@@ -201,7 +198,6 @@
             "Dram",
             "Komedi",
             "Gerilim",
-            "Bilim Kurgu",
             "Suç",
             "Korku",
             "Macera",
@@ -236,8 +232,6 @@
             "Gerilim",
             "Suç",
             "Korku",
-            "Macera",
-            "Romantik",
             "Animasyon",
             "Aile"
           ]
@@ -263,8 +257,7 @@
             "Romantik",
             "Gizem",
             "Animasyon",
-            "Aile",
-            "Belgesel"
+            "Aile"
           ]
         },
         {
@@ -286,10 +279,8 @@
           "name": "genre",
           "isRequired": false,
           "options": [
-            "Aksiyon",
             "Dram",
             "Komedi",
-            "Macera",
             "Romantik"
           ]
         }
@@ -335,15 +326,12 @@
           "name": "genre",
           "isRequired": false,
           "options": [
-            "Aksiyon",
             "Dram",
             "Komedi",
             "Suç",
-            "Korku",
             "Fantastik",
             "Romantik",
-            "Gizem",
-            "Tarih"
+            "Gizem"
           ]
         },
         {
