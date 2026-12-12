@@ -5,6 +5,17 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.112] - 2026-12-12
+
+### Eklendi
+- **SeiCode v8 / (Nuvio) 1.0.24**: yeniden etkinleştirildi ve izleme kaynakları güncellendi.
+- **DramaVakti v6 / (Nuvio) 1.0.25**: yeniden etkinleştirildi ve bölüm oynatma desteği güncellendi.
+
+### Düzeltildi
+- **DiziPal v30**: yeni adresine taşındı.
+- **LiderFilm v8 / (Nuvio) 1.0.23**: bazı filmlerin açılmaması sorunu giderildi.
+- **Diziasia (Nuvio) 1.0.23 ve FilmiFullizle (Nuvio) 1.0.23**: oynatma kararlılığı iyileştirildi.
+
 ## [1.10.111] - 2026-12-11
 
 ### Düzeltildi

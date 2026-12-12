@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.111",
+  "version": "1.10.112",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -112,7 +112,7 @@
       "id": "liderfilm",
       "name": "LiderFilm",
       "description": "LiderFilm Turkce dublaj ve altyazili film/dizi arsivi (Pilavyer/LiderPlayer HLS).",
-      "version": "1.0.22",
+      "version": "1.0.23",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -956,7 +956,7 @@
       "id": "filmifullizle",
       "name": "FilmiFullizle",
       "description": "FilmiFullizle Turkce dublaj ve altyazili film arsivi (vidmoly HLS).",
-      "version": "1.0.22",
+      "version": "1.0.23",
       "author": "bigbull",
       "supportedTypes": [
         "movie"
@@ -2161,7 +2161,7 @@
       "id": "diziasia",
       "name": "Diziasia",
       "description": "DiziAsia Asya dizileri ve filmleri (OkRu + VK + Vidmoly).",
-      "version": "1.0.22",
+      "version": "1.0.23",
       "author": "bigbull",
       "supportedTypes": [
         "tv",
@@ -2293,6 +2293,26 @@
         "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/dramadunyam.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "dramavakti",
+      "name": "DramaVakti",
+      "description": "DramaVakti Turkce altyazili ve dublajli dikey mini dizi arsivi (MP4/HLS).",
+      "version": "1.0.25",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/dramavakti.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/icons/dramavakti.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2431,6 +2451,26 @@
         "mp4"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/openanime.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "seicode",
+      "name": "SeiCode",
+      "description": "SeiCode Turkce altyazili anime arsivi (TauVideo/LPlayGo/OkRu/Vidmoly).",
+      "version": "1.0.24",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/seicode.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/icons/seicode.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2716,25 +2756,6 @@
       ]
     },
     {
-      "id": "dramavakti",
-      "name": "DramaVakti",
-      "description": "DramaVakti Turkce altyazili ve dublajli dikey mini dizi arsivi (HLS).",
-      "version": "1.0.24",
-      "author": "bigbull",
-      "supportedTypes": [
-        "tv"
-      ],
-      "filename": "providers/dramavakti.js",
-      "enabled": false,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dramavakti.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
       "id": "hdfilmizle",
       "name": "HDFilmizle",
       "description": "HDFilmizle - Full HD film ve yabanci dizi arsivi (SetPlay / fastplay HLS + altyazi).",
@@ -2790,26 +2811,6 @@
         "mp4"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/onlinedizi.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "seicode",
-      "name": "SeiCode",
-      "description": "SeiCode Turkce altyazili anime arsivi (TauVideo/LPlayGo/OkRu).",
-      "version": "1.0.23",
-      "author": "bigbull",
-      "supportedTypes": [
-        "tv"
-      ],
-      "filename": "providers/seicode.js",
-      "enabled": false,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/seicode.png",
       "contentLanguage": [
         "tr"
       ]
