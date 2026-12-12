@@ -75,8 +75,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt1853728/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt1853728/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt0468569/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt0468569/img",
         "sources": [
           {
             "provider": "addon",
@@ -357,14 +357,6 @@
             "catalogId": "grp-popular-movie",
             "genre": "Bilim Kurgu",
             "title": "Bilim Kurgu Filmleri"
-          },
-          {
-            "provider": "addon",
-            "addonId": "org.bigbull.trcatalog",
-            "type": "series",
-            "catalogId": "grp-popular-series",
-            "genre": "Bilim Kurgu",
-            "title": "Bilim Kurgu Dizileri"
           }
         ],
         "catalogSources": []
@@ -407,8 +399,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt31170389/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt31170389/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt28015403/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt28015403/img",
         "sources": [
           {
             "provider": "addon",
@@ -437,8 +429,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt22084616/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt22084616/img",
+        "coverImageUrl": "https://live.metahub.space/background/medium/tt15097144/img",
+        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt15097144/img",
         "sources": [
           {
             "provider": "addon",
@@ -467,8 +459,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://live.metahub.space/background/medium/tt15097144/img",
-        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt15097144/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt32588798/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt32588798/img",
         "sources": [
           {
             "provider": "addon",
