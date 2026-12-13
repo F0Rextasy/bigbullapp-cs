@@ -5,6 +5,18 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.120] - 2026-12-13
+
+### Düzeltildi
+- **İnatTV v20**: açılışta yaşanan yüklenmeme ve geçici erişim engeli sorunu giderildi.
+- **DiziCaN v21 / (Nuvio) 1.0.24**: bölüm listesinin boş gelmesi, arama eşleşmeleri ve bazı dizilerdeki video açılmama sorunları düzeltildi.
+- **Dizilab v13 / (Nuvio) 1.0.23**: site yenilemesi sonrası bozulan ana sayfa, arama, bölüm listesi ve video oynatma düzeltildi.
+- **Weboo v10 / (Nuvio) 1.0.24**: video açılmama ve Türkçe altyazı görünmeme sorunu giderildi.
+- **MiniDiziİzle v7 / (Nuvio) 1.0.28**: ana sayfanın boş açılması sorunu giderildi.
+- **KoreanTurk v15**: yedek video kaynaklarının açılmama sorunu düzeltildi.
+- **BelgeselX v16**: arama sonuçlarında bazı belgesellerin açılmama sorunu düzeltildi.
+- **BigBullApp Premium v6 / (Nuvio) 1.0.5**: çalışmayan yedek sunucu kaldırılarak yeni yedek sunucu eklendi.
+
 ## [1.10.119] - 2026-12-13
 
 ### Eklendi

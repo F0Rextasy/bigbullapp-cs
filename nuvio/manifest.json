@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.119",
+  "version": "1.10.120",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -8,7 +8,7 @@
       "id": "bigbullpremium",
       "name": "BigBullApp Premium",
       "description": "BigBullApp Premium — 4K/1080p/720p orijinal dil ve otomatik Turkce altyazili film/dizi kaynagi.",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -170,7 +170,7 @@
       "id": "dizilab",
       "name": "Dizilab",
       "description": "Dizilab yabanci ve Asya dizileri (dzembed HLS + altyazi).",
-      "version": "1.0.22",
+      "version": "1.0.23",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -2162,7 +2162,7 @@
       "id": "dizican",
       "name": "DiziCaN",
       "description": "DiziCaN Asya dizileri (Vidmoly + OkRu + HintDizi).",
-      "version": "1.0.23",
+      "version": "1.0.24",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -2339,7 +2339,7 @@
       "id": "minidiziizle",
       "name": "MiniDiziIzle",
       "description": "MiniDiziIzle Turkce altyazili ve dublajli dikey mini dizi arsivi (HLS).",
-      "version": "1.0.27",
+      "version": "1.0.28",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -2639,7 +2639,7 @@
       "id": "weboo",
       "name": "Weboo",
       "description": "Weboo Asya kisa dizileri (DramaWave proxy HLS).",
-      "version": "1.0.23",
+      "version": "1.0.24",
       "author": "bigbull",
       "supportedTypes": [
         "tv",
