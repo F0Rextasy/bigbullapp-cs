@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.120",
+  "version": "1.10.121",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -151,7 +151,7 @@
       "id": "kralfilmizle",
       "name": "KralFilmizle",
       "description": "KralFilmizle Turkce dublaj ve altyazili HD film arsivi (Hotstream BePlayer HLS).",
-      "version": "1.0.25",
+      "version": "1.0.28",
       "author": "bigbull",
       "supportedTypes": [
         "movie"
@@ -1014,7 +1014,7 @@
       "id": "dizipal",
       "name": "DiziPal",
       "description": "DiziPal - Turkce dizi ve film arsivi; PBKDF2+SHA512 player token -> dplayer82 HLS master.",
-      "version": "1.0.45",
+      "version": "1.0.46",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -1664,7 +1664,7 @@
       "id": "jetfilmizle",
       "name": "JetFilmizle",
       "description": "JetFilmizle Türkçe dublaj/altyazılı film arşivi (godrive + videopark).",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "author": "bigbull",
       "supportedTypes": [
         "movie"
@@ -1761,7 +1761,7 @@
       "id": "ultrafilmizle",
       "name": "UltraFilmizle",
       "description": "UltraFilmizle - Turkce dublaj/altyazili film arsivi (BEpeak AES HLS).",
-      "version": "1.0.23",
+      "version": "1.0.24",
       "author": "bigbull",
       "supportedTypes": [
         "movie"
@@ -2162,7 +2162,7 @@
       "id": "dizican",
       "name": "DiziCaN",
       "description": "DiziCaN Asya dizileri (Vidmoly + OkRu + HintDizi).",
-      "version": "1.0.24",
+      "version": "1.0.25",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
