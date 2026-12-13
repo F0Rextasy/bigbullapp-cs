@@ -5,6 +5,14 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.10.119] - 2026-12-13
+
+### Eklendi
+- **OnlineDizi (Nuvio) 1.0.28**: sağlayıcı tekrar erişilebilir olduğu için Nuvio eklentisi etkinleştirildi.
+
+### Değişti
+- **P720pizle (Nuvio) 1.0.25**: sunucu uzun süre erişilemediği için Nuvio eklentisi pasife alındı.
+
 ## [1.10.118] - 2026-12-13
 
 ### Düzeltildi

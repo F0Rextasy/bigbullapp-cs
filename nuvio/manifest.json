@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.118",
+  "version": "1.10.119",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -600,6 +600,26 @@
       ]
     },
     {
+      "id": "onlinedizi",
+      "name": "OnlineDizi",
+      "description": "OnlineDizi yabanci dizi ve anime arsivi (OkRu + Vidmoly).",
+      "version": "1.0.28",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/onlinedizi.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/icons/onlinedizi.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "ddizimag",
       "name": "DDizimag",
       "description": "DDizimag yerli ve yabancı dizi/film arşivi; pilavyer HLS akışı ve altyazılar.",
@@ -1103,25 +1123,6 @@
         "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/fullhdfilmizlesene.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "p720pizle",
-      "name": "P720pizle",
-      "description": "P720pizle - HD ve 4K film arsivi (pichive NP_CONFIG / openPlayer HLS + altyazi).",
-      "version": "1.0.24",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie"
-      ],
-      "filename": "providers/p720pizle.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/p720pizle.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2796,21 +2797,20 @@
       ]
     },
     {
-      "id": "onlinedizi",
-      "name": "OnlineDizi",
-      "description": "OnlineDizi yabanci dizi ve anime arsivi (OkRu + Vidmoly).",
-      "version": "1.0.27",
+      "id": "p720pizle",
+      "name": "P720pizle",
+      "description": "P720pizle - HD ve 4K film arsivi (pichive NP_CONFIG / openPlayer HLS + altyazi).",
+      "version": "1.0.25",
       "author": "bigbull",
       "supportedTypes": [
-        "tv"
+        "movie"
       ],
-      "filename": "providers/onlinedizi.js",
+      "filename": "providers/p720pizle.js",
       "enabled": false,
       "formats": [
-        "m3u8",
-        "mp4"
+        "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/onlinedizi.png",
+      "logo": "https://bigbullapp.github.io/assets/icons/p720pizle.png",
       "contentLanguage": [
         "tr"
       ]
