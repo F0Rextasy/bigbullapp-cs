@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.117",
+  "version": "1.10.118",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -1170,7 +1170,7 @@
       "id": "sinemetrik",
       "name": "Sinemetrik",
       "description": "Sinemetrik film/dizi kaynaklari (kendi player'i, TR altyazi).",
-      "version": "1.0.32",
+      "version": "1.0.33",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
