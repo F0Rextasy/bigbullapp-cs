@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.10.121",
+  "version": "1.10.122",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -952,6 +952,27 @@
       ]
     },
     {
+      "id": "hdfilmdiziizle",
+      "name": "HDFilmDiziIzle",
+      "description": "HDFilmDiziIzle film ve dizi arsivi (AES AJAX + Vidmoly/OkRu/UFilm/Dzen/Vidrame).",
+      "version": "1.0.26",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/hdfilmdiziizle.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/icons/hdfilmdiziizle.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "filmifullizle",
       "name": "FilmiFullizle",
       "description": "FilmiFullizle Turkce dublaj ve altyazili film arsivi (vidmoly HLS).",
@@ -1477,6 +1498,25 @@
         "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/dizigecesi.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "dizist",
+      "name": "Dizist",
+      "description": "Dizist - yabanci dizi, anime ve asya dizileri (pichive HLS + altyazi).",
+      "version": "1.0.24",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/dizist.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/icons/dizist.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2712,46 +2752,6 @@
         "mp4"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/dizikutusu.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "dizist",
-      "name": "Dizist",
-      "description": "Dizist - yabanci dizi, anime ve asya dizileri (pichive HLS + altyazi).",
-      "version": "1.0.23",
-      "author": "bigbull",
-      "supportedTypes": [
-        "tv"
-      ],
-      "filename": "providers/dizist.js",
-      "enabled": false,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dizist.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "hdfilmdiziizle",
-      "name": "HDFilmDiziIzle",
-      "description": "HDFilmDiziIzle film ve dizi arsivi (AES AJAX + Vidmoly/OkRu/UFilm/Dzen/Vidrame).",
-      "version": "1.0.25",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/hdfilmdiziizle.js",
-      "enabled": false,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/hdfilmdiziizle.png",
       "contentLanguage": [
         "tr"
       ]
