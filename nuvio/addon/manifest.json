@@ -104,7 +104,6 @@
             "Gizem",
             "Animasyon",
             "Aile",
-            "Tarih",
             "Belgesel"
           ]
         },
@@ -229,10 +228,9 @@
           "options": [
             "Dram",
             "Komedi",
-            "Gerilim",
             "Suç",
             "Korku",
-            "Animasyon",
+            "Romantik",
             "Aile"
           ]
         }
