@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.11.9",
+  "version": "1.11.10",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -1055,7 +1055,7 @@
       "id": "roketdizi",
       "name": "RoketDizi",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.29",
+      "version": "1.0.30",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
