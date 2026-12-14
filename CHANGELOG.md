@@ -5,6 +5,15 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.0] - 2026-12-14
+
+### İyileştirildi
+- **71 film, dizi, Asya dizisi, anime, çocuk, belgesel ve TV kanalı sağlayıcısı**: tüm yedek oynatıcılar ve çoklu kaynak sekmeleri eklendi; bir kaynak çalışmasa bile aynı içerik diğer kaynaklardan kesintisiz izlenebilir.
+- **Tüm Cloudstream ve Nuvio sağlayıcıları**: eklenti açıklamaları sadeleştirilerek daha anlaşılır ve kullanıcı dostu hale getirildi.
+
+### Düzeltildi
+- **Çoklu kaynak ve oynatma kararlılığı**: birçok sağlayıcıda eksik kalan sezon ve bölüm eşleşmeleri, Türkçe altyazı desteği ve bağlantı kararlılığı iyileştirildi.
+
 ## [1.10.122] - 2026-12-14
 
 ### Eklendi
