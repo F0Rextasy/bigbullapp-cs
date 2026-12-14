@@ -5,6 +5,16 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.3] - 2026-12-14
+
+### Düzeltildi
+- **Yabancidizi (Nuvio) 1.0.24**: video oynatıcı yönlendirme başlıkları güncellendi.
+
+## [1.11.2] - 2026-12-14
+
+### İyileştirildi
+- **73 film, dizi, anime ve çizgi film sağlayıcısı**: yedek video kaynakları ve oynatma uyumluluğu geliştirildi.
+
 ## [1.11.1] - 2026-12-14
 
 ### Düzeltildi
