@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.11.5",
+  "version": "1.11.8",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -663,7 +663,7 @@
       "id": "ddizibox",
       "name": "DDiziBox",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.24",
+      "version": "1.0.25",
       "author": "bigbull",
       "supportedTypes": [
         "tv",
@@ -1055,7 +1055,7 @@
       "id": "roketdizi",
       "name": "RoketDizi",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.27",
+      "version": "1.0.29",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -2704,26 +2704,6 @@
       ]
     },
     {
-      "id": "youtubedizifilm",
-      "name": "YouTube Dizi & Film",
-      "description": "Resmî Türkçe dizi ve film oynatma listeleri.",
-      "version": "1.0.18",
-      "author": "bigbull",
-      "supportedTypes": [
-        "tv",
-        "movie"
-      ],
-      "filename": "providers/youtubedizifilm.js",
-      "enabled": true,
-      "formats": [
-        "mp4"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/logo.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
       "id": "aniarsiv",
       "name": "AniArsiv",
       "description": "Türkçe altyazılı anime arşivi.",
@@ -2816,6 +2796,26 @@
       "enabled": false,
       "formats": [
         "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "youtubedizifilm",
+      "name": "YouTube Dizi & Film",
+      "description": "Resmî Türkçe dizi ve film oynatma listeleri.",
+      "version": "1.0.19",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "providers/youtubedizifilm.js",
+      "enabled": false,
+      "formats": [
+        "mp4"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [

@@ -5,6 +5,30 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.8] - 2026-12-14
+
+### Değişti
+- **DDiziBox v7**: yeni adresine taşındı.
+
+### Düzeltildi
+- **RoketDizi (Nuvio) 1.0.29**: oynatıcı ve ikincil bağlantılar güncellendi.
+
+## [1.11.7] - 2026-12-14
+
+### Düzeltildi
+- **CanliTV v29**: Kral Pop TV ve Number 1 Türk kanalları yeniden eklendi.
+- **LiderFilm v11**: oynatıcı bakım uyarısı iyileştirildi.
+- **RoketDizi (Nuvio) 1.0.28**: oynatma bağlantılarının yüklenme sorunu giderildi.
+
+### Değişti
+- **YouTube Dizi & Film (Nuvio) 1.0.19**: geçici olarak devre dışı bırakıldı.
+
+## [1.11.6] - 2026-12-14
+
+### Düzeltildi
+- **CanliTV v28**: Kral Pop TV geçici olarak karantinaya alındı; Number 1 Türk geçici olarak karantinaya alındı.
+- **Dizist v20**: içerik açılma ve oynatma sorunu giderildi.
+
 ## [1.11.5] - 2026-12-14
 
 ### Değişti
