@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.11.4",
+  "version": "1.11.5",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -1857,26 +1857,6 @@
       ]
     },
     {
-      "id": "aniarsiv",
-      "name": "AniArsiv",
-      "description": "Türkçe altyazılı anime arşivi.",
-      "version": "1.0.23",
-      "author": "bigbull",
-      "supportedTypes": [
-        "tv"
-      ],
-      "filename": "providers/aniarsiv.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/logo.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
       "id": "animecix",
       "name": "AnimeciX",
       "description": "Türkçe altyazılı anime arşivi.",
@@ -2737,6 +2717,26 @@
       "enabled": true,
       "formats": [
         "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "aniarsiv",
+      "name": "AniArsiv",
+      "description": "Türkçe altyazılı anime arşivi.",
+      "version": "1.0.24",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/aniarsiv.js",
+      "enabled": false,
+      "formats": [
+        "mp4",
+        "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [

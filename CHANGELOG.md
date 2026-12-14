@@ -5,6 +5,12 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.5] - 2026-12-14
+
+### Değişti
+- **P720pizle v9**: sunucu uzun süre erişilemediği için geçici olarak pasife alındı.
+- **AniArsiv v12**: sunucu uzun süre erişilemediği için geçici olarak pasife alındı.
+
 ## [1.11.4] - 2026-12-14
 
 ### Düzeltildi
