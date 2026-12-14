@@ -1,6 +1,6 @@
 {
   "id": "org.bigbull.trcatalog",
-  "version": "1.11.5",
+  "version": "1.11.8",
   "name": "BigBullApp Katalog",
   "description": "Popüler filmler ve diziler, son eklenenler, IMDb puanı yüksek yapımlar, yerli, Yeşilçam, anime, Asya, çizgi film, belgesel ve canlı TV birleşik kataloğu. Tür filtresi ve sayfalama destekler.",
   "logo": "https://bigbullapp.github.io/assets/logo.png",
@@ -33,9 +33,7 @@
             "Romantik",
             "Gizem",
             "Animasyon",
-            "Aile",
-            "Tarih",
-            "Savaş"
+            "Aile"
           ]
         },
         {
@@ -61,7 +59,6 @@
             "Dram",
             "Komedi",
             "Gerilim",
-            "Bilim Kurgu",
             "Suç",
             "Korku",
             "Macera",
@@ -106,7 +103,6 @@
             "Gizem",
             "Animasyon",
             "Aile",
-            "Tarih",
             "Belgesel"
           ]
         },
@@ -140,8 +136,7 @@
             "Romantik",
             "Gizem",
             "Aile",
-            "Tarih",
-            "Belgesel"
+            "Tarih"
           ]
         },
         {
@@ -201,7 +196,6 @@
             "Dram",
             "Komedi",
             "Gerilim",
-            "Bilim Kurgu",
             "Suç",
             "Korku",
             "Macera",
@@ -236,9 +230,8 @@
             "Gerilim",
             "Suç",
             "Korku",
-            "Macera",
             "Romantik",
-            "Animasyon",
+            "Gizem",
             "Aile"
           ]
         }
@@ -263,8 +256,7 @@
             "Romantik",
             "Gizem",
             "Animasyon",
-            "Aile",
-            "Belgesel"
+            "Aile"
           ]
         },
         {
@@ -286,10 +278,8 @@
           "name": "genre",
           "isRequired": false,
           "options": [
-            "Aksiyon",
             "Dram",
             "Komedi",
-            "Macera",
             "Romantik"
           ]
         }
@@ -335,15 +325,12 @@
           "name": "genre",
           "isRequired": false,
           "options": [
-            "Aksiyon",
             "Dram",
             "Komedi",
             "Suç",
-            "Korku",
             "Fantastik",
             "Romantik",
-            "Gizem",
-            "Tarih"
+            "Gizem"
           ]
         },
         {
@@ -386,6 +373,7 @@
           "name": "genre",
           "isRequired": false,
           "options": [
+            "Dram",
             "Suç",
             "Aile",
             "Tarih",
