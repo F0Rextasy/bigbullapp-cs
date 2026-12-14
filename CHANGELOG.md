@@ -5,6 +5,11 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.1] - 2026-12-14
+
+### Düzeltildi
+- **İnatTV v21**: tüm dizi ve filmlerde görülen geçici bağlantı ve açılmama hatası giderildi.
+
 ## [1.11.0] - 2026-12-14
 
 ### İyileştirildi
