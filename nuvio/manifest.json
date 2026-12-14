@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.11.3",
+  "version": "1.11.4",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -41,7 +41,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dizilife.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -62,7 +62,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dizifilmizle.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -83,7 +83,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/hdfilmdelisi.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -103,7 +103,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dizirella.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -123,7 +123,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/liderfilm.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -142,7 +142,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/kultfilmler.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -161,7 +161,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/kralfilmizle.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -180,7 +180,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dizilab.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -199,7 +199,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/diziyou.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -219,7 +219,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dizibox.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -239,7 +239,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/setfilmizle.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -259,7 +259,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/hdfilmcehennemi2.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -279,7 +279,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dizisol.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -300,7 +300,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/turkcedizi.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -309,7 +309,7 @@
       "id": "filmekseni",
       "name": "FilmEkseni",
       "description": "Türkçe dublaj ve altyazılı film arşivi.",
-      "version": "1.0.23",
+      "version": "1.0.24",
       "author": "bigbull",
       "supportedTypes": [
         "movie"
@@ -320,7 +320,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/filmekseni.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -340,7 +340,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/sinemacx.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -359,7 +359,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/filmizlehell.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -378,7 +378,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/sinemakolik.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -398,7 +398,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/filmdozu.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -417,7 +417,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/filmcibaba.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -437,7 +437,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/filmburada.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -456,7 +456,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/webfilmizle.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -475,7 +475,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/zipfilmizle.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -494,7 +494,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dizidad.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -515,7 +515,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/filmizyon.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -535,7 +535,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/lovefilm.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -555,7 +555,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/sinemaizle.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -575,7 +575,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/puhutv.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -594,7 +594,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/kanald.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -614,7 +614,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/onlinedizi.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -634,7 +634,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/ddizimag.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -654,7 +654,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dizicehennemi.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -674,7 +674,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/ddizibox.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -694,7 +694,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dizibal.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -714,7 +714,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dizigom.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -735,7 +735,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/hdfilmizlebest.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -754,7 +754,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/diziizle.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -773,7 +773,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/diziabi.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -792,7 +792,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/canlidizi.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -811,7 +811,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dizimom.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -849,7 +849,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/filmmodu.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -868,7 +868,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dizipod.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -888,7 +888,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dizibol.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -908,7 +908,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dizimanya.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -927,7 +927,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dizibaba.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -946,7 +946,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/sezonlukdizi.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -967,7 +967,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/hdfilmdiziizle.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -986,7 +986,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/filmifullizle.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -995,7 +995,7 @@
       "id": "fullhdfilm",
       "name": "FullHDFilm",
       "description": "Türkçe dublaj ve altyazılı film arşivi.",
-      "version": "1.0.23",
+      "version": "1.0.24",
       "author": "bigbull",
       "supportedTypes": [
         "movie"
@@ -1006,7 +1006,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/fullhdfilm.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1026,7 +1026,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/hdfilmcehennemi.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1046,7 +1046,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dizipal.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1066,7 +1066,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/roketdizi.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1086,7 +1086,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/yabancidizi.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1105,7 +1105,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dizilla.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1124,7 +1124,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/diziroll.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1143,7 +1143,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/fullhdfilmizlesene.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1163,7 +1163,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/selcukflix.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1183,7 +1183,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/rectv.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1204,7 +1204,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/sinemetrik.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1224,7 +1224,7 @@
         "mp4",
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/atv.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1244,7 +1244,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/showtv.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1263,7 +1263,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/startv.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1283,7 +1283,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/nowtv.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1302,7 +1302,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/trt1.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1322,7 +1322,7 @@
         "mp4",
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/ddizi.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1341,7 +1341,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/yerlidiziler.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1361,7 +1361,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/tvdiziler.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1380,7 +1380,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/bicaps.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1399,7 +1399,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/buzfilmizle3.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1439,7 +1439,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/cizgimax.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1478,7 +1478,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/diziboxizle.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1497,7 +1497,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dizigecesi.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1516,7 +1516,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dizist.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1535,7 +1535,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dmax.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1556,7 +1556,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/filmgecesi.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1596,7 +1596,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/filmkovasi.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1616,7 +1616,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/filmmakinesi.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1675,7 +1675,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/izle7.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1695,7 +1695,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/izlefilm.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1715,7 +1715,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/jetfilmizle.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1735,7 +1735,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/netfilmizle.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1755,7 +1755,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/onlinefilmizle.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1774,7 +1774,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/sinezy.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1793,7 +1793,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/tlctr.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1812,7 +1812,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/ultrafilmizle.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1851,7 +1851,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/webteizle.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1871,7 +1871,7 @@
         "mp4",
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/aniarsiv.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1891,7 +1891,7 @@
         "mp4",
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/animecix.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1911,7 +1911,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/animeler.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1931,7 +1931,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/animetr.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1952,7 +1952,7 @@
         "mp4",
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/animexe.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1972,7 +1972,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/anizm.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1992,7 +1992,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/asyaanimeleri.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2013,7 +2013,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/asyadizi.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2034,7 +2034,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/asyadizileriizle.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2055,7 +2055,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/asyafanatikleri.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2076,7 +2076,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/asyafilmizle.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2097,7 +2097,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/asyamax.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2117,7 +2117,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/asyawatch.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2136,7 +2136,7 @@
       "formats": [
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/belgeselx.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2157,7 +2157,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/birasyadizi.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2177,7 +2177,7 @@
         "mp4",
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/cizgisite.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2198,7 +2198,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/diziasia.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2218,7 +2218,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dizican.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2238,7 +2238,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dizifon.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2258,7 +2258,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dizikorea3.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2278,7 +2278,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/diziwatch.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2298,7 +2298,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dramadizilerim.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2318,7 +2318,7 @@
         "mp4",
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dramadunyam.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2338,7 +2338,7 @@
         "mp4",
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dramavakti.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2357,7 +2357,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/filmmirasim.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2376,7 +2376,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/koreanturk.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2395,7 +2395,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/minidiziizle.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2416,7 +2416,7 @@
         "mp4",
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/minikacocuk.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2436,7 +2436,7 @@
       "formats": [
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/minikago.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2456,7 +2456,7 @@
         "mp4",
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/onepacetr.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2476,7 +2476,7 @@
       "formats": [
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/openanime.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2496,7 +2496,7 @@
         "mp4",
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/seicode.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2516,7 +2516,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/shortizle.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2536,7 +2536,7 @@
       "formats": [
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/sonanime.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2556,7 +2556,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/toruko.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2576,7 +2576,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/trdiziizle.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2596,7 +2596,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/turkanimetv.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2637,7 +2637,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/tv2.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2656,7 +2656,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/tv8.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2677,7 +2677,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/webdramaturkey2.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2698,7 +2698,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/weboo.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2718,7 +2718,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/yesilcamtv.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2738,7 +2738,7 @@
       "formats": [
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/youtubedizifilm.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2758,7 +2758,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dizikutusu.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2778,7 +2778,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/hdfilmizle.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2798,7 +2798,7 @@
         "mp4",
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/hdkore.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2817,7 +2817,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/p720pizle.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2837,7 +2837,7 @@
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/icons/zdizi.png",
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
