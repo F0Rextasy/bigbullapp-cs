@@ -61,6 +61,7 @@
             "Dram",
             "Komedi",
             "Gerilim",
+            "Bilim Kurgu",
             "Suç",
             "Korku",
             "Macera",
@@ -200,6 +201,7 @@
             "Dram",
             "Komedi",
             "Gerilim",
+            "Bilim Kurgu",
             "Suç",
             "Korku",
             "Macera",
@@ -263,6 +265,7 @@
             "Aksiyon",
             "Dram",
             "Komedi",
+            "Gerilim",
             "Suç",
             "Romantik",
             "Gizem",
@@ -290,8 +293,10 @@
           "name": "genre",
           "isRequired": false,
           "options": [
+            "Aksiyon",
             "Dram",
             "Komedi",
+            "Macera",
             "Romantik"
           ]
         }
@@ -337,12 +342,17 @@
           "name": "genre",
           "isRequired": false,
           "options": [
+            "Aksiyon",
             "Dram",
             "Komedi",
+            "Gerilim",
             "Suç",
+            "Korku",
             "Fantastik",
             "Romantik",
-            "Gizem"
+            "Gizem",
+            "Aile",
+            "Tarih"
           ]
         },
         {
