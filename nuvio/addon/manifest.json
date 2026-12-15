@@ -106,6 +106,7 @@
             "Gizem",
             "Animasyon",
             "Aile",
+            "Tarih",
             "Belgesel"
           ]
         },
@@ -200,6 +201,7 @@
             "Dram",
             "Komedi",
             "Gerilim",
+            "Bilim Kurgu",
             "Suç",
             "Korku",
             "Macera",
@@ -263,11 +265,13 @@
             "Aksiyon",
             "Dram",
             "Komedi",
+            "Gerilim",
             "Suç",
             "Romantik",
             "Gizem",
             "Animasyon",
-            "Aile"
+            "Aile",
+            "Belgesel"
           ]
         },
         {
@@ -283,7 +287,23 @@
     {
       "type": "movie",
       "id": "grp-yesilcam",
-      "name": "Yeşilçam"
+      "name": "Yeşilçam",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": [
+            "Aksiyon",
+            "Dram",
+            "Komedi",
+            "Macera",
+            "Romantik"
+          ]
+        }
+      ],
+      "extraSupported": [
+        "genre"
+      ]
     },
     {
       "type": "series",
@@ -322,16 +342,27 @@
           "name": "genre",
           "isRequired": false,
           "options": [
+            "Aksiyon",
             "Dram",
             "Komedi",
+            "Gerilim",
             "Suç",
+            "Korku",
+            "Fantastik",
             "Romantik",
-            "Gizem"
+            "Gizem",
+            "Aile",
+            "Tarih"
           ]
+        },
+        {
+          "name": "skip",
+          "isRequired": false
         }
       ],
       "extraSupported": [
-        "genre"
+        "genre",
+        "skip"
       ]
     },
     {
@@ -343,6 +374,7 @@
           "name": "genre",
           "isRequired": false,
           "options": [
+            "Aksiyon",
             "Komedi",
             "Macera",
             "Animasyon",
