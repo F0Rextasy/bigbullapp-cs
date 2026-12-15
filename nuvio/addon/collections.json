@@ -632,6 +632,28 @@
         "catalogSources": []
       },
       {
+        "id": "bb-f-tur-savas",
+        "title": "Savaş",
+        "coverEmoji": "⚔️",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt0326905/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt0326905/img",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "movie",
+            "catalogId": "grp-popular-movie",
+            "genre": "Savaş",
+            "title": "Savaş Filmleri"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
         "id": "bb-f-tur-belgesel",
         "title": "Belgesel",
         "coverEmoji": "🌍",
