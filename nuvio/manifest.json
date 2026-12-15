@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.11.11",
+  "version": "1.11.12",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -1152,7 +1152,7 @@
       "id": "selcukflix",
       "name": "SelcukFlix",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.1.35",
+      "version": "1.1.36",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
