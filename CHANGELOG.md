@@ -5,6 +5,12 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.21] - 2026-12-15
+
+### Düzeltildi
+- **SinemaCX v10**: içerik açılma ve oynatma sorunu giderildi.
+- **DramaVakti v7**: altyazı bağlantıları güncellendi.
+
 ## [1.11.20] - 2026-12-15
 
 ### Düzeltildi
