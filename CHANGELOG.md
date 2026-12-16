@@ -5,6 +5,22 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.28] - 2026-12-16
+
+### Düzeltildi
+- **Yabancidizi (Nuvio) 1.0.27**: kaynak açılmama ve gecikme sorunu giderildi.
+- **HDFilmCehennemi (Nuvio) 1.0.52**: video bağlantılarının açılma uyumluluğu iyileştirildi.
+
+## [1.11.27] - 2026-12-16
+
+### Eklendi
+- **AniArsiv (Nuvio) 1.0.26**: sağlayıcı tekrar erişilebilir olduğu için Nuvio eklentisi etkinleştirildi.
+- **Weboo (Nuvio) 1.0.28**: canlı akış doğrulandı ve eklenti etkinleştirildi.
+- **Weboo v12**: sunucu tekrar erişilebilir olduğu için etkinleştirildi.
+
+### Düzeltildi
+- **CanliTV v33**: Bloomberg HT canlı yayını geri eklendi.
+
 ## [1.11.26] - 2026-12-16
 
 ### Düzeltildi

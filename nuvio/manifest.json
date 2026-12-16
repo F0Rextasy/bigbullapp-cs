@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.11.26",
+  "version": "1.11.28",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -1015,7 +1015,7 @@
       "id": "hdfilmcehennemi",
       "name": "HDFilmCehennemi",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.51",
+      "version": "1.0.52",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -1075,7 +1075,7 @@
       "id": "yabancidizi",
       "name": "Yabancidizi",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.26",
+      "version": "1.0.27",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -1849,6 +1849,26 @@
       "filename": "providers/webteizle.js",
       "enabled": true,
       "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "aniarsiv",
+      "name": "AniArsiv",
+      "description": "Türkçe altyazılı anime arşivi.",
+      "version": "1.0.26",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/aniarsiv.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
         "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
@@ -2663,6 +2683,27 @@
       ]
     },
     {
+      "id": "weboo",
+      "name": "Weboo",
+      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+      "version": "1.0.28",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "providers/weboo.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "yesilcamtv",
       "name": "YesilCamTv",
       "description": "Klasik Yeşilçam filmleri arşivi.",
@@ -2676,26 +2717,6 @@
       "formats": [
         "m3u8",
         "mp4"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/logo.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "aniarsiv",
-      "name": "AniArsiv",
-      "description": "Türkçe altyazılı anime arşivi.",
-      "version": "1.0.25",
-      "author": "bigbull",
-      "supportedTypes": [
-        "tv"
-      ],
-      "filename": "providers/aniarsiv.js",
-      "enabled": false,
-      "formats": [
-        "mp4",
-        "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
@@ -2775,27 +2796,6 @@
       "enabled": false,
       "formats": [
         "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/logo.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "weboo",
-      "name": "Weboo",
-      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.27",
-      "author": "bigbull",
-      "supportedTypes": [
-        "tv",
-        "movie"
-      ],
-      "filename": "providers/weboo.js",
-      "enabled": false,
-      "formats": [
-        "m3u8",
-        "mp4"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
