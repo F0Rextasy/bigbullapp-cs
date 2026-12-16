@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.11.28",
+  "version": "1.11.30",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -102,26 +102,6 @@
       "formats": [
         "m3u8",
         "mp4"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/logo.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "liderfilm",
-      "name": "LiderFilm",
-      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.25",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/liderfilm.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
@@ -1075,7 +1055,7 @@
       "id": "yabancidizi",
       "name": "Yabancidizi",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.27",
+      "version": "1.0.28",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -2040,27 +2020,6 @@
       ]
     },
     {
-      "id": "asyafanatikleri",
-      "name": "AsyaFanatikleri",
-      "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
-      "version": "1.0.24",
-      "author": "bigbull",
-      "supportedTypes": [
-        "tv",
-        "movie"
-      ],
-      "filename": "providers/asyafanatikleri.js",
-      "enabled": true,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/logo.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
       "id": "asyafilmizle",
       "name": "AsyaFilmIzle",
       "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
@@ -2247,7 +2206,7 @@
       "id": "dizikorea3",
       "name": "Dizikorea3",
       "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
-      "version": "1.0.41",
+      "version": "1.0.42",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -2724,6 +2683,27 @@
       ]
     },
     {
+      "id": "asyafanatikleri",
+      "name": "AsyaFanatikleri",
+      "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
+      "version": "1.0.25",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "providers/asyafanatikleri.js",
+      "enabled": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "dizikutusu",
       "name": "DiziKutusu",
       "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
@@ -2776,6 +2756,26 @@
       "enabled": false,
       "formats": [
         "mp4",
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "liderfilm",
+      "name": "LiderFilm",
+      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+      "version": "1.0.26",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/liderfilm.js",
+      "enabled": false,
+      "formats": [
         "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",

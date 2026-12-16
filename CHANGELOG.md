@@ -5,6 +5,20 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.30] - 2026-12-17
+
+### Düzeltildi
+- **AnimeTR v13**: bölüm açılışlarında kaynakların bulunmama sorunu giderildi ve oynatma hızlandırıldı.
+- **CanliTV v34**: Show TV canlı yayınının ulusal kanallar listesinde görünme sorunu düzeltildi.
+- **İnatTV v25**: bölüm açılış gecikmeleri ve bağlantı kararlılığı iyileştirildi.
+- **Dizikorea3 (Nuvio) 1.0.42** & **Yabancidizi (Nuvio) 1.0.28**: akış kararlılığı ve bağlantı hızı iyileştirildi.
+
+## [1.11.29] - 2026-12-16
+
+### Değişti
+- **LiderFilm v12**: video kaynakları uzun süredir çalışmadığı için geçici olarak devre dışı bırakıldı.
+- **AsyaFanatikleri v19**: video kaynakları uzun süredir çalışmadığı için geçici olarak devre dışı bırakıldı.
+
 ## [1.11.28] - 2026-12-16
 
 ### Düzeltildi
