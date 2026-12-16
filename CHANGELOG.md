@@ -5,6 +5,16 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.26] - 2026-12-16
+
+### Düzeltildi
+- **İnatTV v24**: arama hızı ve zaman aşımı toleransı iyileştirildi.
+- **YerliDiziler v12**: ana sayfa ve arama hızı artırıldı.
+- **DiziFilmIzle v14**: bölüm videolarının oynatma sorunu giderildi.
+- **AsyaWatch v23**: bölüm açılışlarında yaşanan oynatma sorunları giderildi.
+- **CanliTV v32**: çalışmayan yerel TV kanallarının yayın adresleri yenilendi.
+- **Yabancidizi (Nuvio) 1.0.26**, **FilmKovasi (Nuvio) 1.0.26**, **HDFilmDiziIzle (Nuvio) 1.0.28** ve tüm Nuvio eklentileri: video yükleme hızı, çoklu parça desteği ve oynatma kararlılığı artırıldı.
+
 ## [1.11.25] - 2026-12-16
 
 ### Düzeltildi
