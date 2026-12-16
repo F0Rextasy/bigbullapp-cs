@@ -5,6 +5,14 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.25] - 2026-12-16
+
+### Düzeltildi
+- **DiziPal v34** & **DiziPal (Nuvio) 1.0.49**: yeni adresine taşındı, içerik yükleme ve oynatma hızlandırıldı.
+- **İnatTV v23**: arama hızı ve bağlantı kararlılığı iyileştirildi.
+- **AsyaFanatikleri v18**, **DiziCehennemi v12**, **DiziRoll v11**: sayfa ve bölüm açılma sorunları düzeltildi.
+- **KoreanTurk (Nuvio) 1.0.25**: bölüm oynatma sorunu giderildi.
+
 ## [1.11.24] - 2026-12-16
 
 ### Düzeltildi
