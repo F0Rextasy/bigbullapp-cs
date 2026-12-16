@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.11.23",
+  "version": "1.11.24",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -248,7 +248,7 @@
       "id": "hdfilmcehennemi2",
       "name": "HDFilmCehennemi2",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.28",
+      "version": "1.0.29",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
