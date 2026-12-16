@@ -5,6 +5,11 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.23] - 2026-12-16
+
+### Değişti
+- **Weboo v11**: sunucu uzun süre erişilemediği için geçici olarak pasife alındı.
+
 ## [1.11.22] - 2026-12-16
 
 ### Düzeltildi
