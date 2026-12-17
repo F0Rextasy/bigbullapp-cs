@@ -5,6 +5,13 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.40] - 2026-12-18
+
+### Düzeltildi
+- **Cizgimax v28**, **Dizilla v27**: yoğun erişim anlarında bölüm oynatma kararlılığı artırıldı ve hatalı altyazı kayıtları temizlendi.
+- **DiziFilmIzle v16**: boş gelen altyazı bağlantıları elendi.
+- **FilmKovasi v18**: ana sayfa film listeleri canlı kaynaklara öncelik verecek şekilde düzenlendi ve oynatma güvenilirliği artırıldı.
+
 ## [1.11.39] - 2026-12-17
 
 ### Düzeltildi
