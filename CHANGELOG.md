@@ -5,6 +5,41 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.39] - 2026-12-17
+
+### Düzeltildi
+- **DiziPal v36 / (Nuvio) 1.0.51**: yeni adresine taşındı ve oynatma sorunu giderildi.
+- **FullHDFilm v18**: filmlerde oynatma kaynağı açılmama sorunu giderildi.
+- **CizgiSite v18**: sayfa açılma sorunu düzeltildi.
+- **DiziSol v7**: yavaş kaynaklarda bekleme ve oynatma sorunu giderildi.
+- **DiziRoll v13**: geçici erişim hatalarında dizi ve bölüm açılma kararlılığı artırıldı.
+- **DramaVakti v9**, **DiziFilmIzle v15**, **JetFilmizle v17**: hatalı altyazı bağlantıları temizlendi.
+- **AnimeTR v15**: oynatma kaynağı seçimi düzeltildi.
+- **CanliTV v36**: çalışmayan canlı yayın kayıtları listeden temizlendi.
+
+## [1.11.38] - 2026-12-17
+
+### Değişti
+- **HDFilmDiziIzle v23**: sunucu uzun süre erişilemediği için geçici olarak pasife alındı.
+
+## [1.11.37] - 2026-12-17
+
+### Değişti
+- **FilmizleCH v4**: sunucu uzun süre erişilemediği için geçici olarak pasife alındı.
+
+### Düzeltildi
+- **AnimeTR v14**: ana sayfa kategori ve görsel seçicileri güncellendi.
+
+## [1.11.36] - 2026-12-17
+
+### Eklendi
+- **Animexe (Nuvio) 1.0.8**: canlı akış doğrulandı ve eklenti etkinleştirildi.
+- **Animexe v6**: sunucu tekrar erişilebilir olduğu için etkinleştirildi.
+- **AniArsiv v13**: sunucu tekrar erişilebilir olduğu için etkinleştirildi.
+
+### Düzeltildi
+- **CanliTV v35**: Kral Pop TV canlı yayını geri eklendi.
+
 ## [1.11.35] - 2026-12-17
 
 ### Düzeltildi

@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.11.35",
+  "version": "1.11.39",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -932,27 +932,6 @@
       ]
     },
     {
-      "id": "hdfilmdiziizle",
-      "name": "HDFilmDiziIzle",
-      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.28",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/hdfilmdiziizle.js",
-      "enabled": true,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/logo.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
       "id": "filmifullizle",
       "name": "FilmiFullizle",
       "description": "Türkçe dublaj ve altyazılı film arşivi.",
@@ -1015,7 +994,7 @@
       "id": "dizipal",
       "name": "DiziPal",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.50",
+      "version": "1.0.51",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -1542,26 +1521,6 @@
       ]
     },
     {
-      "id": "filmizlech",
-      "name": "FilmizleCH",
-      "description": "Türkçe film, dizi ve anime arşivi.",
-      "version": "1.0.6",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/filmizlech.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/logo.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
       "id": "filmkovasi",
       "name": "FilmKovasi",
       "description": "Türkçe dublaj ve altyazılı film arşivi.",
@@ -1910,6 +1869,27 @@
       "formats": [
         "m3u8",
         "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "animexe",
+      "name": "Animexe",
+      "description": "Türkçe altyazılı ve dublajlı anime arşivi.",
+      "version": "1.0.8",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "providers/animexe.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
@@ -2662,27 +2642,6 @@
       ]
     },
     {
-      "id": "animexe",
-      "name": "Animexe",
-      "description": "Türkçe altyazılı ve dublajlı anime arşivi.",
-      "version": "1.0.7",
-      "author": "bigbull",
-      "supportedTypes": [
-        "tv",
-        "movie"
-      ],
-      "filename": "providers/animexe.js",
-      "enabled": false,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/logo.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
       "id": "asyafanatikleri",
       "name": "AsyaFanatikleri",
       "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
@@ -2713,6 +2672,47 @@
         "tv"
       ],
       "filename": "providers/dizikutusu.js",
+      "enabled": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "filmizlech",
+      "name": "FilmizleCH",
+      "description": "Türkçe film, dizi ve anime arşivi.",
+      "version": "1.0.7",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/filmizlech.js",
+      "enabled": false,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "hdfilmdiziizle",
+      "name": "HDFilmDiziIzle",
+      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+      "version": "1.0.29",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/hdfilmdiziizle.js",
       "enabled": false,
       "formats": [
         "m3u8",
