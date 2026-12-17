@@ -5,6 +5,13 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.41] - 2026-12-18
+
+### Düzeltildi
+- **TRT1 v10**: uzun dizilerde bölüm listesinin geç açılması ve zaman aşımı sorunu giderildi.
+- **Dizist v24**: hatalı altyazı kayıtları temizlendi ve oynatma kararlılığı artırıldı.
+- **AnimeciX v13**: yoğun erişim anlarında bölüm oynatma kararlılığı artırıldı.
+
 ## [1.11.40] - 2026-12-18
 
 ### Düzeltildi
