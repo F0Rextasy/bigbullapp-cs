@@ -5,6 +5,14 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.33] - 2026-12-17
+
+### Düzeltildi
+- **Dizilab v14**: bazı dizilerde video akışlarının açılmama sorunu giderildi.
+- **Yabancıdizi v23**: sayfa ve bölüm açılışlarında yaşanan geçici bağlantı sorunları giderildi.
+- **Dizist v22**: son eklenen bölümlerde ve oynatıcı yüklemelerinde yaşanan açılma sorunları düzeltildi.
+- **SelcukFlix (Nuvio) 1.1.40**: test ve film oynatma hızı ile kaynak kararlılığı iyileştirildi.
+
 ## [1.11.32] - 2026-12-17
 
 ### Düzeltildi
