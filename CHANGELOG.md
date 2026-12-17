@@ -5,6 +5,13 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.34] - 2026-12-17
+
+### Düzeltildi
+- **HDFilmCehennemi v34** & **(Nuvio) 1.0.53**: bazı yeni filmlerde farklı film açılması ve çözünürlük seçimindeki tutarsızlık giderildi.
+- **Dizilla v26**, **DiziPal v35**, **SelcukFlix v21**, **AsyaWatch v24**, **DiziRoll v12**, **Dizilab v15**, **DiziCaN v25**, **Dizigom v15**, **Dizibaba v15** & **CanliDizi v13**: içerik detay sayfalarında yanlış, yatay veya eksik afiş görünmesi sorunu düzeltildi.
+- **Genel**: yüksek çözünürlüklü çoklu ses kaynaklarının öncelik sıralaması iyileştirildi.
+
 ## [1.11.33] - 2026-12-17
 
 ### Düzeltildi
