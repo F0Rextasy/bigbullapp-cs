@@ -5,6 +5,18 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.32] - 2026-12-17
+
+### Düzeltildi
+- **Dizist v21**: bazı dizilerde bölüm listesinin açılmama sorunu giderildi.
+- **Dizilla v25**: içerik ve arama sayfalarının zaman zaman yüklenmeme sorunu giderildi.
+- **Filmmirasım v7**: film sayfalarının açılmama sorunu giderildi.
+- **FilmDozu v11** & **KralFilmizle v9**: video kaynaklarının açılma hızı ve oynatma kararlılığı iyileştirildi.
+- **Sinezy v15** & **SinemaCX v11**: altyazı yükleme uyumluluğu düzeltildi.
+
+### Değişti
+- **Animexe v5**: sunucu uzun süre erişilemediği için geçici olarak devre dışı bırakıldı.
+
 ## [1.11.31] - 2026-12-17
 
 ### Değişti
