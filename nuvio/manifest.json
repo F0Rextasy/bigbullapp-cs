@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.11.30",
+  "version": "1.11.31",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -1917,27 +1917,6 @@
       ]
     },
     {
-      "id": "animexe",
-      "name": "Animexe",
-      "description": "Türkçe altyazılı ve dublajlı anime arşivi.",
-      "version": "1.0.6",
-      "author": "bigbull",
-      "supportedTypes": [
-        "tv",
-        "movie"
-      ],
-      "filename": "providers/animexe.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/logo.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
       "id": "anizm",
       "name": "Anizm",
       "description": "Türkçe altyazılı anime arşivi.",
@@ -2676,6 +2655,27 @@
       "formats": [
         "m3u8",
         "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "animexe",
+      "name": "Animexe",
+      "description": "Türkçe altyazılı ve dublajlı anime arşivi.",
+      "version": "1.0.7",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "providers/animexe.js",
+      "enabled": false,
+      "formats": [
+        "mp4",
+        "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [

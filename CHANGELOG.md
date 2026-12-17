@@ -5,6 +5,11 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.31] - 2026-12-17
+
+### Değişti
+- **Animexe (Nuvio) 1.0.7**: sunucu uzun süre erişilemediği için Nuvio eklentisi pasife alındı.
+
 ## [1.11.30] - 2026-12-17
 
 ### Düzeltildi
