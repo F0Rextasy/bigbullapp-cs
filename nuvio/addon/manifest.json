@@ -34,8 +34,7 @@
             "Gizem",
             "Animasyon",
             "Aile",
-            "Tarih",
-            "Savaş"
+            "Tarih"
           ]
         },
         {
@@ -106,7 +105,6 @@
             "Animasyon",
             "Aile",
             "Tarih",
-            "Savaş",
             "Belgesel"
           ]
         },
@@ -172,7 +170,6 @@
             "Korku",
             "Macera",
             "Fantastik",
-            "Romantik",
             "Gizem",
             "Animasyon",
             "Aile"
@@ -232,6 +229,7 @@
           "options": [
             "Dram",
             "Komedi",
+            "Suç",
             "Romantik"
           ]
         },

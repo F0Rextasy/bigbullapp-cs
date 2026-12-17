@@ -135,8 +135,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://live.metahub.space/background/medium/tt2645444/img",
-        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt2645444/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt0798796/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt0798796/img",
         "sources": [
           {
             "provider": "addon",
@@ -627,28 +627,6 @@
             "catalogId": "grp-popular-series",
             "genre": "Tarih",
             "title": "Tarih Dizileri"
-          }
-        ],
-        "catalogSources": []
-      },
-      {
-        "id": "bb-f-tur-savas",
-        "title": "Savaş",
-        "coverEmoji": "⚔️",
-        "tileShape": "LANDSCAPE",
-        "hideTitle": false,
-        "focusGifUrl": null,
-        "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt0326905/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt0326905/img",
-        "sources": [
-          {
-            "provider": "addon",
-            "addonId": "org.bigbull.trcatalog",
-            "type": "movie",
-            "catalogId": "grp-popular-movie",
-            "genre": "Savaş",
-            "title": "Savaş Filmleri"
           }
         ],
         "catalogSources": []
