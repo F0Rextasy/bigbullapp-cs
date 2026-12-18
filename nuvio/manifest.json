@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.11.46",
+  "version": "1.11.47",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -1501,6 +1501,26 @@
       ]
     },
     {
+      "id": "filmizlech",
+      "name": "FilmizleCH",
+      "description": "Türkçe film, dizi ve anime arşivi.",
+      "version": "1.0.8",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/filmizlech.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "filmkovasi",
       "name": "FilmKovasi",
       "description": "Türkçe dublaj ve altyazılı film arşivi.",
@@ -2676,26 +2696,6 @@
       "formats": [
         "m3u8",
         "mp4"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/logo.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "filmizlech",
-      "name": "FilmizleCH",
-      "description": "Türkçe film, dizi ve anime arşivi.",
-      "version": "1.0.7",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/filmizlech.js",
-      "enabled": false,
-      "formats": [
-        "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [

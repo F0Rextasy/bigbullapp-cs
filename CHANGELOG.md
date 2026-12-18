@@ -5,6 +5,12 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.47] - 2026-12-18
+
+### Eklendi
+- **FilmizleCH (Nuvio) 1.0.8**: canlı akış doğrulandı ve eklenti etkinleştirildi.
+- **FilmizleCH v5**: sunucu tekrar erişilebilir olduğu için etkinleştirildi.
+
 ## [1.11.46] - 2026-12-18
 
 ### Değişti
