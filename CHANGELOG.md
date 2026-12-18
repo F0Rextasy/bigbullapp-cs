@@ -5,6 +5,26 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.43] - 2026-12-18
+
+### Düzeltildi
+- **JetFilmizle v19**: yeni eklenen filmlerdeki oynatma kaynağının açılmama sorunu giderildi.
+
+## [1.11.42] - 2026-12-18
+
+### Düzeltildi
+- **CizgiVeDizi v12**: ana sayfa, kategori listeleri ve dizi bölümlerinin açılmama sorunu giderildi.
+- **FilmMakinesi v18**: filmlerin oynatılmama sorunu düzeltildi.
+- **HDFilmCehennemi v35**: doğrulama adımlarında yaşanan açılma ve kaynak oynatma kararlılığı iyileştirildi.
+- **SinemaCX v12**: arama sonuçlarının gelmeme sorunu giderildi.
+- **TRT1 v11**, **YouTube Dizi & Film v7**: bölüm ve film oynatma sorunu giderildi.
+- **Yabancıdizi v25**: çok kaynaklı bölümlerde geç açılma ve kaynak bulma kararlılığı iyileştirildi.
+- **KoreanTurk v17**: henüz kaynağı eklenmemiş bölümler için bildirim mesajı netleştirildi.
+- **DMAX v16**: program ve bölümlerin açılmama sorunu giderildi.
+- **StarTV v15 / (Nuvio) 1.0.25**: dizi bölümlerinde oynatma kaynağı bulunamama sorunu giderildi.
+- **JetFilmizle v18 / (Nuvio) 1.1.33**: yeni adresine taşındı ve filmlerde oynatma kaynaklarının bulunamama sorunu giderildi.
+- **DiziPal v37**: ana sayfa listelerinin boş gelme sorunu giderildi.
+
 ## [1.11.41] - 2026-12-18
 
 ### Düzeltildi

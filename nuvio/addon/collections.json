@@ -15,8 +15,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt21357150/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt21357150/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt27681354/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt27681354/img",
         "sources": [
           {
             "provider": "addon",
@@ -45,8 +45,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt0251160/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt0251160/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt3731562/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt3731562/img",
         "sources": [
           {
             "provider": "addon",
@@ -75,8 +75,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt2056785/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt2056785/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt1675434/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt1675434/img",
         "sources": [
           {
             "provider": "addon",
@@ -105,8 +105,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt41228546/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt41228546/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt1193516/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt1193516/img",
         "sources": [
           {
             "provider": "addon",
@@ -135,8 +135,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt0798796/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt0798796/img",
+        "coverImageUrl": "https://live.metahub.space/background/medium/tt0074302/img",
+        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt0074302/img",
         "sources": [
           {
             "provider": "addon",
@@ -157,8 +157,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt21030032/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt21030032/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt2560140/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt2560140/img",
         "sources": [
           {
             "provider": "addon",
@@ -227,8 +227,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt27681354/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt27681354/img",
+        "coverImageUrl": "https://live.metahub.space/background/medium/tt37593192/img",
+        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt37593192/img",
         "sources": [
           {
             "provider": "addon",
@@ -257,8 +257,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt33764258/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt33764258/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt8008948/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt8008948/img",
         "sources": [
           {
             "provider": "addon",
@@ -347,8 +347,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt12042730/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt12042730/img",
+        "coverImageUrl": "https://live.metahub.space/background/medium/tt14371256/img",
+        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt14371256/img",
         "sources": [
           {
             "provider": "addon",
@@ -357,6 +357,14 @@
             "catalogId": "grp-popular-movie",
             "genre": "Bilim Kurgu",
             "title": "Bilim Kurgu Filmleri"
+          },
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "series",
+            "catalogId": "grp-popular-series",
+            "genre": "Bilim Kurgu",
+            "title": "Bilim Kurgu Dizileri"
           }
         ],
         "catalogSources": []
@@ -369,8 +377,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt35856037/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt35856037/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt38807532/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt38807532/img",
         "sources": [
           {
             "provider": "addon",
@@ -399,8 +407,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt34374553/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt34374553/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt31170389/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt31170389/img",
         "sources": [
           {
             "provider": "addon",
@@ -429,8 +437,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt38807532/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt38807532/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt33764258/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt33764258/img",
         "sources": [
           {
             "provider": "addon",
@@ -489,8 +497,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://live.metahub.space/background/medium/tt17055444/img",
-        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt17055444/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt30253473/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt30253473/img",
         "sources": [
           {
             "provider": "addon",
@@ -519,8 +527,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt27165187/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt27165187/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt15532464/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt15532464/img",
         "sources": [
           {
             "provider": "addon",
@@ -549,8 +557,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt32333324/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt32333324/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt29355505/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt29355505/img",
         "sources": [
           {
             "provider": "addon",
@@ -609,8 +617,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt0451845/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt0451845/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt3138782/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt3138782/img",
         "sources": [
           {
             "provider": "addon",
@@ -632,6 +640,28 @@
         "catalogSources": []
       },
       {
+        "id": "bb-f-tur-savas",
+        "title": "Savaş",
+        "coverEmoji": "⚔️",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt0326905/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt0326905/img",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "movie",
+            "catalogId": "grp-popular-movie",
+            "genre": "Savaş",
+            "title": "Savaş Filmleri"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
         "id": "bb-f-tur-belgesel",
         "title": "Belgesel",
         "coverEmoji": "🌍",
@@ -639,8 +669,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt52101992/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt52101992/img",
+        "coverImageUrl": "https://live.metahub.space/background/medium/tt52101992/img",
+        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt52101992/img",
         "sources": [
           {
             "provider": "addon",
