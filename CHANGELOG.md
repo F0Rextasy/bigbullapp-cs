@@ -5,6 +5,12 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.48] - 2026-12-18
+
+### Düzeltildi
+- **HDFilmCehennemi v36 / (Nuvio) 1.0.54**: yeni adresine taşındı; Android TV açılış gecikmesi, üst kapak ve film açılmama sorunları giderildi.
+- **FilmMakinesi v19**: henüz vizyona girmemiş filmler ana sayfadan ayrıldı ve henüz yayınlanmamış içeriklerde açıklayıcı uyarı gösterilir hale getirildi.
+
 ## [1.11.47] - 2026-12-18
 
 ### Eklendi
