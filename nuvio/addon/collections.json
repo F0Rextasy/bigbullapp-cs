@@ -45,8 +45,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt3731562/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt3731562/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt0251160/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt0251160/img",
         "sources": [
           {
             "provider": "addon",
@@ -75,8 +75,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt1675434/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt1675434/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt2056785/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt2056785/img",
         "sources": [
           {
             "provider": "addon",
@@ -257,8 +257,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt17055444/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt17055444/img",
+        "coverImageUrl": "https://live.metahub.space/background/medium/tt17055444/img",
+        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt17055444/img",
         "sources": [
           {
             "provider": "addon",
@@ -357,14 +357,6 @@
             "catalogId": "grp-popular-movie",
             "genre": "Bilim Kurgu",
             "title": "Bilim Kurgu Filmleri"
-          },
-          {
-            "provider": "addon",
-            "addonId": "org.bigbull.trcatalog",
-            "type": "series",
-            "catalogId": "grp-popular-series",
-            "genre": "Bilim Kurgu",
-            "title": "Bilim Kurgu Dizileri"
           }
         ],
         "catalogSources": []
@@ -377,8 +369,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt38807532/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt38807532/img",
+        "coverImageUrl": "https://live.metahub.space/background/medium/tt18270542/img",
+        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt18270542/img",
         "sources": [
           {
             "provider": "addon",
@@ -527,8 +519,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt15047880/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt15047880/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt27165187/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt27165187/img",
         "sources": [
           {
             "provider": "addon",
@@ -557,8 +549,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt18270542/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt18270542/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt38807532/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt38807532/img",
         "sources": [
           {
             "provider": "addon",
@@ -617,9 +609,17 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt36347588/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt36347588/img",
+        "coverImageUrl": "https://live.metahub.space/background/medium/tt30057115/img",
+        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt30057115/img",
         "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "movie",
+            "catalogId": "grp-popular-movie",
+            "genre": "Tarih",
+            "title": "Tarih Filmleri"
+          },
           {
             "provider": "addon",
             "addonId": "org.bigbull.trcatalog",
