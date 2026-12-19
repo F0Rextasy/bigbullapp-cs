@@ -5,6 +5,45 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.57] - 2026-12-19
+
+### Düzeltildi
+- **CizgiVeDizi v13**: ana sayfa ve kategori listeleri açılmama sorunu giderildi.
+- **DiziPal v38 / (Nuvio) 1.0.52**: yeni adresine taşındı ve arama sorunu giderildi.
+- **YouTube Dizi & Film v8**: bazı dizi ve filmlerde oynatma sorunu giderildi.
+
+### Değişti
+- **Dizigecesi v25 / (Nuvio) 1.0.25**: sunucu erişilemediği ve boş sayfa döndürdüğü için geçici olarak pasife alındı.
+
+### Eklendi
+- **DiziboxIzle (Nuvio) 1.0.26**: tekrar erişilebilir olduğu için Nuvio eklentisi yeniden etkinleştirildi.
+- **FilmMakinesi (Nuvio) 1.0.36**: tekrar erişilebilir olduğu için Nuvio eklentisi yeniden etkinleştirildi.
+
+## [1.11.56] - 2026-12-19
+
+### Değişti
+- **DDizimag v14**: yeni adresine taşındı.
+
+## [1.11.55] - 2026-12-19
+
+### Düzeltildi
+- **Nuvio Ana Sayfa**: ana sayfa listeleri yeni adreslere taşındı.
+
+## [1.11.54] - 2026-12-19
+
+### Değişti
+- **FilmMakinesi (Nuvio) 1.0.35**: sunucu uzun süre erişilemediği için Nuvio eklentisi pasife alındı.
+
+## [1.11.53] - 2026-12-19
+
+### Değişti
+- **DiziboxIzle (Nuvio) 1.0.25**: sunucu uzun süre erişilemediği için Nuvio eklentisi pasife alındı.
+
+## [1.11.52] - 2026-12-19
+
+### Değişti
+- **DiziLife v28**: yeni adresine taşındı.
+
 ## [1.11.51] - 2026-12-19
 
 ### Düzeltildi

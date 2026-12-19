@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.11.51",
+  "version": "1.11.57",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -30,7 +30,7 @@
       "id": "dizilife",
       "name": "DiziLife",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.28",
+      "version": "1.0.29",
       "author": "bigbull",
       "supportedTypes": [
         "tv",
@@ -623,7 +623,7 @@
       "id": "ddizimag",
       "name": "DDizimag",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.30",
+      "version": "1.0.31",
       "author": "bigbull",
       "supportedTypes": [
         "tv",
@@ -1014,7 +1014,7 @@
       "id": "dizipal",
       "name": "DiziPal",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.51",
+      "version": "1.0.52",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -1426,7 +1426,7 @@
       "id": "diziboxizle",
       "name": "DiziboxIzle",
       "description": "Türkçe altyazılı yabancı dizi arşivi.",
-      "version": "1.0.24",
+      "version": "1.0.26",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -1436,25 +1436,6 @@
       "formats": [
         "m3u8",
         "mp4"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/logo.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "dizigecesi",
-      "name": "Dizigecesi",
-      "description": "Türkçe dublaj ve altyazılı film arşivi.",
-      "version": "1.0.24",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie"
-      ],
-      "filename": "providers/dizigecesi.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
@@ -1564,7 +1545,7 @@
       "id": "filmmakinesi",
       "name": "FilmMakinesi",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.34",
+      "version": "1.0.36",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -2696,6 +2677,25 @@
       "formats": [
         "m3u8",
         "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "dizigecesi",
+      "name": "Dizigecesi",
+      "description": "Türkçe dublaj ve altyazılı film arşivi.",
+      "version": "1.0.25",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/dizigecesi.js",
+      "enabled": false,
+      "formats": [
+        "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
