@@ -5,6 +5,14 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.51] - 2026-12-19
+
+### Düzeltildi
+- **TV8 (Nuvio) 1.0.25**: bazı programlarda bölüm listesi açılmama sorunu giderildi.
+- **TRT1 v12**: bazı dizilerde bölüm oynatma sorunu giderildi.
+- **ShowTV v12**: dizi detay sayfasındaki kapak görseli sorunu giderildi.
+- **DramaVakti v10**: bazı dizilerde kapak görseli görünmeme sorunu giderildi.
+
 ## [1.11.50] - 2026-12-18
 
 ### Değişti
