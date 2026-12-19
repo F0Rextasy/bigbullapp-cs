@@ -5,6 +5,17 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.59] - 2026-12-19
+
+### Düzeltildi
+- **Nuvio Ana Sayfa**: ana sayfa listeleri yeni adreslere taşındı.
+
+## [1.11.58] - 2026-12-19
+
+### Düzeltildi
+- **Asyadizileriizle v21**: açılmayan bölüm listeleri düzenlendi ve oynatma sorunu giderildi.
+- **Ddizi v17**: bazı dizilerin ilk bölümlerinde açılmama sorunu giderildi.
+
 ## [1.11.57] - 2026-12-19
 
 ### Düzeltildi

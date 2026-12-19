@@ -60,6 +60,7 @@
             "Dram",
             "Komedi",
             "Gerilim",
+            "Bilim Kurgu",
             "Suç",
             "Korku",
             "Macera",
@@ -137,8 +138,7 @@
             "Romantik",
             "Gizem",
             "Aile",
-            "Tarih",
-            "Belgesel"
+            "Tarih"
           ]
         },
         {
@@ -288,7 +288,6 @@
             "Aksiyon",
             "Dram",
             "Komedi",
-            "Suç",
             "Macera",
             "Romantik"
           ]
@@ -338,7 +337,6 @@
             "Dram",
             "Komedi",
             "Suç",
-            "Fantastik",
             "Romantik",
             "Gizem"
           ]
