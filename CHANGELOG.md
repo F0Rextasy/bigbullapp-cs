@@ -5,6 +5,18 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.68] - 2026-12-21
+
+### Eklendi
+- **AsyaFanatikleri v20**: tekrar etkinleştirildi.
+- **LiderFilm v13**: tekrar etkinleştirildi.
+- **Cizgimax v30 / (Nuvio) 1.0.30**: tekrar etkinleştirildi.
+- **HDFilmDiziIzle v24 / (Nuvio) 1.0.30**: tekrar etkinleştirildi.
+
+### Düzeltildi
+- **HDFilmCehennemi v38**: ana sayfa ve içerik açılma sorunu giderildi.
+- **DiziSol v8 / (Nuvio) 1.0.26**: alternatif kaynaklara geçiş ve oynatma sorunu düzeltildi.
+
 ## [1.11.67] - 2026-12-20
 
 ### Düzeltildi
