@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.11.60",
+  "version": "1.11.63",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -465,7 +465,7 @@
       "id": "zipfilmizle",
       "name": "ZipFilmizle",
       "description": "Türkçe dublaj ve altyazılı film arşivi.",
-      "version": "1.0.24",
+      "version": "1.0.25",
       "author": "bigbull",
       "supportedTypes": [
         "movie"
@@ -643,7 +643,7 @@
       "id": "dizicehennemi",
       "name": "DiziCehennemi",
       "description": "Türkçe film, dizi ve anime arşivi.",
-      "version": "1.0.28",
+      "version": "1.0.29",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -663,7 +663,7 @@
       "id": "ddizibox",
       "name": "DDiziBox",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.26",
+      "version": "1.0.27",
       "author": "bigbull",
       "supportedTypes": [
         "tv",
@@ -994,7 +994,7 @@
       "id": "hdfilmcehennemi",
       "name": "HDFilmCehennemi",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.54",
+      "version": "1.0.55",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -1014,7 +1014,7 @@
       "id": "dizipal",
       "name": "DiziPal",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.52",
+      "version": "1.0.53",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -1368,7 +1368,7 @@
       "id": "buzfilmizle3",
       "name": "BuzFilmizle3",
       "description": "Türkçe dublaj ve altyazılı film arşivi.",
-      "version": "1.0.24",
+      "version": "1.0.25",
       "author": "bigbull",
       "supportedTypes": [
         "movie"

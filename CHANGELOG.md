@@ -5,6 +5,25 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.63] - 2026-12-20
+
+### Düzeltildi
+- **DiziPal v39 / (Nuvio) 1.0.53**: yeni adresine taşındı ve arama sorunu giderildi.
+- **HDFilmCehennemi v37 / (Nuvio) 1.0.55**: yeni adresine taşındı ve oynatma sorunu giderildi.
+- **AsyaAnimeleri v25**: bazı bölümlerdeki açılma gecikmesi giderildi.
+- **ZipFilmizle (Nuvio) 1.0.25**: filmlerin açılmama sorunu giderildi.
+- **BuzFilmizle3 (Nuvio) 1.0.25**: filmlerin açılmama sorunu giderildi.
+
+## [1.11.62] - 2026-12-20
+
+### Değişti
+- **DiziCehennemi v14**: yeni adresine taşındı.
+
+## [1.11.61] - 2026-12-20
+
+### Değişti
+- **DDiziBox v9**: yeni adresine taşındı.
+
 ## [1.11.60] - 2026-12-19
 
 ### Eklendi
