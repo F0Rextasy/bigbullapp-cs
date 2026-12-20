@@ -5,6 +5,16 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.67] - 2026-12-20
+
+### Düzeltildi
+- **DiziAbi v16**: altyazı bağlantıları güncellendi.
+
+## [1.11.66] - 2026-12-20
+
+### Düzeltildi
+- **AsyaFilmIzle v11**: altyazı bağlantıları güncellendi.
+
 ## [1.11.65] - 2026-12-20
 
 ### Değişti
