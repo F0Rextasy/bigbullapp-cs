@@ -5,6 +5,11 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.78] - 2026-12-22
+
+### Düzeltildi
+- **Nuvio**: dizi olarak listelenen çok bölümlü filmlerde (ör. Recep İvedik 8) bölüm açıldığında kaynak bulunamaması sorunu giderildi.
+
 ## [1.11.77] - 2026-12-22
 
 ### Eklendi
