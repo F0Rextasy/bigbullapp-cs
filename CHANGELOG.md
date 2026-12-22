@@ -5,6 +5,11 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.76] - 2026-12-22
+
+### Düzeltildi
+- **Nuvio**: alt başlıklı ve yeni çıkan filmlerin arama ve katalog listelerinde görünmeme sorunu giderildi.
+
 ## [1.11.75] - 2026-12-22
 
 ### Düzeltildi
