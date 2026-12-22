@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.11.72",
+  "version": "1.11.73",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -1035,7 +1035,7 @@
       "id": "dizipal",
       "name": "DiziPal",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.53",
+      "version": "1.0.54",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -1408,7 +1408,7 @@
       "id": "canlitv-spor",
       "name": "CanliTV Spor",
       "description": "Canlı spor ve TV yayınları.",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "author": "bigbull",
       "supportedTypes": [
         "movie",

@@ -5,6 +5,14 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.73] - 2026-12-22
+
+### Düzeltildi
+- **CanliTV v39 / (Nuvio) 1.0.9**: spor ve canlı kanallarda çalışmayan yedek yayınların otomatik atlanması sağlandı.
+- **HDFilmCehennemi v39**: Android TV açılma ve oynatma kararlılığı iyileştirildi.
+- **DiziPal v40 / (Nuvio) 1.0.54**: yeni adresine taşındı ve arama sorunu giderildi.
+- **FilmizleCH v6**: ana sayfa ve kategori listelerinin yüklenmeme sorunu giderildi.
+
 ## [1.11.72] - 2026-12-22
 
 ### Düzeltildi
