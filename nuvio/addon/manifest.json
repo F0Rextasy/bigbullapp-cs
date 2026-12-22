@@ -60,7 +60,6 @@
             "Dram",
             "Komedi",
             "Gerilim",
-            "Bilim Kurgu",
             "Suç",
             "Korku",
             "Macera",
@@ -138,8 +137,10 @@
             "Fantastik",
             "Romantik",
             "Gizem",
+            "Animasyon",
             "Aile",
-            "Tarih"
+            "Tarih",
+            "Belgesel"
           ]
         },
         {
@@ -274,23 +275,7 @@
     {
       "type": "movie",
       "id": "grp-yesilcam",
-      "name": "Yeşilçam",
-      "extra": [
-        {
-          "name": "genre",
-          "isRequired": false,
-          "options": [
-            "Aksiyon",
-            "Dram",
-            "Komedi",
-            "Macera",
-            "Romantik"
-          ]
-        }
-      ],
-      "extraSupported": [
-        "genre"
-      ]
+      "name": "Yeşilçam"
     },
     {
       "type": "series",
@@ -331,18 +316,14 @@
           "options": [
             "Dram",
             "Komedi",
+            "Suç",
             "Romantik",
             "Gizem"
           ]
-        },
-        {
-          "name": "skip",
-          "isRequired": false
         }
       ],
       "extraSupported": [
-        "genre",
-        "skip"
+        "genre"
       ]
     },
     {
