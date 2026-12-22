@@ -275,7 +275,23 @@
     {
       "type": "movie",
       "id": "grp-yesilcam",
-      "name": "Yeşilçam"
+      "name": "Yeşilçam",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": [
+            "Aksiyon",
+            "Dram",
+            "Komedi",
+            "Macera",
+            "Romantik"
+          ]
+        }
+      ],
+      "extraSupported": [
+        "genre"
+      ]
     },
     {
       "type": "series",
@@ -317,13 +333,19 @@
             "Dram",
             "Komedi",
             "Suç",
+            "Fantastik",
             "Romantik",
             "Gizem"
           ]
+        },
+        {
+          "name": "skip",
+          "isRequired": false
         }
       ],
       "extraSupported": [
-        "genre"
+        "genre",
+        "skip"
       ]
     },
     {
