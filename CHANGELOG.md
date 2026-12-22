@@ -5,6 +5,14 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.77] - 2026-12-22
+
+### Eklendi
+- **Sinecini (v1 / Nuvio 1.0.0)**: Türkçe dublaj ve altyazılı film ve dizi sağlayıcısı eklendi.
+- **DiziFilmNow (v1 / Nuvio 1.0.0)**: Türkçe dublaj ve altyazılı film ve dizi sağlayıcısı eklendi.
+- **YeniKaynak (v1 / Nuvio 1.0.0)**: Türkçe altyazılı İran film ve dizileri sağlayıcısı eklendi.
+- **FullHDFilmOrg (v1 / Nuvio 1.0.0)**: Türkçe dublaj ve altyazılı film sağlayıcısı eklendi.
+
 ## [1.11.76] - 2026-12-22
 
 ### Düzeltildi

@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.11.76",
+  "version": "1.11.77",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -1484,6 +1484,26 @@
       ]
     },
     {
+      "id": "dizifilmnow",
+      "name": "DiziFilmNow",
+      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/dizifilmnow.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/icons/dizifilmnow.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "dizist",
       "name": "Dizist",
       "description": "Türkçe altyazılı yabancı dizi arşivi.",
@@ -1598,6 +1618,25 @@
         "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "fullhdfilmorg",
+      "name": "FullHDFilmOrg",
+      "description": "Türkçe dublaj ve altyazılı film arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/fullhdfilmorg.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/icons/fullhdfilmorg.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1742,6 +1781,27 @@
       ]
     },
     {
+      "id": "sinecini",
+      "name": "Sinecini",
+      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/sinecini.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/icons/sinecini.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "sinezy",
       "name": "Sinezy",
       "description": "Türkçe dublaj ve altyazılı film arşivi.",
@@ -1833,6 +1893,27 @@
         "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "yenikaynak",
+      "name": "YeniKaynak",
+      "description": "Türkçe altyazılı ve dublajlı İran filmleri ve dizileri arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/yenikaynak.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/icons/yenikaynak.png",
       "contentLanguage": [
         "tr"
       ]
