@@ -8,8 +8,8 @@
 
 **Cloudstream ve Nuvio için Türkçe film, dizi, anime ve canlı TV eklenti deposu.**
 
-[![Modül](https://img.shields.io/badge/mod%C3%BCl-143-F59E0B?style=for-the-badge&labelColor=1E293B)](https://bigbullapp.github.io/#saglayicilar)
-[![Nuvio](https://img.shields.io/badge/Nuvio-140%20plugin-6366F1?style=for-the-badge&labelColor=1E293B)](https://bigbullapp.github.io/#kurulum)
+[![Modül](https://img.shields.io/badge/mod%C3%BCl-142-F59E0B?style=for-the-badge&labelColor=1E293B)](https://bigbullapp.github.io/#saglayicilar)
+[![Nuvio](https://img.shields.io/badge/Nuvio-139%20plugin-6366F1?style=for-the-badge&labelColor=1E293B)](https://bigbullapp.github.io/#kurulum)
 [![Canlı TV](https://img.shields.io/badge/Canl%C4%B1%20TV-246%20kanal-10B981?style=for-the-badge&labelColor=1E293B)](https://bigbullapp.github.io/#saglayicilar)
 
 [![Cloudstream'e Tek Tıkla Ekle](https://img.shields.io/badge/Cloudstream'e_Tek_T%C4%B1kla_Ekle-F59E0B?style=for-the-badge&labelColor=1E293B)](https://bigbullapp.github.io/?install=cloudstream)
@@ -24,8 +24,8 @@
 
 | İstemci / Hizmet | Kapsam |
 | :--- | :--- |
-| **Cloudstream** | **143 modül** |
-| **Nuvio** | **140 plugin** (+ Katalog addon'u) |
+| **Cloudstream** | **142 modül** |
+| **Nuvio** | **139 plugin** (+ Katalog addon'u) |
 | **Canlı TV** | **246 kanal** (7 kategori · Cloudstream + Nuvio addon) |
 
 > [!TIP]

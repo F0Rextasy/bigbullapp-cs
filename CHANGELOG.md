@@ -5,6 +5,16 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.80] - 2026-12-22
+
+### Düzeltildi
+- **Dizist v25**: yedek oynatıcı bağlantıları güncellendi.
+
+## [1.11.79] - 2026-12-22
+
+### Değişti
+- **AsyaFanatikleri v21**: video kaynakları uzun süredir çalışmadığı için geçici olarak devre dışı bırakıldı.
+
 ## [1.11.78] - 2026-12-22
 
 ### Düzeltildi
