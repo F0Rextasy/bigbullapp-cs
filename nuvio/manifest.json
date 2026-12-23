@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "1.11.86",
+  "version": "2.0.0",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -8,7 +8,7 @@
       "id": "bigbullpremium",
       "name": "BigBullApp Premium",
       "description": "4K, 1080p ve 720p orijinal dil ve Türkçe altyazılı film ve dizi arşivi.",
-      "version": "1.0.9",
+      "version": "1.0.10",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -50,7 +50,7 @@
       "id": "dizifilmizle",
       "name": "DiziFilmIzle",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.26",
+      "version": "1.0.27",
       "author": "bigbull",
       "supportedTypes": [
         "tv",
@@ -289,7 +289,7 @@
       "id": "filmekseni",
       "name": "FilmEkseni",
       "description": "Türkçe dublaj ve altyazılı film arşivi.",
-      "version": "1.0.27",
+      "version": "1.0.28",
       "author": "bigbull",
       "supportedTypes": [
         "movie"
@@ -406,7 +406,7 @@
       "id": "filmburada",
       "name": "FilmBurada",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.26",
+      "version": "1.0.27",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -600,6 +600,209 @@
       ]
     },
     {
+      "id": "movi47",
+      "name": "Movi47",
+      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/movi47.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "filmizleyim",
+      "name": "Filmizleyim",
+      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/filmizleyim.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "hdcehennemi",
+      "name": "HDCehennemi",
+      "description": "Türkçe dublaj ve altyazılı film arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/hdcehennemi.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "fullfilmizlede",
+      "name": "FullFilmizlede",
+      "description": "Türkçe dublaj ve altyazılı full HD film arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/fullfilmizlede.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "filmkafasi",
+      "name": "FilmKafasi",
+      "description": "Türkçe dublajlı film arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/filmkafasi.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "thugtv",
+      "name": "ThugTV",
+      "description": "Film ve dizi arşivi; TMDB araması, çoklu kaynak ve doğrudan HLS akışları.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/thugtv.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "kaizoku",
+      "name": "Kaizoku",
+      "description": "Anime, film ve TV dizileri; HLS akış arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/kaizoku.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "daoban",
+      "name": "Daoban",
+      "description": "Daoban — TMDB kimlikli film, dizi ve anime arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/daoban.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "pressplayz",
+      "name": "PressPlayZ",
+      "description": "PressPlayZ: İngilizce film ve dizi arşivi (VidNext HLS oynatma, Türkçe altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/pressplayz.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "youplex",
+      "name": "Youplex",
+      "description": "TMDB destekli film ve dizi arşivi; Türkçe altyazı ve çoklu kalite kaynakları.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/youplex.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "ddizimag",
       "name": "DDizimag",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
@@ -683,7 +886,7 @@
       "id": "dizigom",
       "name": "Dizigom",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.28",
+      "version": "1.0.29",
       "author": "bigbull",
       "supportedTypes": [
         "tv",
@@ -916,7 +1119,7 @@
       "id": "sezonlukdizi",
       "name": "Sezonlukdizi",
       "description": "Türkçe altyazılı yabancı dizi arşivi.",
-      "version": "1.0.40",
+      "version": "1.0.41",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -972,10 +1175,92 @@
       ]
     },
     {
+      "id": "streamingunity",
+      "name": "StreamingUnity",
+      "description": "Film ve dizi arşivi (İngilizce arayüz, Türkçe altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/streamingunity.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "moviesjoy",
+      "name": "MoviesJoy",
+      "description": "MoviesJoy: İngilizce film ve dizi arşivi (VixSrc HLS oynatma, Türkçe altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/moviesjoy.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "superfilmizle",
+      "name": "Superfilmizle",
+      "description": "Türkçe dublaj ve altyazılı film, dizi ve anime arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/superfilmizle.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "meoo",
+      "name": "Meoo",
+      "description": "Romence altyazılı film ve dizi arşivi (Türkçe altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/meoo.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "fullhdfilm",
       "name": "FullHDFilm",
       "description": "Türkçe dublaj ve altyazılı film arşivi.",
-      "version": "1.0.27",
+      "version": "1.0.28",
       "author": "bigbull",
       "supportedTypes": [
         "movie"
@@ -1015,7 +1300,7 @@
       "id": "dizipal",
       "name": "DiziPal",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.56",
+      "version": "1.0.57",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -1172,7 +1457,7 @@
       "id": "sinemetrik",
       "name": "Sinemetrik",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.37",
+      "version": "1.0.39",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -1347,6 +1632,46 @@
       ]
     },
     {
+      "id": "arc018",
+      "name": "arc018",
+      "description": "İngilizce film ve dizi arşivi (Türkçe altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/arc018.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "atlantic",
+      "name": "Atlantic",
+      "description": "Atlantic — TMDB kataloğu ve vixsrc oynatıcısıyla İngilizce film ve diziler.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/atlantic.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "bicaps",
       "name": "BiCaps",
       "description": "Türkçe dublaj ve altyazılı film arşivi.",
@@ -1359,6 +1684,27 @@
       "enabled": true,
       "formats": [
         "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "bilutv",
+      "name": "BiluTV",
+      "description": "Vietnam film ve dizi arşivi (Türkçe altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/bilutv.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
@@ -1405,6 +1751,27 @@
       ]
     },
     {
+      "id": "cimaclub",
+      "name": "CimaClub",
+      "description": "Arapça film, dizi ve anime arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/cimaclub.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "cizgimax",
       "name": "Cizgimax",
       "description": "Türkçe çizgi film, anime ve dizi arşivi.",
@@ -1418,6 +1785,47 @@
       "formats": [
         "m3u8",
         "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "desicinemas",
+      "name": "DesiCinemas",
+      "description": "Hintçe dublajlı film ve dizi arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/desicinemas.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "divxfilmeonline",
+      "name": "DivXFilmeOnline",
+      "description": "Romence altyazılı film ve dizi kataloğu (Türkçe altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/divxfilmeonline.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
@@ -1484,6 +1892,26 @@
       ]
     },
     {
+      "id": "dizipalorijinal",
+      "name": "DiziPal Orijinal",
+      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "providers/dizipalorijinal.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "dizist",
       "name": "Dizist",
       "description": "Türkçe altyazılı yabancı dizi arşivi.",
@@ -1522,10 +1950,91 @@
       ]
     },
     {
+      "id": "dongphimhay",
+      "name": "DongPhimHay",
+      "description": "Vietnamca altyazılı film ve dizi arşivi (Türkçe altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/dongphimhay.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "dubbindo",
+      "name": "UVideo",
+      "description": "Endonezce dublajlı film, anime ve dizi arşivi; doğrudan MP4.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/dubbindo.js",
+      "enabled": true,
+      "formats": [
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "easterneuropeanmovies",
+      "name": "Eastern European Movies",
+      "description": "Doğu Avrupa sineması film arşivi (Türkçe ve İngilizce altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/easterneuropeanmovies.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "filmeserialeonline",
+      "name": "FilmeSerialeOnline",
+      "description": "Romence altyazılı film ve dizi portalı (Türkçe altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/filmeserialeonline.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "filmgecesi",
       "name": "Filmgecesi",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.26",
+      "version": "1.0.27",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -1556,6 +2065,26 @@
       "enabled": true,
       "formats": [
         "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "filmizles",
+      "name": "Filmizles",
+      "description": "Türkçe dublaj ve altyazılı film izleme sitesi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/filmizles.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
@@ -1603,6 +2132,26 @@
       ]
     },
     {
+      "id": "fsonlinehd",
+      "name": "FSOnlineHD",
+      "description": "Romence altyazılı dizi ve film kataloğu (Türkçe altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/fsonlinehd.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "fullhdfilmorg",
       "name": "FullHDFilmOrg",
       "description": "Türkçe dublaj ve altyazılı film arşivi.",
@@ -1617,6 +2166,129 @@
         "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/fullhdfilmorg.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "fusionmovies",
+      "name": "Fusion Movies",
+      "description": "İngilizce film ve dizi arşivi (HD MP4/HLS, Türkçe altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/fusionmovies.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "gamatotv",
+      "name": "Gamato",
+      "description": "Yunanca altyazılı film ve dizi arşivi (Türkçe altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/gamatotv.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "goodmovie2",
+      "name": "GoodMovie2",
+      "description": "Tayland ve dünya sineması film arşivi (doğrudan MP4, Türkçe altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/goodmovie2.js",
+      "enabled": true,
+      "formats": [
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "hdfilmizlesenenet",
+      "name": "HDFilmIzleseneNet",
+      "description": "Türkçe dublaj ve altyazılı film arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/hdfilmizlesenenet.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "hdfilmizlet",
+      "name": "HDFilmizlet",
+      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/hdfilmizlet.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "hdrezka",
+      "name": "HDrezka",
+      "description": "Rusça seslendirmeli film ve dizi arşivi (Türkçe altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/hdrezka.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -1721,6 +2393,109 @@
       ]
     },
     {
+      "id": "lookmovie",
+      "name": "LookMovie",
+      "description": "İngilizce film ve dizi arşivi; Türkçe altyazı destekli.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/lookmovie.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "motchillyy",
+      "name": "MotChill",
+      "description": "Vietnam film ve dizi arşivi (Türkçe altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/motchillyy.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "motphim",
+      "name": "MotPhim",
+      "description": "Vietnamca altyazılı film ve dizi arşivi (Türkçe altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/motphim.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "movie089",
+      "name": "089Movie",
+      "description": "Tayca film ve dizi arşivi (Türkçe altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/movie089.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "movie4",
+      "name": "4Movie",
+      "description": "4Movie İngilizce film ve dizi arşivi; Türkçe altyazı destekli.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/movie4.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "netfilmizle",
       "name": "NetFilmizle",
       "description": "Türkçe dublaj ve altyazılı film arşivi.",
@@ -1753,6 +2528,127 @@
       "enabled": true,
       "formats": [
         "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "pelisflix",
+      "name": "PelisFlix",
+      "description": "İspanyolca film, dizi ve anime arşivi (Türkçe altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/pelisflix.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "pinoymoviehubs",
+      "name": "PinoyMoviesHub",
+      "description": "Filipin yapımı film arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/pinoymoviehubs.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "pinoymoviepedia",
+      "name": "PinoyMoviePedia",
+      "description": "Filipin film arşivi (Türkçe altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/pinoymoviepedia.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "retroflix",
+      "name": "Retroflix",
+      "description": "Kamu malı eski filmler, çizgi filmler ve belgeseller arşivi (Türkçe altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/retroflix.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "roketfilm",
+      "name": "RoketFilm",
+      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/roketfilm.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "silverscrin",
+      "name": "SilverScrin",
+      "description": "Kamu malı klasik sinema arşivi (Archive.org MP4, Türkçe altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/silverscrin.js",
+      "enabled": true,
+      "formats": [
         "mp4"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
@@ -1820,6 +2716,26 @@
       ]
     },
     {
+      "id": "turkcefilmizlehd",
+      "name": "Türkçe Film İzle HD",
+      "description": "Türkçe dublaj ve altyazılı film arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/turkcefilmizlehd.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "ultrafilmizle",
       "name": "UltraFilmizle",
       "description": "Türkçe dublaj ve altyazılı film arşivi.",
@@ -1858,6 +2774,47 @@
       ]
     },
     {
+      "id": "vezifilmehd",
+      "name": "Vezifilmehd",
+      "description": "Romence altyazılı film ve dizi arşivi (Türkçe altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/vezifilmehd.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "veziseriale",
+      "name": "Veziseriale",
+      "description": "Romence altyazılı dizi arşivi (Türkçe altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/veziseriale.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "webteizle",
       "name": "WebteIzle",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
@@ -1871,6 +2828,48 @@
       "enabled": true,
       "formats": [
         "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "wedotv",
+      "name": "WedoTv",
+      "description": "Ücretsiz reklamlı global film ve dizi arşivi; Türkçe altyazı destekli.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/wedotv.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "wiflix",
+      "name": "Wiflix",
+      "description": "Fransızca film ve dizi arşivi (Türkçe altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/wiflix.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
@@ -1899,6 +2898,27 @@
       ]
     },
     {
+      "id": "zetflix",
+      "name": "Zetflix",
+      "description": "Rusça film ve dizi arşivi; çoklu kalite HLS kaynakları (Türkçe altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/zetflix.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "aniarsiv",
       "name": "AniArsiv",
       "description": "Türkçe altyazılı anime arşivi.",
@@ -1908,6 +2928,106 @@
         "tv"
       ],
       "filename": "providers/aniarsiv.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "anichin",
+      "name": "Anichin",
+      "description": "Endonezce altyazılı donghua animasyon dizileri arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/anichin.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "anihq",
+      "name": "AniHQ",
+      "description": "İngilizce altyazılı ve dublajlı anime dizileri arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/anihq.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "anikage",
+      "name": "AniKage",
+      "description": "İngilizce altyazılı ve dublajlı anime arşivi (HLS).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/anikage.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "anikare",
+      "name": "AniKare",
+      "description": "Türkçe altyazılı ve dublajlı anime arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/anikare.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "anime9",
+      "name": "Anime9",
+      "description": "Türkçe altyazılı ve dublajlı anime dizileri arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/anime9.js",
       "enabled": true,
       "formats": [
         "mp4",
@@ -1932,6 +3052,26 @@
       "formats": [
         "mp4",
         "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "animeflv",
+      "name": "AnimeFLV",
+      "description": "İspanyolca altyazılı anime arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/animeflv.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
@@ -2000,6 +3140,26 @@
       ]
     },
     {
+      "id": "animexin",
+      "name": "AnimeXin",
+      "description": "Endonezya ve İngilizce altyazılı donghua arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/animexin.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "anizm",
       "name": "Anizm",
       "description": "Türkçe altyazılı anime arşivi.",
@@ -2013,6 +3173,26 @@
       "formats": [
         "m3u8",
         "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "anizume",
+      "name": "Anizume",
+      "description": "Türkçe altyazılı anime ve anime filmleri arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/anizume.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
@@ -2158,6 +3338,26 @@
       "enabled": true,
       "formats": [
         "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "b98tv",
+      "name": "B98",
+      "description": "Klasik çizgi film arşivi (doğrudan MP4, Türkçe altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/b98tv.js",
+      "enabled": true,
+      "formats": [
+        "mp4"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
@@ -2326,6 +3526,26 @@
       ]
     },
     {
+      "id": "donghive",
+      "name": "Donghive",
+      "description": "Endonezya altyazılı Çin anime dizileri arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/donghive.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "dramadunyam",
       "name": "DramaDunyam",
       "description": "Türkçe dublaj ve altyazılı kısa dizi arşivi.",
@@ -2339,6 +3559,46 @@
       "formats": [
         "mp4",
         "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "dramahq",
+      "name": "DramaHQ",
+      "description": "Asya dizileri, anime ve film arşivi (doğrudan HLS, Türkçe altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/dramahq.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "dramanice",
+      "name": "DramaNice",
+      "description": "Asya dizileri arşivi (Blogger MP4 akışları, Türkçe ve İngilizce altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/dramanice.js",
+      "enabled": true,
+      "formats": [
+        "mp4"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
@@ -2385,6 +3645,48 @@
       ]
     },
     {
+      "id": "itasha",
+      "name": "Itasha",
+      "description": "İngilizce altyazılı ve dublajlı anime arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "providers/itasha.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "kodasusaka",
+      "name": "Kodasusaka",
+      "description": "Japon klasik filmleri ve dizileri arşivi (HLS/MP4, Türkçe altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/kodasusaka.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "koreanturk",
       "name": "KoreanTurk",
       "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
@@ -2394,6 +3696,45 @@
         "tv"
       ],
       "filename": "providers/koreanturk.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "koredizi",
+      "name": "KoreDizi",
+      "description": "Kore, Çin ve kısa drama dizileri Türkçe altyazılı arşiv.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/koredizi.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "kototv",
+      "name": "KotoTV",
+      "description": "İngilizce altyazılı ve dublajlı anime dizileri arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/kototv.js",
       "enabled": true,
       "formats": [
         "m3u8"
@@ -2464,6 +3805,26 @@
       ]
     },
     {
+      "id": "monoschinos",
+      "name": "MonosChinos",
+      "description": "İspanyolca altyazılı anime arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/monoschinos.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "onepacetr",
       "name": "Onepacetr",
       "description": "Türkçe altyazılı One Piece arşivi.",
@@ -2504,6 +3865,26 @@
       ]
     },
     {
+      "id": "samehadaku",
+      "name": "Samehadaku",
+      "description": "Endonezya altyazılı anime arşivi.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "providers/samehadaku.js",
+      "enabled": true,
+      "formats": [
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "seicode",
       "name": "SeiCode",
       "description": "Türkçe altyazılı anime arşivi.",
@@ -2516,6 +3897,45 @@
       "enabled": true,
       "formats": [
         "mp4",
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "seriesdays",
+      "name": "Seriesdays",
+      "description": "Asya dizileri arşivi (HLS akışları, Türkçe altyazı destekli).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/seriesdays.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "shonen",
+      "name": "Shonen",
+      "description": "Japonca anime arşivi (altyazılı ve orijinal ses).",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "providers/shonen.js",
+      "enabled": true,
+      "formats": [
         "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
@@ -2564,6 +3984,26 @@
       ]
     },
     {
+      "id": "supercartoons",
+      "name": "SuperCartoons",
+      "description": "Klasik çizgi film arşivi; Looney Tunes, Tom ve Jerry, Mickey Mouse doğrudan MP4.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/supercartoons.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "toruko",
       "name": "Toruko",
       "description": "Türkçe altyazılı anime arşivi.",
@@ -2593,6 +4033,27 @@
         "tv"
       ],
       "filename": "providers/trdiziizle.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "turkanimelist",
+      "name": "TürkAnimeList",
+      "description": "Türkçe altyazılı anime arşivi; bölüm akışları site HLS sunucusu ve yedek MP4 ile.",
+      "version": "1.0.0",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/turkanimelist.js",
       "enabled": true,
       "formats": [
         "m3u8",
@@ -2788,7 +4249,7 @@
       "id": "dramadizilerim",
       "name": "DramaDizilerim",
       "description": "Türkçe dublaj ve altyazılı kısa dizi arşivi.",
-      "version": "1.0.30",
+      "version": "1.0.31",
       "author": "bigbull",
       "supportedTypes": [
         "tv"

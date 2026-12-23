@@ -5,6 +5,24 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.0] - 2026-12-23
+
+### Eklendi
+- **BigBullApp Premium (Cloudstream v7, Nuvio 1.0.10):** yeni 4K global film ve dizi kaynakları tek çatı altında eklendi ve Türkçe altyazı desteği genişletildi.
+- **74 yeni sağlayıcı (Cloudstream v1, Nuvio 1.0.0):** canlı testlerden geçen 18 Türkçe ve 56 global/yabancı film, dizi, anime ve belgesel kaynağı Cloudstream'e, 72'si Nuvio'ya eklendi; global ve yabancı kaynaklara otomatik Türkçe altyazı desteği eklendi.
+- **LiderFilm** yeniden etkinleştirildi.
+
+### Düzeltildi
+- **DiziPal (Cloudstream v41, Nuvio 1.0.57)**: yeni adresine taşındı ve içerik açılma sorunu giderildi.
+- **DiziFilmIzle (Cloudstream v17, Nuvio 1.0.27)**: arama sonuçlarının gelmemesi sorunu düzeltildi.
+- **DramaDizilerim (Cloudstream v21, Nuvio 1.0.31)**: video oynatma sorunu giderildi.
+- **Sezonlukdizi (Cloudstream v21, Nuvio 1.0.41)**: bölüm oynatma sorunu düzeltildi.
+- **FilmEkseni (Cloudstream v14, Nuvio 1.0.28)** ve **FullHDFilm (Cloudstream v19, Nuvio 1.0.28)**: video kaynaklarının açılmaması sorunu giderildi.
+- **Dizist (v26)**, **WebdramaTurkey2 (v20)**, **Kultfilmler** ve **StreamImdb**: sayfa, arama ve kaynak açılma kararlılığı iyileştirildi.
+- **DiziBol (v10)**, **ShowTV (v13)**, **AsyaMax (v11)**, **TurkceCizgiFilmArsivi (v10)**, **TurkceDizi (v21)** ve **YouTubeDiziFilm (v9)**: alakasız arama sonuçlarının listelenmesi sorunu düzeltildi.
+- **DDizimag (v15)**, **DiziCehennemi (v15)**, **SelcukFlix (v22)** ve Nuvio **FilmBurada (1.0.27)**, **DiziGom (1.0.29)**, **Sinemetrik (1.0.39)**: bozuk veya açılmayan altyazılar temizlendi.
+- **Filmgecesi (Nuvio 1.0.27)**: güncel film eşleşmeleri yenilendi.
+
 ## [1.11.86] - 2026-12-23
 
 ### Düzeltildi
