@@ -5,6 +5,11 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [1.11.84] - 2026-12-23
+
+### Eklendi
+- **AsyaFanatikleri (Nuvio) 1.0.30**: sağlayıcı tekrar erişilebilir olduğu için Nuvio eklentisi etkinleştirildi.
+
 ## [1.11.83] - 2026-12-23
 
 ### Düzeltildi
