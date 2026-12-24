@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "2.0.0",
+  "version": "2.0.2",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -1219,7 +1219,7 @@
       "id": "superfilmizle",
       "name": "Superfilmizle",
       "description": "Türkçe dublaj ve altyazılı film, dizi ve anime arşivi.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
