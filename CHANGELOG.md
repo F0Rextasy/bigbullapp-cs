@@ -5,6 +5,19 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.6] - 2026-12-24
+
+### Eklendi
+- **CanliTV v40**: Haber kanallarına Koza TV yedekli canlı yayın kaynaklarıyla eklendi.
+
+### Düzeltildi
+- **CizgiVeDizi v14**: yeni adresine taşındı ve içerik açılma sorunu giderildi.
+
+## [2.0.5] - 2026-12-24
+
+### Düzeltildi
+- **YouTubeDiziFilm v10**: altyazı bağlantıları güncellendi.
+
 ## [2.0.4] - 2026-12-24
 
 ### Eklendi
