@@ -5,6 +5,16 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.4] - 2026-12-24
+
+### Eklendi
+- **LiderFilm (Nuvio) 1.0.31**: sağlayıcı tekrar erişilebilir olduğu için Nuvio eklentisi etkinleştirildi.
+
+## [2.0.3] - 2026-12-24
+
+### Düzeltildi
+- **DramaDunyam v8**: ana sayfa kategori ve görsel seçicileri güncellendi.
+
 ## [2.0.2] - 2026-12-24
 
 ### Düzeltildi
