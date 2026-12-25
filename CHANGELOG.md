@@ -5,6 +5,13 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.9] - 2026-12-25
+
+### Düzeltildi
+- **DramaHQ v3 / (Nuvio) 1.0.2**: dizi ve film oynatma sorunları giderildi, oynatılabilir kaynak seçimi iyileştirildi.
+- **SeiCode v12**: bölümlerin açılış gecikmesi giderildi, videolar çok daha hızlı başlıyor.
+- **DiziLife v30 / (Nuvio) 1.0.33**: erişim sorunu nedeniyle geçici olarak pasife alındı.
+
 ## [2.0.8] - 2026-12-25
 
 ### Düzeltildi

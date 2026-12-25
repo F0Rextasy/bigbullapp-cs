@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "2.0.8",
+  "version": "2.0.9",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -20,26 +20,6 @@
         "m3u8",
         "mp4",
         "mkv"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/logo.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "dizilife",
-      "name": "DiziLife",
-      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.32",
-      "author": "bigbull",
-      "supportedTypes": [
-        "tv",
-        "movie"
-      ],
-      "filename": "providers/dizilife.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
@@ -3058,8 +3038,8 @@
     {
       "id": "dramahq",
       "name": "DramaHQ",
-      "description": "Asya dizileri, anime ve film arşivi (doğrudan HLS, Türkçe altyazı destekli).",
-      "version": "1.0.1",
+      "description": "Asya dizileri, anime ve film arşivi (doğrudan HLS/MP4, Türkçe altyazı destekli).",
+      "version": "1.0.2",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -3068,7 +3048,8 @@
       "filename": "providers/dramahq.js",
       "enabled": true,
       "formats": [
-        "m3u8"
+        "m3u8",
+        "mp4"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
@@ -3650,6 +3631,26 @@
       "formats": [
         "m3u8",
         "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "dizilife",
+      "name": "DiziLife",
+      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+      "version": "1.0.33",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "providers/dizilife.js",
+      "enabled": false,
+      "formats": [
+        "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
