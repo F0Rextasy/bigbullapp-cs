@@ -5,6 +5,15 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.8] - 2026-12-25
+
+### Düzeltildi
+- **DiziBal v16 / (Nuvio) 1.0.41**: yeni adresine taşındı, içeriklerin açılma sorunu giderildi.
+- **DiziBol v12 / (Nuvio) 1.0.28**: yeni adresine taşındı, içeriklerin açılma sorunu giderildi.
+- **DiziPal v43 / (Nuvio) 1.0.59**: güncel adresine taşındı, arama ve oynatma sorunları giderildi.
+- **Anizume v3**: yenilenen sayfa düzenine uyarlandı, ana sayfa ve arama listeleri tekrar açılıyor.
+- **DiziWatch v11**: bölümlerin açılış gecikmesi giderildi, videolar çok daha hızlı başlıyor.
+
 ## [2.0.7] - 2026-12-24
 
 ### Eklendi
