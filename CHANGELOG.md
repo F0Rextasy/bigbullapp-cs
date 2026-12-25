@@ -5,6 +5,13 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.16] - 2026-12-25
+
+### Düzeltildi
+- **Tüm Kaynaklar (Cloudstream ve Nuvio)**: Türkçe altyazılarda yaşanan zamanlama ve senkron kayması baştan sona giderildi; giriş sahneleri, farklı video hızları ve kesilmiş sürümler yüzünden altyazının erken ya da geç gelmesi sorunu düzeltildi.
+- **Altyazı Seçimi ve Etiketler**: Sinema çekimi, eksik veya yalnızca tek parça olan bozuk altyazılar ayıklandı; açılan videonun uzunluğuna en uyumlu Türkçe altyazı otomatik olarak ilk sıraya alınıyor ve sürüm bilgisiyle net şekilde gösteriliyor.
+- **Yerli ve Türkçe Kaynaklar**: Türkçe dublajlı içerikler, gömülü Türkçe altyazı sunan siteler ve yerli Türk dizi-filmlerinde gereksiz ya da uyumsuz harici altyazı eklenmesi tamamen kaldırıldı.
+
 ## [2.0.15] - 2026-12-25
 
 ### Değişti
