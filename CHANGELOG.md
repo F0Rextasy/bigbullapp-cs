@@ -5,6 +5,26 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.15] - 2026-12-25
+
+### Değişti
+- **KotoTV (Nuvio) 1.0.3**: sunucu uzun süre erişilemediği için Nuvio eklentisi pasife alındı.
+
+## [2.0.14] - 2026-12-25
+
+### Değişti
+- **Sinecini (Nuvio) 1.0.4**: sunucu uzun süre erişilemediği için Nuvio eklentisi pasife alındı.
+
+## [2.0.13] - 2026-12-25
+
+### Değişti
+- **LookMovie (Nuvio) 1.0.3**: sunucu uzun süre erişilemediği için Nuvio eklentisi pasife alındı.
+
+## [2.0.12] - 2026-12-25
+
+### Düzeltildi
+- **HDrezka (Nuvio) 1.0.3**: oynatıcı ve ikincil bağlantılar güncellendi.
+
 ## [2.0.11] - 2026-12-25
 
 ### Değişti

@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "2.0.11",
+  "version": "2.0.15",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -2030,7 +2030,7 @@
       "id": "hdrezka",
       "name": "HDrezka",
       "description": "Rusça seslendirmeli film ve dizi arşivi (Türkçe altyazı destekli).",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -2147,27 +2147,6 @@
       ]
     },
     {
-      "id": "lookmovie",
-      "name": "LookMovie",
-      "description": "İngilizce film ve dizi arşivi; Türkçe altyazı destekli.",
-      "version": "1.0.2",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/lookmovie.js",
-      "enabled": true,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/logo.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
       "id": "movie089",
       "name": "089Movie",
       "description": "Tayca film ve dizi arşivi (Türkçe altyazı destekli).",
@@ -2264,27 +2243,6 @@
         "mp4"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "sinecini",
-      "name": "Sinecini",
-      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.3",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/sinecini.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/sinecini.png",
       "contentLanguage": [
         "tr"
       ]
@@ -3156,25 +3114,6 @@
       ]
     },
     {
-      "id": "kototv",
-      "name": "KotoTV",
-      "description": "İngilizce altyazılı ve dublajlı anime dizileri arşivi.",
-      "version": "1.0.2",
-      "author": "bigbull",
-      "supportedTypes": [
-        "tv"
-      ],
-      "filename": "providers/kototv.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/logo.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
       "id": "minidiziizle",
       "name": "MiniDiziIzle",
       "description": "Türkçe dublaj ve altyazılı kısa dizi arşivi.",
@@ -3697,6 +3636,46 @@
       ]
     },
     {
+      "id": "kototv",
+      "name": "KotoTV",
+      "description": "İngilizce altyazılı ve dublajlı anime dizileri arşivi.",
+      "version": "1.0.3",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/kototv.js",
+      "enabled": false,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "lookmovie",
+      "name": "LookMovie",
+      "description": "İngilizce film ve dizi arşivi; Türkçe altyazı destekli.",
+      "version": "1.0.3",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/lookmovie.js",
+      "enabled": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "movie4",
       "name": "4Movie",
       "description": "4Movie İngilizce film ve dizi arşivi; Türkçe altyazı destekli.",
@@ -3732,6 +3711,27 @@
         "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "sinecini",
+      "name": "Sinecini",
+      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+      "version": "1.0.4",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/sinecini.js",
+      "enabled": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/icons/sinecini.png",
       "contentLanguage": [
         "tr"
       ]
