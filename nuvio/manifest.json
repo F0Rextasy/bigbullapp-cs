@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "2.0.10",
+  "version": "2.0.11",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -1187,26 +1187,6 @@
       "formats": [
         "m3u8",
         "mp4"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/logo.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "hdfilmcehennemi",
-      "name": "HDFilmCehennemi",
-      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.59",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/hdfilmcehennemi.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
@@ -3650,6 +3630,26 @@
       "formats": [
         "m3u8",
         "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "hdfilmcehennemi",
+      "name": "HDFilmCehennemi",
+      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+      "version": "1.0.60",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/hdfilmcehennemi.js",
+      "enabled": false,
+      "formats": [
+        "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
