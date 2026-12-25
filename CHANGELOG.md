@@ -5,6 +5,19 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.7] - 2026-12-24
+
+### Eklendi
+- **Tüm Kaynaklar (Cloudstream ve Nuvio)**: yerli ve yabancı tüm dizi-film kaynaklarına birden fazla altyazı kaynağından yedekli otomatik Türkçe altyazı desteği eklendi; Türkçe yapımlarda da altyazı mevcutsa seçilebilir hale getirildi.
+
+### Kaldırıldı
+- **Yabancı dublajlı, yabancı gömülü altyazılı veya çalışmayan 30 kaynak (Cloudstream ve Nuvio)**: Daoban, Pressplayz, ThugTV, Youplex, Dubbindo, DesiCinemas, Samehadaku, Anichin, Animexin, Donghive, Motchillyy, BiluTV, MotPhim, Dongphimhay, Pelisflix, AnimeFLV, MonosChinos, Wiflix, CimaClub, Divxfilmeonline, FsonlineHD, VezifilmeHD, Veziseriale, Pinoymoviehubs, Pinoymoviepedia, Seriesdays, B98TV, SuperCartoons, SilverScrin ve WedoTV kaldırıldı.
+
+### Düzeltildi
+- **AsyaFanatikleri ve LiderFilm (Cloudstream)**: tekrar erişilebilir olduğu için eklentiler yeniden etkinleştirildi.
+- **Yabancı Kaynaklar (DramaHQ, HDrezka, KotoTV, LookMovie, FilmeSerialeOnline, Meoo ve diğerleri)**: yabancı dublaj yerine orijinal dil önceliklendirildi, Cloudstream'deki tüm kaynakların dil etiketi Türkçe olarak standartlaştırıldı ve DramaHQ altyazıları eklendi.
+- **HDFilmCehennemi, JetFilmizle ve diğer kaynaklar (Nuvio)**: Türkçe dublaj öncelikli, hemen ardından orijinal dil ve Türkçe altyazı olacak şekilde sıralama düzenlendi; yanlış içerik ve yabancı dublaj filtreleri güçlendirildi.
+
 ## [2.0.6] - 2026-12-24
 
 ### Eklendi
