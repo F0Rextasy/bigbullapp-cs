@@ -5,6 +5,14 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.10] - 2026-12-25
+
+### Düzeltildi
+- **Tüm Nuvio Kaynakları**: film ve dizi eşleştirme doğruluğu baştan sona güçlendirildi; benzer isimli farklı yapımların, yanlış devam filmlerinin, farklı yıllardaki yeniden yapımların, yanlış türlerin ve olmayan sezon veya bölümlerin açılması engellendi.
+- **StreamingUnity (Nuvio)**: dizilerde ikinci sezon ve sonraki bölümlerin yanlışlıkla ilk bölümü açması sorunu düzeltildi; artık seçilen sezon ve bölüm birebir açılıyor.
+- **MoviesJoy, Movi47, TurkceCizgi, Kaizoku ve diğer Nuvio kaynakları**: yanlış film, yanlış yıl, yanlış bölüm veya ilgisiz yabancı dublaj açılma sorunları giderildi.
+- **4Movie (Nuvio)**: sürekli aynı hatalı videoyu ve ilgisiz yabancı dublajları açtığı için geçici olarak pasife alındı.
+
 ## [2.0.9] - 2026-12-25
 
 ### Düzeltildi
