@@ -1,6 +1,6 @@
 {
   "id": "org.bigbull.trcatalog",
-  "version": "2.0.8",
+  "version": "2.0.9",
   "name": "BigBullApp Katalog",
   "description": "Popüler filmler ve diziler, son eklenenler, IMDb puanı yüksek yapımlar, yerli, Yeşilçam, anime, Asya, çizgi film, belgesel ve canlı TV birleşik kataloğu. Tür filtresi ve sayfalama destekler.",
   "logo": "https://bigbullapp.github.io/assets/logo.png",
@@ -34,8 +34,7 @@
             "Gizem",
             "Animasyon",
             "Aile",
-            "Tarih",
-            "Savaş"
+            "Tarih"
           ]
         },
         {
@@ -61,7 +60,6 @@
             "Dram",
             "Komedi",
             "Gerilim",
-            "Bilim Kurgu",
             "Suç",
             "Korku",
             "Macera",
@@ -106,7 +104,6 @@
             "Gizem",
             "Animasyon",
             "Aile",
-            "Tarih",
             "Belgesel"
           ]
         },
@@ -139,8 +136,10 @@
             "Fantastik",
             "Romantik",
             "Gizem",
+            "Animasyon",
             "Aile",
-            "Tarih"
+            "Tarih",
+            "Belgesel"
           ]
         },
         {
@@ -173,8 +172,7 @@
             "Fantastik",
             "Romantik",
             "Gizem",
-            "Animasyon",
-            "Aile"
+            "Animasyon"
           ]
         },
         {
@@ -233,7 +231,6 @@
             "Komedi",
             "Gerilim",
             "Suç",
-            "Korku",
             "Romantik",
             "Animasyon",
             "Aile"
@@ -265,8 +262,7 @@
             "Romantik",
             "Gizem",
             "Animasyon",
-            "Aile",
-            "Belgesel"
+            "Aile"
           ]
         },
         {
@@ -314,7 +310,6 @@
             "Komedi",
             "Macera",
             "Fantastik",
-            "Romantik",
             "Animasyon"
           ]
         },
@@ -340,6 +335,7 @@
             "Dram",
             "Komedi",
             "Suç",
+            "Fantastik",
             "Romantik",
             "Gizem"
           ]
@@ -384,7 +380,6 @@
           "name": "genre",
           "isRequired": false,
           "options": [
-            "Dram",
             "Suç",
             "Aile",
             "Tarih",
