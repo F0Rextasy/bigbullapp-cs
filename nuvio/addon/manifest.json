@@ -1,6 +1,6 @@
 {
   "id": "org.bigbull.trcatalog",
-  "version": "2.0.7",
+  "version": "2.0.8",
   "name": "BigBullApp Katalog",
   "description": "Popüler filmler ve diziler, son eklenenler, IMDb puanı yüksek yapımlar, yerli, Yeşilçam, anime, Asya, çizgi film, belgesel ve canlı TV birleşik kataloğu. Tür filtresi ve sayfalama destekler.",
   "logo": "https://bigbullapp.github.io/assets/logo.png",
@@ -33,7 +33,8 @@
             "Romantik",
             "Gizem",
             "Animasyon",
-            "Aile"
+            "Aile",
+            "Tarih"
           ]
         },
         {
@@ -171,8 +172,7 @@
             "Fantastik",
             "Romantik",
             "Gizem",
-            "Animasyon",
-            "Aile"
+            "Animasyon"
           ]
         },
         {
@@ -262,7 +262,8 @@
             "Romantik",
             "Gizem",
             "Animasyon",
-            "Aile"
+            "Aile",
+            "Belgesel"
           ]
         },
         {
