@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "2.0.17",
+  "version": "2.0.19",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -384,25 +384,6 @@
       ]
     },
     {
-      "id": "filmcibaba",
-      "name": "FilmciBaba",
-      "description": "Türkçe dublaj ve altyazılı film arşivi.",
-      "version": "1.0.32",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie"
-      ],
-      "filename": "providers/filmcibaba.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/logo.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
       "id": "filmburada",
       "name": "FilmBurada",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
@@ -603,7 +584,7 @@
       "id": "movi47",
       "name": "Movi47",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -3569,6 +3550,25 @@
       "formats": [
         "m3u8",
         "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "filmcibaba",
+      "name": "FilmciBaba",
+      "description": "Türkçe dublaj ve altyazılı film arşivi.",
+      "version": "1.0.33",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/filmcibaba.js",
+      "enabled": false,
+      "formats": [
+        "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [

@@ -5,6 +5,16 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.19] - 2026-12-25
+
+### Düzeltildi
+- **Movi47 (Nuvio) 1.0.5**: oynatıcı ve ikincil bağlantılar güncellendi.
+
+## [2.0.18] - 2026-12-25
+
+### Değişti
+- **FilmciBaba v15**: sunucu uzun süre erişilemediği için geçici olarak pasife alındı.
+
 ## [2.0.17] - 2026-12-25
 
 ### Eklendi
