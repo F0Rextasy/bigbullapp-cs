@@ -5,6 +5,15 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.17] - 2026-12-25
+
+### Eklendi
+- **Yerli Dizi ve Filmlerde İsteğe Bağlı Türkçe Altyazı (Cloudstream ve Nuvio)**: Leyla ile Mecnun, Gibi, Prens, Behzat Ç., Kurtlar Vadisi, Kızılcık Şerbeti, Avrupa Yakası, G.O.R.A., Ayla ve benzeri yerli dizi ve filmlere, yalnızca açılan videonun süresiyle birebir uyuştuğu doğrulanan isteğe bağlı Türkçe altyazı desteği eklendi. Cloudstream'de eklenti ayarlarından tek dokunuşla açılıp kapatılabilir; Nuvio'da oynatıcı altyazı menüsünden isteğe bağlı seçilebilir.
+
+### Düzeltildi
+- **Altyazı Doğruluğu ve Senkronizasyon (Cloudstream ve Nuvio)**: Cloudstream tarafına da video süresi doğrulaması eklendi; farklı kurgu, eksik sahne veya yarım çeviri içeren bozuk altyazıların seçilmesi engellendi ve yerli/yabancı tüm içeriklerde altyazı zamanlaması çok daha kararlı hale getirildi.
+- **YouTube Dizi & Film**: Yerli bölüm ve filmlerdeki resmi Türkçe altyazıların açılmaması veya üst üste binmesi sorunu düzeltildi.
+
 ## [2.0.16] - 2026-12-25
 
 ### Düzeltildi
