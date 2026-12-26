@@ -8,7 +8,7 @@
 
 **Cloudstream ve Nuvio için Türkçe film, dizi, anime ve canlı TV eklenti deposu.**
 
-[![Modül](https://img.shields.io/badge/mod%C3%BCl-184-F59E0B?style=for-the-badge&labelColor=1E293B)](https://bigbullapp.github.io/#saglayicilar)
+[![Modül](https://img.shields.io/badge/mod%C3%BCl-183-F59E0B?style=for-the-badge&labelColor=1E293B)](https://bigbullapp.github.io/#saglayicilar)
 [![Nuvio](https://img.shields.io/badge/Nuvio-174%20plugin-6366F1?style=for-the-badge&labelColor=1E293B)](https://bigbullapp.github.io/#kurulum)
 [![Canlı TV](https://img.shields.io/badge/Canl%C4%B1%20TV-243%20kanal-10B981?style=for-the-badge&labelColor=1E293B)](https://bigbullapp.github.io/#saglayicilar)
 
@@ -24,7 +24,7 @@
 
 | İstemci / Hizmet | Kapsam |
 | :--- | :--- |
-| **Cloudstream** | **184 modül** |
+| **Cloudstream** | **183 modül** |
 | **Nuvio** | **174 plugin** (+ Katalog addon'u) |
 | **Canlı TV** | **243 kanal** (7 kategori · Cloudstream + Nuvio addon) |
 

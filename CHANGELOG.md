@@ -5,6 +5,16 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.21] - 2026-12-26
+
+### Düzeltildi
+- **Nuvio Ana Sayfa**: DiziFilmİzle ana sayfa listesi yenilendi.
+
+## [2.0.20] - 2026-12-26
+
+### Değişti
+- **Sinecini v5**: sunucu uzun süre erişilemediği için geçici olarak pasife alındı.
+
 ## [2.0.19] - 2026-12-25
 
 ### Düzeltildi
