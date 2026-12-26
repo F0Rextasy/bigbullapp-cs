@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "2.0.23",
+  "version": "2.0.24",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -82,26 +82,6 @@
       "formats": [
         "m3u8",
         "mp4"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/logo.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "liderfilm",
-      "name": "LiderFilm",
-      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.35",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/liderfilm.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
@@ -3645,6 +3625,26 @@
         "tv"
       ],
       "filename": "providers/kototv.js",
+      "enabled": false,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "liderfilm",
+      "name": "LiderFilm",
+      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+      "version": "1.0.36",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/liderfilm.js",
       "enabled": false,
       "formats": [
         "m3u8"
