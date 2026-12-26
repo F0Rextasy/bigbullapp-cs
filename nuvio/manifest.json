@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "2.0.21",
+  "version": "2.0.22",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -2670,27 +2670,6 @@
       ]
     },
     {
-      "id": "asyafanatikleri",
-      "name": "AsyaFanatikleri",
-      "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
-      "version": "1.0.34",
-      "author": "bigbull",
-      "supportedTypes": [
-        "tv",
-        "movie"
-      ],
-      "filename": "providers/asyafanatikleri.js",
-      "enabled": true,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/logo.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
       "id": "asyafilmizle",
       "name": "AsyaFilmIzle",
       "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
@@ -3468,6 +3447,27 @@
       ],
       "filename": "providers/yesilcamtv.js",
       "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "asyafanatikleri",
+      "name": "AsyaFanatikleri",
+      "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
+      "version": "1.0.35",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "providers/asyafanatikleri.js",
+      "enabled": false,
       "formats": [
         "m3u8",
         "mp4"
