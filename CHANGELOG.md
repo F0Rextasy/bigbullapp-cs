@@ -5,6 +5,11 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.31] - 2026-12-28
+
+### Düzeltildi
+- **HDFilmCehennemi v46**: filmler daha hızlı açılıyor; site geçici olarak izin vermediğinde uzun süre bekletmeden bunu bildiriyor; yalnızca fragmanı bulunan yapımlarda bunu belirtiyor.
+
 ## [2.0.30] - 2026-12-27
 
 ### Düzeltildi
