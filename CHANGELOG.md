@@ -5,6 +5,11 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.32] - 2026-12-28
+
+### Düzeltildi
+- **Kült Filmler v19**: yeni eklenen filmler açılmıyordu, düzeltildi; varsa Türkçe dublaj sürümü de listeleniyor. Nuvio'da da düzeltildi ve eksik kaynaklar geri geldi.
+
 ## [2.0.31] - 2026-12-28
 
 ### Düzeltildi

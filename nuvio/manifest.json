@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "2.0.31",
+  "version": "2.0.32",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -92,7 +92,7 @@
       "id": "kultfilmler",
       "name": "Kultfilmler",
       "description": "Türkçe dublaj ve altyazılı kült film arşivi.",
-      "version": "1.0.32",
+      "version": "1.0.33",
       "author": "bigbull",
       "supportedTypes": [
         "movie"
@@ -100,7 +100,8 @@
       "filename": "providers/kultfilmler.js",
       "enabled": true,
       "formats": [
-        "m3u8"
+        "m3u8",
+        "mp4"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
