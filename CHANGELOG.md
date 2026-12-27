@@ -5,6 +5,68 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.26] - 2026-12-27
+
+### Eklendi
+- **AniArsiv v17 / (Nuvio) 1.0.33**: sitedeki diğer kaynaklar da eklendi.
+- **Anikage v5 / (Nuvio) 1.0.5**: sitedeki diğer kaynaklar da eklendi.
+- **AnimeciX v18 / (Nuvio) 1.0.43**: sitedeki diğer kaynaklar da eklendi.
+- **Animeler v21 / (Nuvio) 1.0.31**: sitedeki diğer kaynaklar da eklendi.
+- **AnimeTR v19 / (Nuvio) 1.0.31**: sitedeki diğer kaynaklar da eklendi.
+- **Anizm v22 / (Nuvio) 1.0.31**: sitedeki diğer kaynaklar da eklendi.
+- **BiCaps v12 / (Nuvio) 1.0.31**: sitedeki diğer kaynaklar da eklendi.
+- **DiziSol v12 / (Nuvio) 1.0.33**: sitedeki diğer kaynaklar da eklendi.
+- **DiziWatch v14 / (Nuvio) 1.0.31**: sitedeki diğer kaynaklar da eklendi.
+- **FilmiFullizle v13 / (Nuvio) 1.0.32**: sitedeki diğer kaynaklar da eklendi.
+- **FilmMakinesi2 v17**: sitedeki diğer kaynaklar da eklendi.
+- **Filmeserialeonline v5 / (Nuvio) 1.0.5**: sitedeki diğer kaynaklar da eklendi.
+- **FilmizleCH v10 / (Nuvio) 1.0.15**: sitedeki diğer kaynaklar da eklendi.
+- **Gamatotv v5 / (Nuvio) 1.0.5**: sitedeki diğer kaynaklar da eklendi.
+- **HDrezka v5 / (Nuvio) 1.0.6**: sitedeki diğer kaynaklar da eklendi.
+- **JetFilmizle v24 / (Nuvio) 1.1.41**: sitedeki diğer kaynaklar da eklendi.
+- **Meoo v5 / (Nuvio) 1.0.5**: sitedeki diğer kaynaklar da eklendi.
+- **Movi47 v5 / (Nuvio) 1.0.6**: sitedeki diğer kaynaklar da eklendi.
+- **Movie089 v5 / (Nuvio) 1.0.5**: sitedeki diğer kaynaklar da eklendi.
+- **SeiCode v15 / (Nuvio) 1.0.33**: sitedeki diğer kaynaklar da eklendi.
+- **Turkanimelist v5 / (Nuvio) 1.0.5**: sitedeki diğer kaynaklar da eklendi.
+- **WebdramaTurkey2 v24 / (Nuvio) 1.0.44**: sitedeki diğer kaynaklar da eklendi.
+- **Zetflix v5 / (Nuvio) 1.0.5**: sitedeki diğer kaynaklar da eklendi.
+
+### Düzeltildi
+- **Nuvio ana sayfa**: Son Eklenenler artık gerçekten yeni eklenen film ve dizileri gösteriyor.
+- **Nuvio ana sayfa**: Popüler satırlarında hep aynı içeriklerin görünmesi düzeltildi, liste her gün güncelleniyor.
+- **HDFilmCehennemi v45 / (Nuvio) 1.0.63**: yeniden açıldı.
+- **Cizgimax v35 / (Nuvio) 1.0.38**: yeniden açıldı, videolar yeniden oynuyor.
+- **FilmciBaba v16 / (Nuvio) 1.0.34**: yeni adresine taşındı ve yeniden açıldı.
+- **P720pizle v12 / (Nuvio) 1.0.34**: yeniden açıldı, videolar yeniden oynuyor.
+- **LookMovie v5 / (Nuvio) 1.0.6**: açılmama sorunu düzeltildi.
+- **Movie4 v5 / (Nuvio) 1.0.6**: açılmayan içerikler düzeltildi, tüm kaynaklar eklendi.
+- **AniKare v5 / (Nuvio) 1.0.5**: açılmama sorunu düzeltildi, tüm kaynaklar eklendi.
+- **HDFilmDiziIzle v28 / (Nuvio) 1.0.37**: film ve dizilerin açılmama sorunu düzeltildi.
+- **Dizibox v28 / (Nuvio) 1.0.52**: üç kaynağın üçü de artık listeleniyor.
+- **AniHQ v5 / (Nuvio) 1.0.5**: boş kalan bölüm listeleri düzeltildi, dublaj ve altyazı kaynakları ayrı ayrı eklendi.
+- **KralFilmizle v14 / (Nuvio) 1.0.37**: dizi bölümleri ayrı ayrı listeleniyor.
+- **NetFilmizle v19 / (Nuvio) 1.0.31**: dizi bölümleri ayrı ayrı listeleniyor.
+- **HDCehennemi v5 / (Nuvio) 1.0.5**: dizi bölümleri ayrı ayrı listeleniyor, oynatma sorunu düzeltildi.
+- **Filmizyon v15 / (Nuvio) 1.0.31**: fragmanların film gibi listelenmesi düzeltildi.
+- **HDFilmizleBest v17 / (Nuvio) 1.0.31**: fragmanların film gibi listelenmesi düzeltildi.
+- **DiziFilmIzle v21 / (Nuvio) 1.0.32**: reklam videolarının kaynak gibi listelenmesi düzeltildi.
+- **WebFilmizle v13 / (Nuvio) 1.0.31**: oynatma sorunu düzeltildi.
+- **UltraFilmizle v24 / (Nuvio) 1.0.34**: oynatma sorunu düzeltildi.
+- **HDFilmizlet v5 / (Nuvio) 1.0.5**: oynatma sorunu düzeltildi.
+- **HDFilmIzleseneNet v5 / (Nuvio) 1.0.5**: oynatma sorunu düzeltildi.
+- **Kaizoku v5 / (Nuvio) 1.0.5**: yanlış içerik açma sorunu düzeltildi.
+- **Rectv v15 / (Nuvio) 1.0.39**: yanlış içerik açma sorunu düzeltildi.
+- **KotoTV (Nuvio) 1.0.6**: yeniden açıldı.
+- **DramaDizilerim (Nuvio) 1.0.36**: yeniden açıldı.
+- **Nuvio (tüm eklentiler)**: yabancı altyazı ve dublajların Türkçe gibi görünmesi düzeltildi, her kaynak ayrı ayrı listeleniyor.
+
+## [2.0.25] - 2026-12-26
+
+### Düzeltildi
+- **DiziPal v46 / (Nuvio) 1.0.63**: yeni adresine taşındı, arama yeniden çalışıyor.
+- **DiziFilmIzle v21 / (Nuvio) 1.0.32**: yeni adresine taşındı.
+
 ## [2.0.24] - 2026-12-26
 
 ### Değişti
