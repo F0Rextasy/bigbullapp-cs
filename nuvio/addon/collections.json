@@ -46,7 +46,7 @@
         "focusGifUrl": null,
         "focusGifEnabled": false,
         "coverImageUrl": "https://bigbullapp.github.io/assets/koleksiyon/bb-f-populer.jpg",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt18270542/img",
+        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt18270542/img",
         "sources": [
           {
             "provider": "addon",
@@ -76,7 +76,7 @@
         "focusGifUrl": null,
         "focusGifEnabled": false,
         "coverImageUrl": "https://bigbullapp.github.io/assets/koleksiyon/bb-f-imdb.jpg",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt33764258/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt1675434/img",
         "sources": [
           {
             "provider": "addon",
@@ -106,7 +106,7 @@
         "focusGifUrl": null,
         "focusGifEnabled": false,
         "coverImageUrl": "https://bigbullapp.github.io/assets/koleksiyon/bb-f-yerli.jpg",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt41228546/img",
+        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt33342314/img",
         "sources": [
           {
             "provider": "addon",
@@ -228,7 +228,7 @@
         "focusGifUrl": null,
         "focusGifEnabled": false,
         "coverImageUrl": "https://bigbullapp.github.io/assets/koleksiyon/bb-f-tur-aksiyon.jpg",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt22084616/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt1160419/img",
         "sources": [
           {
             "provider": "addon",
@@ -258,7 +258,7 @@
         "focusGifUrl": null,
         "focusGifEnabled": false,
         "coverImageUrl": "https://bigbullapp.github.io/assets/koleksiyon/bb-f-tur-dram.jpg",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt38884617/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt33764258/img",
         "sources": [
           {
             "provider": "addon",
@@ -318,7 +318,7 @@
         "focusGifUrl": null,
         "focusGifEnabled": false,
         "coverImageUrl": "https://bigbullapp.github.io/assets/koleksiyon/bb-f-tur-gerilim.jpg",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt38973703/img",
+        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt38973703/img",
         "sources": [
           {
             "provider": "addon",
@@ -348,7 +348,7 @@
         "focusGifUrl": null,
         "focusGifEnabled": false,
         "coverImageUrl": "https://bigbullapp.github.io/assets/koleksiyon/bb-f-tur-bilim-kurgu.jpg",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt35538033/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt34890576/img",
         "sources": [
           {
             "provider": "addon",
@@ -357,6 +357,14 @@
             "catalogId": "grp-popular-movie",
             "genre": "Bilim Kurgu",
             "title": "Bilim Kurgu Filmleri"
+          },
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "series",
+            "catalogId": "grp-popular-series",
+            "genre": "Bilim Kurgu",
+            "title": "Bilim Kurgu Dizileri"
           }
         ],
         "catalogSources": []
@@ -430,7 +438,7 @@
         "focusGifUrl": null,
         "focusGifEnabled": false,
         "coverImageUrl": "https://bigbullapp.github.io/assets/koleksiyon/bb-f-tur-macera.jpg",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt7526136/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt22084616/img",
         "sources": [
           {
             "provider": "addon",
@@ -490,7 +498,7 @@
         "focusGifUrl": null,
         "focusGifEnabled": false,
         "coverImageUrl": "https://bigbullapp.github.io/assets/koleksiyon/bb-f-tur-romantik.jpg",
-        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt38866383/img",
+        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt17055444/img",
         "sources": [
           {
             "provider": "addon",
@@ -610,7 +618,7 @@
         "focusGifUrl": null,
         "focusGifEnabled": false,
         "coverImageUrl": "https://bigbullapp.github.io/assets/koleksiyon/bb-f-tur-tarih.jpg",
-        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt0125815/img",
+        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt37304295/img",
         "sources": [
           {
             "provider": "addon",
@@ -662,7 +670,7 @@
         "focusGifUrl": null,
         "focusGifEnabled": false,
         "coverImageUrl": "https://bigbullapp.github.io/assets/koleksiyon/bb-f-tur-belgesel.jpg",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt9244578/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt33745056/img",
         "sources": [
           {
             "provider": "addon",
