@@ -5,6 +5,12 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.28] - 2026-12-27
+
+### Değişti
+- **Dramahq v7**: yeni adresine taşındı.
+- **DiziPal v47**: yeni adresine taşındı.
+
 ## [2.0.27] - 2026-12-27
 
 ### Eklendi
