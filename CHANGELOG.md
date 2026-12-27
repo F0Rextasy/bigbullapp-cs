@@ -5,6 +5,11 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.30] - 2026-12-27
+
+### Düzeltildi
+- **Yabancidizi v30 / (Nuvio) 1.0.36**: bazı internet sağlayıcılarında açılmıyordu; açılan yeni adrese taşındı, dublaj ve altyazı seçenekleri eklendi.
+
 ## [2.0.29] - 2026-12-27
 
 ### Değişti
