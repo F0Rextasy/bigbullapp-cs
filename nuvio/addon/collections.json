@@ -8,36 +8,6 @@
     "showAllTab": true,
     "folders": [
       {
-        "id": "bb-f-populer",
-        "title": "Popüler",
-        "coverEmoji": "🔥",
-        "tileShape": "LANDSCAPE",
-        "hideTitle": false,
-        "focusGifUrl": null,
-        "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt36408401/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt36408401/img",
-        "sources": [
-          {
-            "provider": "addon",
-            "addonId": "org.bigbull.trcatalog",
-            "type": "movie",
-            "catalogId": "grp-popular-movie",
-            "genre": null,
-            "title": "Popüler Filmler"
-          },
-          {
-            "provider": "addon",
-            "addonId": "org.bigbull.trcatalog",
-            "type": "series",
-            "catalogId": "grp-popular-series",
-            "genre": null,
-            "title": "Popüler Diziler"
-          }
-        ],
-        "catalogSources": []
-      },
-      {
         "id": "bb-f-yeni",
         "title": "Son Eklenenler",
         "coverEmoji": "🆕",
@@ -45,8 +15,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt0251160/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt0251160/img",
+        "coverImageUrl": "https://live.metahub.space/background/medium/tt37379455/img",
+        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt37379455/img",
         "sources": [
           {
             "provider": "addon",
@@ -63,6 +33,36 @@
             "catalogId": "grp-latest-series",
             "genre": null,
             "title": "Son Eklenen Diziler"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-populer",
+        "title": "Popüler",
+        "coverEmoji": "🔥",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt18270542/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt18270542/img",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "movie",
+            "catalogId": "grp-popular-movie",
+            "genre": null,
+            "title": "Popüler Filmler"
+          },
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "series",
+            "catalogId": "grp-popular-series",
+            "genre": null,
+            "title": "Popüler Diziler"
           }
         ],
         "catalogSources": []
@@ -227,8 +227,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://live.metahub.space/background/medium/tt38958590/img",
-        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt38958590/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt22084616/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt22084616/img",
         "sources": [
           {
             "provider": "addon",
@@ -257,8 +257,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt37510326/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt37510326/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt38884617/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt38884617/img",
         "sources": [
           {
             "provider": "addon",
@@ -287,8 +287,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt2321555/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt2321555/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt12042730/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt12042730/img",
         "sources": [
           {
             "provider": "addon",
@@ -317,8 +317,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt30057115/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt30057115/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt38973703/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt38973703/img",
         "sources": [
           {
             "provider": "addon",
@@ -347,8 +347,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt12042730/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt12042730/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt35538033/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt35538033/img",
         "sources": [
           {
             "provider": "addon",
@@ -369,8 +369,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt30515931/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt30515931/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt36408401/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt36408401/img",
         "sources": [
           {
             "provider": "addon",
@@ -399,8 +399,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt29516222/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt29516222/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt37287335/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt37287335/img",
         "sources": [
           {
             "provider": "addon",
@@ -429,8 +429,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt22084616/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt22084616/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt7526136/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt7526136/img",
         "sources": [
           {
             "provider": "addon",
@@ -489,8 +489,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt37180686/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt37180686/img",
+        "coverImageUrl": "https://live.metahub.space/background/medium/tt38866383/img",
+        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt38866383/img",
         "sources": [
           {
             "provider": "addon",
@@ -519,8 +519,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt15047880/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt15047880/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt27165187/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt27165187/img",
         "sources": [
           {
             "provider": "addon",
@@ -549,8 +549,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt18270542/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt18270542/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt2709692/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt2709692/img",
         "sources": [
           {
             "provider": "addon",
@@ -579,8 +579,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt30825738/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt30825738/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt10098420/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt10098420/img",
         "sources": [
           {
             "provider": "addon",
@@ -609,8 +609,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt5029608/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt5029608/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt3682448/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt3682448/img",
         "sources": [
           {
             "provider": "addon",
@@ -627,6 +627,28 @@
             "catalogId": "grp-popular-series",
             "genre": "Tarih",
             "title": "Tarih Dizileri"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-tur-savas",
+        "title": "Savaş",
+        "coverEmoji": "⚔️",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt0141926/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt0141926/img",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "movie",
+            "catalogId": "grp-popular-movie",
+            "genre": "Savaş",
+            "title": "Savaş Filmleri"
           }
         ],
         "catalogSources": []

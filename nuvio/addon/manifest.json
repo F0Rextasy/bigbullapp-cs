@@ -1,6 +1,6 @@
 {
   "id": "org.bigbull.trcatalog",
-  "version": "2.0.24",
+  "version": "2.0.26",
   "name": "BigBullApp Katalog",
   "description": "Popüler filmler ve diziler, son eklenenler, IMDb puanı yüksek yapımlar, yerli, Yeşilçam, anime, Asya, çizgi film, belgesel ve canlı TV birleşik kataloğu. Tür filtresi ve sayfalama destekler.",
   "logo": "https://bigbullapp.github.io/assets/logo.png",
@@ -12,76 +12,6 @@
     "series"
   ],
   "catalogs": [
-    {
-      "type": "movie",
-      "id": "grp-popular-movie",
-      "name": "Popüler",
-      "extra": [
-        {
-          "name": "genre",
-          "isRequired": false,
-          "options": [
-            "Aksiyon",
-            "Dram",
-            "Komedi",
-            "Gerilim",
-            "Bilim Kurgu",
-            "Suç",
-            "Korku",
-            "Macera",
-            "Fantastik",
-            "Romantik",
-            "Gizem",
-            "Animasyon",
-            "Aile",
-            "Tarih"
-          ]
-        },
-        {
-          "name": "skip",
-          "isRequired": false
-        }
-      ],
-      "extraSupported": [
-        "genre",
-        "skip"
-      ]
-    },
-    {
-      "type": "series",
-      "id": "grp-popular-series",
-      "name": "Popüler",
-      "extra": [
-        {
-          "name": "genre",
-          "isRequired": false,
-          "options": [
-            "Aksiyon",
-            "Dram",
-            "Komedi",
-            "Gerilim",
-            "Suç",
-            "Korku",
-            "Macera",
-            "Fantastik",
-            "Romantik",
-            "Gizem",
-            "Animasyon",
-            "Aile",
-            "Tarih",
-            "Belgesel"
-          ]
-        },
-        {
-          "name": "skip",
-          "isRequired": false
-        }
-      ],
-      "extraSupported": [
-        "genre",
-        "skip"
-      ]
-    },
     {
       "type": "movie",
       "id": "grp-latest-movie",
@@ -104,7 +34,6 @@
             "Gizem",
             "Animasyon",
             "Aile",
-            "Tarih",
             "Belgesel"
           ]
         },
@@ -122,6 +51,77 @@
       "type": "series",
       "id": "grp-latest-series",
       "name": "Son Eklenenler",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": [
+            "Aksiyon",
+            "Dram",
+            "Komedi",
+            "Gerilim",
+            "Suç",
+            "Korku",
+            "Macera",
+            "Fantastik",
+            "Romantik",
+            "Gizem",
+            "Animasyon",
+            "Aile",
+            "Tarih",
+            "Belgesel"
+          ]
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "extraSupported": [
+        "genre",
+        "skip"
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "grp-popular-movie",
+      "name": "Popüler",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": [
+            "Aksiyon",
+            "Dram",
+            "Komedi",
+            "Gerilim",
+            "Bilim Kurgu",
+            "Suç",
+            "Korku",
+            "Macera",
+            "Fantastik",
+            "Romantik",
+            "Gizem",
+            "Animasyon",
+            "Aile",
+            "Tarih",
+            "Savaş"
+          ]
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "extraSupported": [
+        "genre",
+        "skip"
+      ]
+    },
+    {
+      "type": "series",
+      "id": "grp-popular-series",
+      "name": "Popüler",
       "extra": [
         {
           "name": "genre",
@@ -231,6 +231,7 @@
           "options": [
             "Dram",
             "Komedi",
+            "Gerilim",
             "Suç",
             "Romantik",
             "Animasyon",
@@ -284,7 +285,6 @@
             "Aksiyon",
             "Dram",
             "Komedi",
-            "Macera",
             "Romantik"
           ]
         }
