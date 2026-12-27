@@ -34,6 +34,7 @@
             "Gizem",
             "Animasyon",
             "Aile",
+            "Tarih",
             "Belgesel"
           ]
         },
@@ -131,6 +132,7 @@
             "Dram",
             "Komedi",
             "Gerilim",
+            "Bilim Kurgu",
             "Suç",
             "Korku",
             "Macera",
@@ -200,6 +202,7 @@
             "Dram",
             "Komedi",
             "Gerilim",
+            "Bilim Kurgu",
             "Suç",
             "Korku",
             "Macera",
@@ -233,14 +236,21 @@
             "Komedi",
             "Gerilim",
             "Suç",
+            "Korku",
+            "Macera",
             "Romantik",
             "Animasyon",
             "Aile"
           ]
+        },
+        {
+          "name": "skip",
+          "isRequired": false
         }
       ],
       "extraSupported": [
-        "genre"
+        "genre",
+        "skip"
       ]
     },
     {
@@ -257,7 +267,6 @@
             "Komedi",
             "Suç",
             "Romantik",
-            "Gizem",
             "Animasyon",
             "Aile",
             "Belgesel"
@@ -285,6 +294,7 @@
             "Aksiyon",
             "Dram",
             "Komedi",
+            "Macera",
             "Romantik"
           ]
         }
@@ -307,6 +317,7 @@
             "Komedi",
             "Macera",
             "Fantastik",
+            "Romantik",
             "Animasyon"
           ]
         },
@@ -329,12 +340,17 @@
           "name": "genre",
           "isRequired": false,
           "options": [
+            "Aksiyon",
             "Dram",
             "Komedi",
+            "Gerilim",
             "Suç",
+            "Korku",
             "Fantastik",
             "Romantik",
-            "Gizem"
+            "Gizem",
+            "Aile",
+            "Tarih"
           ]
         },
         {
@@ -377,7 +393,6 @@
           "name": "genre",
           "isRequired": false,
           "options": [
-            "Suç",
             "Aile",
             "Tarih",
             "Belgesel"
