@@ -1,6 +1,6 @@
 {
   "id": "org.bigbull.trcatalog",
-  "version": "2.0.29",
+  "version": "2.0.30",
   "name": "BigBullApp Katalog",
   "description": "Popüler filmler ve diziler, son eklenenler, IMDb puanı yüksek yapımlar, yerli, Yeşilçam, anime, Asya, çizgi film, belgesel ve canlı TV birleşik kataloğu. Tür filtresi ve sayfalama destekler.",
   "logo": "https://bigbullapp.github.io/assets/logo.png",
@@ -34,7 +34,6 @@
             "Gizem",
             "Animasyon",
             "Aile",
-            "Tarih",
             "Belgesel"
           ]
         },
@@ -104,9 +103,7 @@
             "Romantik",
             "Gizem",
             "Animasyon",
-            "Aile",
-            "Tarih",
-            "Savaş"
+            "Aile"
           ]
         },
         {
@@ -132,7 +129,6 @@
             "Dram",
             "Komedi",
             "Gerilim",
-            "Bilim Kurgu",
             "Suç",
             "Korku",
             "Macera",
@@ -175,8 +171,7 @@
             "Fantastik",
             "Romantik",
             "Gizem",
-            "Animasyon",
-            "Aile"
+            "Animasyon"
           ]
         },
         {
@@ -202,7 +197,6 @@
             "Dram",
             "Komedi",
             "Gerilim",
-            "Bilim Kurgu",
             "Suç",
             "Korku",
             "Macera",
@@ -235,22 +229,12 @@
             "Dram",
             "Komedi",
             "Gerilim",
-            "Suç",
-            "Korku",
-            "Macera",
-            "Romantik",
-            "Animasyon",
             "Aile"
           ]
-        },
-        {
-          "name": "skip",
-          "isRequired": false
         }
       ],
       "extraSupported": [
-        "genre",
-        "skip"
+        "genre"
       ]
     },
     {
@@ -294,7 +278,6 @@
             "Aksiyon",
             "Dram",
             "Komedi",
-            "Macera",
             "Romantik"
           ]
         }
@@ -317,7 +300,6 @@
             "Komedi",
             "Macera",
             "Fantastik",
-            "Romantik",
             "Animasyon"
           ]
         },
@@ -340,17 +322,12 @@
           "name": "genre",
           "isRequired": false,
           "options": [
-            "Aksiyon",
             "Dram",
             "Komedi",
-            "Gerilim",
             "Suç",
-            "Korku",
             "Fantastik",
             "Romantik",
-            "Gizem",
-            "Aile",
-            "Tarih"
+            "Gizem"
           ]
         },
         {
@@ -393,6 +370,7 @@
           "name": "genre",
           "isRequired": false,
           "options": [
+            "Suç",
             "Aile",
             "Tarih",
             "Belgesel"
