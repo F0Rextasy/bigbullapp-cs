@@ -5,6 +5,11 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.29] - 2026-12-27
+
+### Değişti
+- **Nuvio koleksiyonları**: film ve dizi klasörlerinin kapakları yeniden listedeki güncel yapımların görselleri oldu.
+
 ## [2.0.28] - 2026-12-27
 
 ### Değişti
