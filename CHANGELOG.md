@@ -5,6 +5,19 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.39] - 2026-12-28
+
+### Düzeltildi
+- **TRT1 (Nuvio) 1.0.32**: TRT dizilerinin çoğunun bulunamaması düzeltildi; güncel diziler ve sonraki sezonlar 1080p açılıyor.
+- **HDFilmCehennemi v48**: listelerde ismi ile afişi birbirini tutmayan sahte filmler artık görünmüyor.
+- **TRT1 v17, Ddizi v22 / (Nuvio) 1.0.46, BelgeselX v24, FullHDDiziIzle v2 ve YouTubeDiziFilm v15**: YouTube kaynaklı bölümlerin açılıp birkaç saniye sonra durması düzeltildi.
+
+### Eklendi
+- **YouTube Dizi & Film (Nuvio) 1.0.28**: yeniden kullanıma açıldı.
+
+### Değişti
+- **HDFilmCehennemi (Nuvio) 1.0.65 ve DiziPal (Nuvio) 1.0.66**: siteler Nuvio'dan erişimi engellediği için geçici olarak kapatıldı; Cloudstream'de çalışmaya devam ediyorlar.
+
 ## [2.0.38] - 2026-12-28
 
 ### Eklendi

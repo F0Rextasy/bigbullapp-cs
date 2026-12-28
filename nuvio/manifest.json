@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "2.0.38",
+  "version": "2.0.39",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -1073,46 +1073,6 @@
       ]
     },
     {
-      "id": "hdfilmcehennemi",
-      "name": "HDFilmCehennemi",
-      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.64",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/hdfilmcehennemi.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/hdfilmcehennemi.webp",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "dizipal",
-      "name": "DiziPal",
-      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.65",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/dizipal.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dizipal.webp",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
       "id": "roketdizi",
       "name": "RoketDizi",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
@@ -1372,7 +1332,7 @@
       "id": "trt1",
       "name": "TRT1",
       "description": "TRT 1 dizi arşivi.",
-      "version": "1.0.31",
+      "version": "1.0.32",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -1391,7 +1351,7 @@
       "id": "ddizi",
       "name": "Ddizi",
       "description": "Yerli dizi arşivi.",
-      "version": "1.0.45",
+      "version": "1.0.46",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -3129,6 +3089,26 @@
       ]
     },
     {
+      "id": "youtubedizifilm",
+      "name": "YouTube Dizi & Film",
+      "description": "Resmî Türkçe dizi ve film oynatma listeleri.",
+      "version": "1.0.28",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "providers/youtubedizifilm.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/icons/youtubedizifilm.webp",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "asyafanatikleri",
       "name": "AsyaFanatikleri",
       "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
@@ -3204,6 +3184,46 @@
         "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/dizilife.webp",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "dizipal",
+      "name": "DiziPal",
+      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+      "version": "1.0.66",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/dizipal.js",
+      "enabled": false,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/icons/dizipal.webp",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "hdfilmcehennemi",
+      "name": "HDFilmCehennemi",
+      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+      "version": "1.0.65",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/hdfilmcehennemi.js",
+      "enabled": false,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/icons/hdfilmcehennemi.webp",
       "contentLanguage": [
         "tr"
       ]
@@ -3285,26 +3305,6 @@
         "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/sinecini.webp",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "youtubedizifilm",
-      "name": "YouTube Dizi & Film",
-      "description": "Resmî Türkçe dizi ve film oynatma listeleri.",
-      "version": "1.0.27",
-      "author": "bigbull",
-      "supportedTypes": [
-        "tv",
-        "movie"
-      ],
-      "filename": "providers/youtubedizifilm.js",
-      "enabled": false,
-      "formats": [
-        "mp4"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/youtubedizifilm.webp",
       "contentLanguage": [
         "tr"
       ]
