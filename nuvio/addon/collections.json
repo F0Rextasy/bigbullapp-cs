@@ -15,8 +15,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt0306685/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt0306685/img",
+        "coverImageUrl": "https://live.metahub.space/background/medium/tt29631525/img",
+        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt29631525/img",
         "sources": [
           {
             "provider": "addon",
@@ -557,8 +557,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt32333324/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt32333324/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt38807532/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt38807532/img",
         "sources": [
           {
             "provider": "addon",
@@ -635,6 +635,28 @@
             "catalogId": "grp-popular-series",
             "genre": "Tarih",
             "title": "Tarih Dizileri"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "bb-f-tur-savas",
+        "title": "Savaş",
+        "coverEmoji": "⚔️",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt0141926/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt0141926/img",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "org.bigbull.trcatalog",
+            "type": "movie",
+            "catalogId": "grp-popular-movie",
+            "genre": "Savaş",
+            "title": "Savaş Filmleri"
           }
         ],
         "catalogSources": []
