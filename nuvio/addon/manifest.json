@@ -295,10 +295,15 @@
             "Macera",
             "Romantik"
           ]
+        },
+        {
+          "name": "skip",
+          "isRequired": false
         }
       ],
       "extraSupported": [
-        "genre"
+        "genre",
+        "skip"
       ]
     },
     {
@@ -316,7 +321,6 @@
             "Macera",
             "Fantastik",
             "Romantik",
-            "Gizem",
             "Animasyon"
           ]
         },
