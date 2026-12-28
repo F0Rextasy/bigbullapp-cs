@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "2.0.36",
+  "version": "2.0.37",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -8,7 +8,7 @@
       "id": "bigbullpremium",
       "name": "BigBullApp Premium",
       "description": "4K, 1080p ve 720p orijinal dil ve Türkçe altyazılı film ve dizi arşivi.",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -2829,7 +2829,7 @@
       "id": "openanime",
       "name": "OpenAnime",
       "description": "4K dahil Türkçe altyazılı anime arşivi.",
-      "version": "1.0.9",
+      "version": "1.0.10",
       "author": "bigbull",
       "supportedTypes": [
         "tv",

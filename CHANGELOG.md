@@ -5,6 +5,14 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.37] - 2026-12-28
+
+### Düzeltildi
+- **Türkçe altyazılar**: kaynak kendi Türkçe altyazısını veriyorsa artık dışarıdan ikinci bir altyazı eklenmiyor; listede çift ve uyumsuz altyazı çıkmıyor.
+- **BigBullApp Premium v13 / (Nuvio) 1.0.17**: altyazı artık açılan videonun süresine göre seçiliyor; yanıt vermeyen bir kaynağın açılışı geciktirmesi düzeltildi.
+- **DramaHQ v9 ve Eastern European Movies v7**: sitenin Türkçe altyazısı varsa yalnız o gösteriliyor.
+- **OpenAnime v7 / (Nuvio) 1.0.10**: altyazı daha çok kaynaktan aranıyor; Nuvio'da eksik olan Türkçe altyazılar eklendi.
+
 ## [2.0.36] - 2026-12-28
 
 ### Düzeltildi
