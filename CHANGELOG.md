@@ -5,6 +5,21 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.33] - 2026-12-28
+
+### Eklendi
+- **4K Film İzlesene v1 / (Nuvio) 1.0.0**: yeni film kaynağı eklendi.
+- **Filmania v1 / (Nuvio) 1.0.0**: yeni film ve dizi kaynağı eklendi.
+- **FullHDDiziİzle v1**: yeni dizi kaynağı eklendi.
+- **Daoban v2 / (Nuvio) 1.0.1**: yerli dizi ve filmlerle geri geldi.
+
+### Düzeltildi
+- **CanliTV v44**: National Geographic ve diğer belgesel kanallarındaki açılmama sorunu düzeltildi; DMAX ve TLC eklendi, çalışmayan kanallar kaldırıldı.
+- **HDFilmCehennemi v47**: bazı filmlerde başka bir filmin afişinin görünmesi düzeltildi.
+- **DiziPal v48 / (Nuvio) 1.0.65**: yeni adresine taşındı.
+- **TvDiziler (Nuvio) 1.0.32**: yabancı yapımlarda boşuna aranması önlendi, kaynaklar daha hızlı listeleniyor.
+- **Eklenti simgeleri**: listede hepsi aynı görünen eklentilere kendi simgeleri geri geldi.
+
 ## [2.0.32] - 2026-12-28
 
 ### Düzeltildi
