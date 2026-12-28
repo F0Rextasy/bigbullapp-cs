@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "2.0.35",
+  "version": "2.0.36",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -1801,46 +1801,6 @@
       ]
     },
     {
-      "id": "gamatotv",
-      "name": "Gamato",
-      "description": "Yunanca altyazılı film ve dizi arşivi (Türkçe altyazı destekli).",
-      "version": "1.0.5",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/gamatotv.js",
-      "enabled": true,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/logo.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "goodmovie2",
-      "name": "GoodMovie2",
-      "description": "Tayland ve dünya sineması film arşivi (doğrudan MP4, Türkçe altyazı destekli).",
-      "version": "1.0.5",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie"
-      ],
-      "filename": "providers/goodmovie2.js",
-      "enabled": true,
-      "formats": [
-        "mp4"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/logo.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
       "id": "hdfilmizlesenenet",
       "name": "HDFilmIzleseneNet",
       "description": "Türkçe dublaj ve altyazılı film arşivi.",
@@ -1871,27 +1831,6 @@
         "tv"
       ],
       "filename": "providers/hdfilmizlet.js",
-      "enabled": true,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/logo.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "hdrezka",
-      "name": "HDrezka",
-      "description": "Rusça seslendirmeli film ve dizi arşivi (Türkçe altyazı destekli).",
-      "version": "1.0.6",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/hdrezka.js",
       "enabled": true,
       "formats": [
         "m3u8",
@@ -2002,26 +1941,6 @@
       ]
     },
     {
-      "id": "movie089",
-      "name": "089Movie",
-      "description": "Tayca film ve dizi arşivi (Türkçe altyazı destekli).",
-      "version": "1.0.5",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/movie089.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/logo.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
       "id": "netfilmizle",
       "name": "NetFilmizle",
       "description": "Türkçe dublaj ve altyazılı film arşivi.",
@@ -2058,26 +1977,6 @@
         "mp4"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/onlinefilmizle.webp",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "retroflix",
-      "name": "Retroflix",
-      "description": "Kamu malı eski filmler, çizgi filmler ve belgeseller arşivi (Türkçe altyazı destekli).",
-      "version": "1.0.5",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie"
-      ],
-      "filename": "providers/retroflix.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2236,27 +2135,6 @@
         "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/yenikaynak.webp",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "zetflix",
-      "name": "Zetflix",
-      "description": "Rusça film ve dizi arşivi; çoklu kalite HLS kaynakları (Türkçe altyazı destekli).",
-      "version": "1.0.5",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/zetflix.js",
-      "enabled": true,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]
@@ -2824,27 +2702,6 @@
         "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/filmmirasim.webp",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "kodasusaka",
-      "name": "Kodasusaka",
-      "description": "Japon klasik filmleri ve dizileri arşivi (HLS/MP4, Türkçe altyazı destekli).",
-      "version": "1.0.5",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/kodasusaka.js",
-      "enabled": true,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
         "tr"
       ]

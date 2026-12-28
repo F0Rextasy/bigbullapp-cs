@@ -5,6 +5,16 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.36] - 2026-12-28
+
+### Düzeltildi
+- **Eastern European Movies v6**: Türkçe altyazılar artık konuşmalarla aynı anda geliyor; bazı filmlerde 14 saniyeye varan kayma vardı.
+- **DramaHQ v8**: Türkçe altyazılar yayına göre hizalanıyor.
+- **Daoban v4**: yerli yapımlara uyumsuz altyazı eklenmesi önlendi.
+
+### Kaldırıldı
+- **Türkçe dublajı olmayan ve Türkçe altyazıyla izlenemeyen 8 yabancı kaynak**: HDrezka, Zetflix, 089Movie, GoodMovie2, Gamato, Kodasusaka, Retroflix ve WatchDocumentaries.
+
 ## [2.0.35] - 2026-12-28
 
 ### Eklendi
