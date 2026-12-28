@@ -5,6 +5,14 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.35] - 2026-12-28
+
+### Eklendi
+- **BigBullApp Premium v12 / (Nuvio) 1.0.16**: iki yeni kaynak eklendi; daha çok film, dizi ve anime açılıyor, birçoğu artık 1080p.
+
+### Değişti
+- **Türkçe dublajı olmayan 19 yabancı kaynak BigBullApp Premium altında toplandı**: AniHQ, AniKage, Anime9, Arc018, Atlantic, DramaNice, FilmeSerialeOnline, Fusion Movies, Itasha, Kaizoku, KotoTV, LookMovie, Meoo, Movi47, 4Movie, MoviesJoy, Shonen, StreamIMDb ve StreamingUnity artık ayrı eklenti değil. Aradığınız yapımları BigBullApp Premium'da bulabilirsiniz; eski eklentileri silebilirsiniz.
+
 ## [2.0.34] - 2026-12-28
 
 ### Düzeltildi
