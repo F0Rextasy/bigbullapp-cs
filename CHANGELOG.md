@@ -5,6 +5,13 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.40] - 2026-12-28
+
+### Değişti
+- **DiziCehennemi v20**: yeni adresine taşındı.
+- **DDizimag v20**: yeni adresine taşındı.
+- **DDiziBox v14**: yeni adresine taşındı.
+
 ## [2.0.39] - 2026-12-28
 
 ### Düzeltildi
