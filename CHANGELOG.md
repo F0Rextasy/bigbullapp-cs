@@ -5,6 +5,11 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.38] - 2026-12-28
+
+### Eklendi
+- **HDFilmCehennemi (Nuvio) 1.0.64**: sağlayıcı tekrar erişilebilir olduğu için Nuvio eklentisi etkinleştirildi.
+
 ## [2.0.37] - 2026-12-28
 
 ### Düzeltildi
