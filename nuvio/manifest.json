@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "2.0.42",
+  "version": "2.0.43",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -1606,7 +1606,7 @@
       "id": "dmax",
       "name": "DMAX",
       "description": "DMAX belgesel ve program arşivi.",
-      "version": "1.0.41",
+      "version": "1.0.42",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -2025,7 +2025,7 @@
       "id": "tlctr",
       "name": "TLC Türkiye",
       "description": "TLC belgesel ve program arşivi.",
-      "version": "1.0.40",
+      "version": "1.0.41",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -2929,7 +2929,7 @@
       "id": "trdiziizle",
       "name": "TrDiziIzle",
       "description": "Yerli dizi arşivi.",
-      "version": "1.0.33",
+      "version": "1.0.34",
       "author": "bigbull",
       "supportedTypes": [
         "tv"

@@ -5,6 +5,15 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.43] - 2026-12-29
+
+### Düzeltildi
+- **DMAX v21 / (Nuvio) 1.0.42**: sitesi kapanan DMAX yeniden çalışıyor; 150'den fazla program, tam bölümler ve canlı yayın.
+- **TLCtr v23 / (Nuvio) 1.0.41**: sitesi kapanan TLC yeniden çalışıyor; 110'dan fazla program, tam bölümler ve canlı yayın.
+- **TrDiziIzle v18**: açılmayan ya da yarıda duran bölümler ile çalışmayan arama düzeltildi.
+- **TrDiziIzle (Nuvio) 1.0.34**: YouTube'da yayınlanan bölümler artık açılıyor.
+- **Ddizi v23**: sitenin güvenlik doğrulaması istediği zamanlarda hiçbir şeyin açılmaması düzeltildi.
+
 ## [2.0.42] - 2026-12-29
 
 ### Eklendi
