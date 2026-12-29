@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "2.0.41",
+  "version": "2.0.42",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -84,6 +84,26 @@
         "mp4"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/dizirella.webp",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "liderfilm",
+      "name": "LiderFilm",
+      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+      "version": "1.0.38",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/liderfilm.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/icons/liderfilm.webp",
       "contentLanguage": [
         "tr"
       ]
@@ -1036,7 +1056,7 @@
       "id": "superfilmizle",
       "name": "Superfilmizle",
       "description": "Türkçe dublaj ve altyazılı film, dizi ve anime arşivi.",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -1547,7 +1567,7 @@
       "id": "dizipalorijinal",
       "name": "DiziPal Orijinal",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "author": "bigbull",
       "supportedTypes": [
         "tv",
@@ -3264,26 +3284,6 @@
         "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/hdkore.webp",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "liderfilm",
-      "name": "LiderFilm",
-      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.37",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/liderfilm.js",
-      "enabled": false,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/liderfilm.webp",
       "contentLanguage": [
         "tr"
       ]

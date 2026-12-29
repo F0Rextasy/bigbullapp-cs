@@ -5,6 +5,15 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.42] - 2026-12-29
+
+### Eklendi
+- **LiderFilm (Nuvio) 1.0.38**: sağlayıcı tekrar erişilebilir olduğu için Nuvio eklentisi etkinleştirildi.
+
+### Değişti
+- **Superfilmizle v7**: yeni adresine taşındı.
+- **DiziPalOrijinal v6**: yeni adresine taşındı.
+
 ## [2.0.41] - 2026-12-29
 
 ### Değişti
