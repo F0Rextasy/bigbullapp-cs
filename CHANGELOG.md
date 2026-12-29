@@ -5,6 +5,14 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.47] - 2026-12-29
+
+### Düzeltildi
+- **TrDiziIzle v19 / (Nuvio) 1.0.36**: Müge Anlı ve diğer programların açılmama sorunu giderildi; çok bölümlü dizilerde yanlış bölüm açılması ve arşivden dizi bulma sorunu düzeltildi.
+- **Daoban v5 / (Nuvio) 1.0.2**: yavaş yanıt veren Türkçe kaynakların açılma süresi hızlandırıldı ve gereksiz beklemeler kaldırıldı.
+- **Ddizi v24**: sitenin güvenlik doğrulaması istediği durumlarda arama ve sayfa yükleme kararlılığı artırıldı.
+- **DiziPal (Nuvio) 1.0.69** ve **HDFilmCehennemi (Nuvio) 1.0.67**: erişim engeli yaşandığında gereksiz tekrar denemeleri önlendi.
+
 ## [2.0.46] - 2026-12-29
 
 ### Eklendi
