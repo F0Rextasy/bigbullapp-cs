@@ -5,6 +5,12 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.41] - 2026-12-29
+
+### Değişti
+- **FilmModu v21**: yeni adresine taşındı.
+- **Dizibaba v21**: yeni adresine taşındı.
+
 ## [2.0.40] - 2026-12-28
 
 ### Değişti
