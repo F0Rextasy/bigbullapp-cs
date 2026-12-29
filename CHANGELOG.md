@@ -5,6 +5,14 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.46] - 2026-12-29
+
+### Eklendi
+- **DiziPal (Nuvio) 1.0.68** ve **HDFilmCehennemi (Nuvio) 1.0.66**: yeniden kullanıma açıldı; film ve diziler 1080p açılıyor.
+
+### Düzeltildi
+- **TrDiziIzle (Nuvio) 1.0.35**: sitenin güvenlik doğrulaması istediği zamanlarda hiçbir şeyin açılmaması düzeltildi.
+
 ## [2.0.45] - 2026-12-29
 
 ### Değişti

@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "2.0.45",
+  "version": "2.0.46",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -1088,6 +1088,46 @@
         "mp4"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/fullhdfilm.webp",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "hdfilmcehennemi",
+      "name": "HDFilmCehennemi",
+      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+      "version": "1.0.66",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/hdfilmcehennemi.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/icons/hdfilmcehennemi.webp",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "dizipal",
+      "name": "DiziPal",
+      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+      "version": "1.0.68",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/dizipal.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/icons/dizipal.webp",
       "contentLanguage": [
         "tr"
       ]
@@ -2950,7 +2990,7 @@
       "id": "trdiziizle",
       "name": "TrDiziIzle",
       "description": "Yerli dizi arşivi.",
-      "version": "1.0.34",
+      "version": "1.0.35",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -3204,46 +3244,6 @@
         "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/dizilife.webp",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "dizipal",
-      "name": "DiziPal",
-      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.67",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/dizipal.js",
-      "enabled": false,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/dizipal.webp",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "hdfilmcehennemi",
-      "name": "HDFilmCehennemi",
-      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.65",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/hdfilmcehennemi.js",
-      "enabled": false,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/hdfilmcehennemi.webp",
       "contentLanguage": [
         "tr"
       ]
