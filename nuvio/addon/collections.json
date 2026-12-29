@@ -105,8 +105,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt41228546/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt41228546/img",
+        "coverImageUrl": "https://live.metahub.space/background/medium/tt33342314/img",
+        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt33342314/img",
         "sources": [
           {
             "provider": "addon",
@@ -647,8 +647,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt0141926/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt0141926/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt1016150/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt1016150/img",
         "sources": [
           {
             "provider": "addon",
