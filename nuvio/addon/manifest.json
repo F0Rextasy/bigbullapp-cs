@@ -397,6 +397,7 @@
           "name": "genre",
           "isRequired": false,
           "options": [
+            "Suç",
             "Aile",
             "Tarih",
             "Belgesel"
