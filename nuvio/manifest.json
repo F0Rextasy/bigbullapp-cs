@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "2.0.44",
+  "version": "2.0.45",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -3212,7 +3212,7 @@
       "id": "dizipal",
       "name": "DiziPal",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.66",
+      "version": "1.0.67",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
