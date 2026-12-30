@@ -75,8 +75,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt0468569/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt0468569/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt1675434/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt1675434/img",
         "sources": [
           {
             "provider": "addon",
@@ -227,8 +227,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt1160419/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt1160419/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt33764258/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt33764258/img",
         "sources": [
           {
             "provider": "addon",
@@ -257,8 +257,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt33764258/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt33764258/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt32261958/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt32261958/img",
         "sources": [
           {
             "provider": "addon",
@@ -317,8 +317,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://live.metahub.space/background/medium/tt38973703/img",
-        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt38973703/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt38973703/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt38973703/img",
         "sources": [
           {
             "provider": "addon",
@@ -347,8 +347,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://live.metahub.space/background/medium/tt18270542/img",
-        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt18270542/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt18270542/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt18270542/img",
         "sources": [
           {
             "provider": "addon",
@@ -357,14 +357,6 @@
             "catalogId": "grp-popular-movie",
             "genre": "Bilim Kurgu",
             "title": "Bilim Kurgu Filmleri"
-          },
-          {
-            "provider": "addon",
-            "addonId": "org.bigbull.trcatalog",
-            "type": "series",
-            "catalogId": "grp-popular-series",
-            "genre": "Bilim Kurgu",
-            "title": "Bilim Kurgu Dizileri"
           }
         ],
         "catalogSources": []
@@ -377,8 +369,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt32261958/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt32261958/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt34385689/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt34385689/img",
         "sources": [
           {
             "provider": "addon",
@@ -467,8 +459,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt38773219/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt38773219/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt32558705/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt32558705/img",
         "sources": [
           {
             "provider": "addon",
@@ -497,8 +489,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://live.metahub.space/background/medium/tt38866383/img",
-        "heroBackdropUrl": "https://live.metahub.space/background/medium/tt38866383/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt33039603/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt33039603/img",
         "sources": [
           {
             "provider": "addon",
@@ -557,8 +549,8 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt0338348/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt0338348/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt14413964/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt14413964/img",
         "sources": [
           {
             "provider": "addon",
@@ -617,17 +609,9 @@
         "hideTitle": false,
         "focusGifUrl": null,
         "focusGifEnabled": false,
-        "coverImageUrl": "https://images.metahub.space/background/medium/tt11378946/img",
-        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt11378946/img",
+        "coverImageUrl": "https://images.metahub.space/background/medium/tt0185906/img",
+        "heroBackdropUrl": "https://images.metahub.space/background/medium/tt0185906/img",
         "sources": [
-          {
-            "provider": "addon",
-            "addonId": "org.bigbull.trcatalog",
-            "type": "movie",
-            "catalogId": "grp-popular-movie",
-            "genre": "Tarih",
-            "title": "Tarih Filmleri"
-          },
           {
             "provider": "addon",
             "addonId": "org.bigbull.trcatalog",
