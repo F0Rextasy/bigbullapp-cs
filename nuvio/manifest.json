@@ -1,6 +1,6 @@
 {
   "name": "BigBullApp",
-  "version": "2.0.47",
+  "version": "2.0.48",
   "description": "Bigbull Turkish streaming providers for Nuvio, running on-device.",
   "author": "bigbull",
   "scrapers": [
@@ -439,25 +439,6 @@
         "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/webfilmizle.webp",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "zipfilmizle",
-      "name": "ZipFilmizle",
-      "description": "Türkçe dublaj ve altyazılı film arşivi.",
-      "version": "1.0.33",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie"
-      ],
-      "filename": "providers/zipfilmizle.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/zipfilmizle.webp",
       "contentLanguage": [
         "tr"
       ]
@@ -1486,25 +1467,6 @@
       ]
     },
     {
-      "id": "buzfilmizle3",
-      "name": "BuzFilmizle3",
-      "description": "Türkçe dublaj ve altyazılı film arşivi.",
-      "version": "1.0.33",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie"
-      ],
-      "filename": "providers/buzfilmizle3.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/buzfilmizle3.webp",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
       "id": "canlitv-spor",
       "name": "CanliTV Spor",
       "description": "Canlı spor ve TV yayınları.",
@@ -2490,7 +2452,7 @@
       "id": "belgeselx",
       "name": "BelgeselX",
       "description": "Türkçe belgesel arşivi.",
-      "version": "1.0.44",
+      "version": "1.0.45",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -3132,7 +3094,7 @@
       "id": "weboo",
       "name": "Weboo",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.36",
+      "version": "1.0.37",
       "author": "bigbull",
       "supportedTypes": [
         "tv",
@@ -3185,6 +3147,25 @@
         "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/youtubedizifilm.webp",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "buzfilmizle3",
+      "name": "BuzFilmizle3",
+      "description": "Türkçe dublaj ve altyazılı film arşivi.",
+      "version": "1.0.34",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/buzfilmizle3.js",
+      "enabled": false,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/icons/buzfilmizle3.webp",
       "contentLanguage": [
         "tr"
       ]
@@ -3325,6 +3306,25 @@
         "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/icons/zdizi.webp",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "zipfilmizle",
+      "name": "ZipFilmizle",
+      "description": "Türkçe dublaj ve altyazılı film arşivi.",
+      "version": "1.0.34",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/zipfilmizle.js",
+      "enabled": false,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/icons/zipfilmizle.webp",
       "contentLanguage": [
         "tr"
       ]

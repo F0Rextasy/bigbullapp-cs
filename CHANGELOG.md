@@ -5,6 +5,22 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.48] - 2026-12-30
+
+### Eklendi
+- **Asya Fanatikleri v27** ve **LiderFilm v20**: yeniden kullanıma açıldı.
+
+### Düzeltildi
+- **HDFilmCehennemi v49**: Android TV'de ana sayfa açılış gecikmesi giderildi ve sahte/yanlış afişli kartların tamamı ayıklandı.
+- **DMAX v22, TLCtr v24 ve Canlı TV v45**: DMAX ve TLC canlı yayınlarının açılmama sorunu giderildi.
+- **Belgesel İzlesene v6**: belgesellerin sessiz açılma, afiş görünmeme ve alakasız arama sonucu gösterme sorunları giderildi.
+- **4K Film İzlesene v2, RoketFilm v6 ve TürkAnimeList v6**: ana sayfada boş veya aynı içerikleri tekrarlayan satırlar düzeltildi.
+- **BelgeselX v25, AsyaAnimeleri v30, DramaVakti v15, FilmBurada v13, FullFilmizlede v6 ve PuhuTV v15**: liste sayfalarında sonraki sayfaya geçerken aynı içeriklerin tekrar etmesi giderildi.
+- **BelgeselX (Nuvio) 1.0.45** ve **Weboo (Nuvio) 1.0.37**: bölümlerin açılmama sorunu düzeltildi.
+
+### Değişti
+- **ZipFilmizle (Nuvio) 1.0.34** ve **BuzFilmizle3 (Nuvio) 1.0.34**: oynatıcı kısıtlaması nedeniyle Nuvio'da geçici olarak kapatıldı; Cloudstream'de çalışmaya devam ediyorlar.
+
 ## [2.0.47] - 2026-12-29
 
 ### Düzeltildi
