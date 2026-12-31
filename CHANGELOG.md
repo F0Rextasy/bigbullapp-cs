@@ -5,6 +5,16 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.49] - 2026-12-30
+
+### Eklendi
+- **Filmmodu v22 / (Nuvio) 1.1.45**: film arşivinin yanına diziler de eklendi; çift sesli yayınlarda tam Türkçe altyazı ilk sıraya alındı.
+
+### Düzeltildi
+- **BigBullApp Premium v14 / (Nuvio) 1.0.20**: yeni 4K ve 1080p orijinal dil kaynakları eklendi; akışlar beklemeden geldikçe listelenir ve Türkçe altyazı uyumu güçlendirildi.
+- **DiziPal Orijinal v7 / (Nuvio) 1.0.9**: çift sesli yayınlarda ses ve kalite seçenekleri korunarak tam Türkçe altyazının her zaman ilk sırada açılması sağlandı.
+- **Genel altyazı, hız ve doğruluk iyileştirmeleri**: zorunlu/kısa altyazıların tam Türkçe altyazının önüne geçmesi engellendi; yerli yapımlarda, animelerde ve yabancı dizilerde yanlış yapım veya yabancı dublaj açılma sorunları giderildi; en hızlı kaynaklar ilk sıralara alındı ve DiziPal, RoketDizi, SelçukFlix, AsyaWatch, Dizilla, DiziRoll, Dizist ile P720pizle kaynaklarının video açılış süresi belirgin şekilde hızlandırıldı.
+
 ## [2.0.48] - 2026-12-30
 
 ### Eklendi
