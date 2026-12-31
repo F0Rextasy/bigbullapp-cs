@@ -5,6 +5,12 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.50] - 2026-12-31
+
+### Düzeltildi
+- **FilmMakinesi v26**: ana sayfa, liste ve bölümlerdeki gizli sahte kartlar ayıklandı; sıralama siteyle uyumlu hâle getirildi, arama ve oynatma doğruluğu iyileştirildi.
+- **Anizume v8 / (Nuvio) 1.0.8**: Anime kategorisinde görünmeme, katalog yükleme gecikmesi ve bazı bölümlerde oynatma hatası giderildi; Nuvio'da bazı bölümlerin sessiz açılması düzeltildi.
+
 ## [2.0.49] - 2026-12-30
 
 ### Eklendi
