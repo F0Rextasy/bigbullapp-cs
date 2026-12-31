@@ -177,7 +177,9 @@
             "Romantik",
             "Gizem",
             "Animasyon",
-            "Aile"
+            "Aile",
+            "Tarih",
+            "Savaş"
           ]
         },
         {
@@ -315,6 +317,7 @@
             "Aksiyon",
             "Dram",
             "Komedi",
+            "Suç",
             "Macera",
             "Fantastik",
             "Romantik",
