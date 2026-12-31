@@ -70,7 +70,8 @@
             "Gizem",
             "Animasyon",
             "Aile",
-            "Tarih"
+            "Tarih",
+            "Belgesel"
           ]
         },
         {
@@ -394,6 +395,7 @@
           "options": [
             "Suç",
             "Aile",
+            "Tarih",
             "Belgesel"
           ]
         }
