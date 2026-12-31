@@ -5,6 +5,22 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/). Depo sürümle
 `providers/<Modül>/build.gradle.kts` içinde kendi `version` değerini taşır ve Cloudstream ancak bu
 sayı arttığında güncelleme sunar.
 
+## [2.0.51] - 2026-12-31
+
+### Eklendi
+- **HDFilmCehennemi2 v19**: ana sayfaya Son Eklenen Diziler, Son Bölümler, Türkçe Dublaj, Türkçe Altyazı, En Çok İzlenenler, IMDb Puanı, Netflix/Marvel/DC, Yerli/Kore/Hint ve tüm film türleri ile sonraki sayfa yükleme desteği eklendi.
+- **HDFilmCehennemi v51**: ana sayfaya Fantastik ve Gizem kategorileri eklendi, dizi kartlarının türü düzeltildi ve içerik sayfası açılışı hızlandırıldı.
+- **Genişletilmiş ana sayfa kategorileri**: AniArsiv v19, AniKare v7, AsyaAnimeleri v32, Asyadizileriizle v27, ATV v16, Ddizi v26, DiziBol v17, DiziFilmNow v7, Dizikorea3 v28, Dizimanya v17, DiziWatch v16, DramaDunyam v14, Filmizleyim v7, HDFilmDiziIzle v30, JetFilmizle v26, MinikaGO v20, OnlineFilmizle v14, SonAnime v18, TRT1 v19, TV2 v14, TvDiziler v14, WebdramaTurkey2 v26 ve YeniKaynak v7 sağlayıcılarına yeni tür, platform, ülke ve program kategorileri eklendi.
+
+### Düzeltildi
+- **LiderFilm v22 / (Nuvio) 1.0.41**, **FilmKafasi v7 / (Nuvio) 1.0.8** ve **FilmizleCH v12 / (Nuvio) 1.0.18**: film ve bölümlerin açılmama sorunu giderildi, altyazı desteği yenilendi.
+- **DramaDizilerim v27 / (Nuvio) 1.0.39**: bölümlerin açılmama sorunu giderildi.
+- **BuzFilmizle3 v16 / (Nuvio) 1.0.36** ve **ZipFilmizle v16 / (Nuvio) 1.0.36**: filmlerin açılmama sorunu giderildi ve Nuvio'da yeniden kullanıma açıldı.
+- **Dizilla v34 / (Nuvio) 1.0.57** ve **DiziPal v51 / (Nuvio) 1.0.72**: güncel adreslerine taşındı ve dizi bölümlerinin açılmama sorunu giderildi.
+- **DiziSol (Nuvio) 1.0.36**: bölümlerin oynatma sırasında hata vermesi giderildi.
+- **4K Film İzlesene v4** ve **Daoban (Nuvio) 1.0.4**: 4K Film İzlesene ana sayfa açılmama sorunu giderilip yeni film türleri eklendi; yayın eşleştirme kararlılığı iyileştirildi.
+- **Altyazı düzeltmeleri**: DramaHQ v11 / (Nuvio) 1.0.10, FullHDDiziIzle v4, BigBullApp Premium v15, TurkAnimeTV (Nuvio) 1.0.34, AsyaWatch (Nuvio) 1.0.34, DiziBak (Nuvio) 1.0.18, DiziRoll (Nuvio) 1.0.42 ve MiniDiziIzle (Nuvio) 1.0.40 kaynaklarında çalışmayan altyazılar ayıklandı ve Türkçe/İngilizce altyazı etiketleri düzeltildi.
+
 ## [2.0.50] - 2026-12-31
 
 ### Düzeltildi
