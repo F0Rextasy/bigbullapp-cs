@@ -233,6 +233,7 @@
           "name": "genre",
           "isRequired": false,
           "options": [
+            "Aksiyon",
             "Dram",
             "Komedi",
             "Gerilim",
@@ -349,6 +350,7 @@
             "Fantastik",
             "Romantik",
             "Gizem",
+            "Aile",
             "Tarih"
           ]
         },
