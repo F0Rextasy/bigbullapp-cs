@@ -233,15 +233,9 @@
           "name": "genre",
           "isRequired": false,
           "options": [
-            "Aksiyon",
             "Dram",
             "Komedi",
-            "Gerilim",
             "Suç",
-            "Korku",
-            "Macera",
-            "Romantik",
-            "Animasyon",
             "Aile"
           ]
         },
@@ -298,10 +292,15 @@
             "Macera",
             "Romantik"
           ]
+        },
+        {
+          "name": "skip",
+          "isRequired": false
         }
       ],
       "extraSupported": [
-        "genre"
+        "genre",
+        "skip"
       ]
     },
     {
