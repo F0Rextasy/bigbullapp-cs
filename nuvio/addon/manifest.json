@@ -35,7 +35,6 @@
             "Animasyon",
             "Aile",
             "Tarih",
-            "Savaş",
             "Belgesel"
           ]
         },
@@ -233,9 +232,12 @@
           "name": "genre",
           "isRequired": false,
           "options": [
+            "Aksiyon",
             "Dram",
             "Komedi",
+            "Gerilim",
             "Suç",
+            "Korku",
             "Aile"
           ]
         },
