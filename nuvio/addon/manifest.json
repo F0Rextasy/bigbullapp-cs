@@ -239,7 +239,7 @@
             "Gerilim",
             "Suç",
             "Korku",
-            "Macera",
+            "Romantik",
             "Aile"
           ]
         },
@@ -296,15 +296,10 @@
             "Macera",
             "Romantik"
           ]
-        },
-        {
-          "name": "skip",
-          "isRequired": false
         }
       ],
       "extraSupported": [
-        "genre",
-        "skip"
+        "genre"
       ]
     },
     {
